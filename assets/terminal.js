@@ -2,6 +2,7 @@
 // atalhos, aba Ativo (candles), curva do Tesouro e a análise do projeto Carteira vs BOVA11.
 (() => {
   const D = window.dash;
+  if (typeof D.refresh !== 'function') D.refresh = () => D.setParams({});
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
   const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
