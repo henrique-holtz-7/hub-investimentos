@@ -1,9 +1,11 @@
-name: Atualizar cotações
+name: Atualizar dados
 
 on:
   schedule:
-    # 18h40 em Brasília (21h40 UTC), de segunda a sexta
-    - cron: "40 21 * * 1-5"
+    # horários de Brasília (UTC-3), de segunda a sexta
+    - cron: "40 10 * * 1-5"   # 7h40: notícias, Focus e Tesouro antes do pregão
+    - cron: "40 15 * * 1-5"   # 12h40: parcial do pregão
+    - cron: "40 21 * * 1-5"   # 18h40: fechamento
   workflow_dispatch: {}
 
 permissions:
@@ -32,8 +34,17 @@ jobs:
       - name: Instalar dependências
         run: pip install -r requirements.txt
 
-      - name: Buscar cotações e atualizar data/
+      - name: Cotações (Yahoo Finance e Banco Central)
+        continue-on-error: true
         run: python scripts/atualizar.py
+
+      - name: Candles, notícias, Focus e Tesouro
+        continue-on-error: true
+        run: python scripts/coletar.py
+
+      - name: Risco, CAPM e Markowitz (projeto Carteira vs BOVA11)
+        continue-on-error: true
+        run: python scripts/analise.py
 
       - name: Salvar no repositório
         id: salvar
@@ -46,7 +57,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
-          git commit -m "Cotações de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git commit -m "Dados de $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
           git push
           echo "mudou=true" >> "$GITHUB_OUTPUT"
 

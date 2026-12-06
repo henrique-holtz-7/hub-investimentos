@@ -131,6 +131,11 @@ precos = historico(sorted(set(sym_pos.values()) | set(sym_radar.values()) | set(
 data_pregao: dt.date | None = None
 
 
+def parcial(d: dt.date) -> bool:
+    """Pregão de hoje ainda aberto (antes das 18h05 de Brasília)."""
+    return d == agora.date() and (agora.hour, agora.minute) < (18, 5)
+
+
 # ---------------------------------------------------------------- posições
 def atualizar_posicoes() -> None:
     global data_pregao
@@ -141,8 +146,13 @@ def atualizar_posicoes() -> None:
             continue
         d, v, var = ultimo(s)
         p["preco_atual"] = r2(v)
-        p["cotado_em"] = f"{d.isoformat()}T18:00:00-03:00"
-        p["fonte_cotacao"] = f"Fechamento de {br_data(d)}" + (f" ({pct_br(var)})" if var is not None else "") + ", Yahoo Finance"
+        p["variacao_dia"] = None if var is None else round(var, 4)
+        if parcial(d):
+            p["cotado_em"] = agora.replace(second=0, microsecond=0).isoformat()
+            p["fonte_cotacao"] = f"Parcial às {agora:%H:%M} de {br_data(d)}" + (f" ({pct_br(var)})" if var is not None else "") + ", Yahoo Finance (cerca de 15 min de atraso)"
+        else:
+            p["cotado_em"] = f"{d.isoformat()}T18:00:00-03:00"
+            p["fonte_cotacao"] = f"Fechamento de {br_data(d)}" + (f" ({pct_br(var)})" if var is not None else "") + ", Yahoo Finance"
         data_pregao = max(data_pregao or d, d)
     gravar("posicoes", posicoes)
 
@@ -157,7 +167,7 @@ def atualizar_historico() -> None:
         rf = sum(float(r.get("valor_atual") or 0) for r in pd.read_csv(DATA / "renda_fixa.csv").to_dict("records"))
     except Exception:
         rf = 0.0
-    linha = {"data": data_pregao.isoformat(), "patrimonio": r2(patrimonio + rf), "aplicado": aplicado, "nota": "Fechamento (automático)"}
+    linha = {"data": data_pregao.isoformat(), "patrimonio": r2(patrimonio + rf), "aplicado": aplicado, "nota": f"Parcial às {agora:%H:%M} (automático)" if parcial(data_pregao) else "Fechamento (automático)"}
     h = [x for x in h if x["data"] != linha["data"]] + [linha]
     h.sort(key=lambda x: x["data"])
     gravar("historico_patrimonio", h)
@@ -198,7 +208,7 @@ def atualizar_indicadores() -> None:
             if nome == "Treasury 10 anos":
                 v, var = v / 100, None
             row.update(valor=round(v, 5 if v < 1 else 4 if v < 100 else 2), variacao=None if var is None else round(var, 4),
-                       data=d.isoformat(), nota="Fechamento", fonte="Yahoo Finance",
+                       data=d.isoformat(), nota=f"Parcial às {agora:%H:%M}" if parcial(d) else "Fechamento", fonte="Yahoo Finance",
                        url=f"https://finance.yahoo.com/quote/{urllib.request.quote(sym)}")
         elif nome == "Selic":
             ult = sgs(432, agora.date() - dt.timedelta(days=60))
@@ -229,8 +239,9 @@ def atualizar_radar() -> None:
         s = precos.get(sym_radar[row["ticker"]])
         if s is None:
             continue
-        d, v, _ = ultimo(s)
+        d, v, var = ultimo(s)
         row["preco_ref"] = r2(v)
+        row["variacao_dia"] = None if var is None else round(var, 4)
         row["data_preco"] = d.isoformat()
     gravar("radar", radar)
 
