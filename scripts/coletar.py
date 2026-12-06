@@ -106,6 +106,28 @@ EXTRAS = {"IBOV": ("^BVSP", "Ibovespa"), "BOVA11": ("BOVA11.SA", "BOVA11 (ETF do
 
 
 # ---------------------------------------------------------------- candles
+def ajustar_desdobramentos(t: str, sub: pd.DataFrame) -> pd.DataFrame:
+    """Corrige desdobramentos e grupamentos que o Yahoo às vezes não ajusta (ex.: SPXI11 em jan/2026).
+
+    Um salto de mais de 60% num dia, com razão perto de um número inteiro (2, 3, 4, 5, 8, 10...),
+    é tratado como desdobramento: os preços anteriores são divididos pela razão.
+    """
+    sub = sub.astype(float)
+    c = sub["Close"]
+    razoes = (c.shift(1) / c).iloc[1:]
+    for dia, razao in razoes.items():
+        for k in (razao, 1 / razao):
+            n = round(k)
+            if n >= 2 and abs(k - n) / n < 0.06:
+                fator = float(razao)  # preço anterior / preço novo
+                antes = sub.index < dia
+                sub.loc[antes, ["Open", "High", "Low", "Close"]] = sub.loc[antes, ["Open", "High", "Low", "Close"]] / fator
+                sub.loc[antes, "Volume"] = sub.loc[antes, "Volume"] * fator
+                log.append(f"{t}: ajuste de {'desdobramento' if fator > 1 else 'grupamento'} 1:{n} em {dia.date():%d/%m/%Y}")
+                break
+    return sub
+
+
 def coletar_precos() -> None:
     simbolos = {t: t + ".SA" for t in CARTEIRA + RADAR} | {k: v[0] for k, v in EXTRAS.items()}
     df = yf.download(sorted(set(simbolos.values())), period="2y", interval="1d", auto_adjust=False,
@@ -115,6 +137,7 @@ def coletar_precos() -> None:
         try:
             sub = df[sym] if isinstance(df.columns, pd.MultiIndex) else df
             sub = sub[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"])
+            sub = ajustar_desdobramentos(t, sub)
             linhas = [{"d": i.date().isoformat(), "o": round(float(r.Open), 4), "h": round(float(r.High), 4),
                        "l": round(float(r.Low), 4), "c": round(float(r.Close), 4), "v": int(r.Volume or 0)}
                       for i, r in sub.iterrows()]
@@ -150,11 +173,11 @@ BUSCAS = [
 ]
 FEEDS = [("https://www.infomoney.com.br/feed/", "InfoMoney")]
 TEMAS = [
-    ("M&A", ["fusao", "aquisicao", "adquire", "compra da", "opa ", "incorporacao", "m&a"]),
-    ("Juros, bonds e crédito", ["juros futuros", "tesouro direto", "debenture", "risco-pais", "rating", "di ", "credito", "titulos"]),
-    ("Commodities", ["minerio", "petroleo", "brent", "cobre", "ouro", "commodit", "aco "]),
-    ("Global", ["fed ", "federal reserve", "treasur", "wall street", "s&p 500", "nasdaq", "china", "trump", "bce", "payroll"]),
-    ("Macro Brasil", ["ibovespa", "copom", "selic", "ipca", "inflacao", "fiscal", "haddad", "dolar", "pib", "focus", "banco central"]),
+    ("M&A", ["fusao", "aquisicao", "adquire", "incorporacao", "m&a", "oferta publica de aquisicao"]),
+    ("Juros, bonds e crédito", ["juros futuros", "tesouro direto", "debenture", "debentures", "risco-pais", "rating", "curva de juros", "emissao de divida", "bonds"]),
+    ("Commodities", ["minerio de ferro", "petroleo", "brent", "cobre", "commodities", "commodity", "siderurgia"]),
+    ("Global", ["fed", "federal reserve", "treasuries", "treasury", "wall street", "s&p 500", "nasdaq", "payroll", "bce", "dow jones"]),
+    ("Macro Brasil", ["ibovespa", "copom", "selic", "ipca", "inflacao", "arcabouco fiscal", "dolar", "pib", "boletim focus", "banco central"]),
 ]
 
 
@@ -178,27 +201,47 @@ def rss(url: str) -> list[dict]:
     return itens
 
 
+CONSULTA_ATIVO = {
+    "VALE3": "VALE3 OR \"mineradora Vale\" OR \"ações da Vale\"",
+    "ITUB4": "ITUB4 OR \"Itaú Unibanco\"",
+    "BBAS3": "BBAS3 OR \"Banco do Brasil\" ações",
+    "GGBR4": "GGBR4 OR Gerdau",
+    "SPXI11": "\"S&P 500\" \"Wall Street\"",
+}
+# nome da empresa no texto (sensível a maiúsculas) que, junto com um termo de mercado, indica o ativo
+NOME_ATIVO = {"VALE3": r"\bVale\b(?! a pena)", "ITUB4": r"\bItaú\b", "BBAS3": r"\bBanco do Brasil\b|\bBB\b",
+              "GGBR4": r"\bGerdau\b", "SPXI11": r"\bS&P 500\b"}
+MERCADO_TERMOS = re.compile(r"\b(aç(ão|ões)|bolsa|ibovespa|b3|dividend\w*|jcp|lucro|balanço|resultado|minério|mineradora|"
+                            r"preço-alvo|recomenda\w*|papéis|investidor\w*|mercado|trimestre|banco|siderúrgica|aço|wall street|índice)\b", re.I)
+FONTES_BOAS = ["infomoney", "valor", "money times", "exame", "estadão", "estadao", "folha", "o globo", "globo", "g1", "cnn",
+               "bloomberg", "reuters", "investnews", "seu dinheiro", "e-investidor", "brazil journal", "pipeline", "neofeed",
+               "bp money", "bpmoney", "suno", "mais retorno", "poder360", "uol", "época negócios", "forbes", "veja", "btg",
+               "xp ", "investing.com", "cnbc", "agência brasil", "agencia brasil", "istoé dinheiro", "istoe dinheiro",
+               "o especialista", "investidor10", "spacemoney", "times brasil", "cnn brasil", "metrópoles", "jota",
+               "valor investe", "the shift", "financial times", "wall street journal", "axios", "ap news", "bmc news"]
+TITULO_LIXO = re.compile(r"cotação e indicadores|resultados, dividendos|ao vivo|horóscopo|loteria|mega-sena|futebol", re.I)
+
+
+def fonte_boa(fonte: str) -> bool:
+    f = fonte.lower()
+    return any(k in f for k in FONTES_BOAS)
+
+
 def ativos_citados(texto: str) -> list[str]:
-    t = sem_acento(texto)
     achados = []
+    tem_mercado = bool(MERCADO_TERMOS.search(texto))
     for tk in CARTEIRA:
-        nome = sem_acento(NOMES.get(tk, ""))
-        chaves = {tk.lower(), nome}
-        if tk == "ITUB4":
-            chaves |= {"itau"}
-        if tk == "BBAS3":
-            chaves |= {"banco do brasil"}
-        if tk == "SPXI11":
-            chaves |= {"s&p 500"}
-        if any(k and re.search(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", t) for k in chaves):
+        if re.search(r"\b" + tk + r"\b", texto, re.I):
+            achados.append(tk)
+        elif tem_mercado and tk in NOME_ATIVO and re.search(NOME_ATIVO[tk], texto):
             achados.append(tk)
     return achados
 
 
 def tema(texto: str, padrao: str) -> str:
-    t = " " + sem_acento(texto) + " "
+    t = sem_acento(texto)
     for cat, chaves in TEMAS:
-        if any(k in t for k in chaves):
+        if any(re.search(r"(?<![a-z0-9])" + re.escape(k.strip()) + r"(?![a-z0-9])", t) for k in chaves):
             return cat
     return padrao
 
@@ -210,9 +253,7 @@ def chave(titulo: str) -> str:
 def coletar_noticias() -> None:
     brutas: list[tuple[dict, str]] = []
     for tk in CARTEIRA:
-        q = f"{tk} OR \"{NOMES.get(tk, tk)}\""
-        if tk == "SPXI11":
-            q = "\"S&P 500\" bolsa americana"
+        q = CONSULTA_ATIVO.get(tk, f"{tk} OR \"{NOMES.get(tk, tk)}\" ações")
         brutas += [(x, "Meus ativos") for x in rss_google(q)]
     for q, cat in BUSCAS:
         brutas += [(x, cat) for x in rss_google(q)]
@@ -225,11 +266,15 @@ def coletar_noticias() -> None:
     limite = agora - dt.timedelta(days=3)
     novas: dict[str, dict] = {}
     for x, cat in brutas:
-        if x["quando"] < limite or not x["titulo"]:
+        if x["quando"] < limite or not x["titulo"] or TITULO_LIXO.search(x["titulo"]):
+            continue
+        if x["fonte"] and not fonte_boa(x["fonte"]):
             continue
         texto = x["titulo"] + " " + x["resumo"]
         ativos = ativos_citados(texto)
-        categoria = "Meus ativos" if ativos else (cat if cat and cat != "Meus ativos" else tema(texto, ""))
+        if cat == "Meus ativos" and not ativos:
+            cat = ""  # busca do ativo que não fala do ativo: vale só se tiver outro tema
+        categoria = "Meus ativos" if ativos else (cat or tema(texto, ""))
         if not categoria:
             continue  # feed geral sem tema que interesse
         k = chave(x["titulo"])
@@ -269,7 +314,7 @@ def coletar_noticias() -> None:
 
 
 def rss_google(q: str) -> list[dict]:
-    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:3d", "hl": "pt-BR", "gl": "BR", "ceid": "BR:pt-419"})
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:2d", "hl": "pt-BR", "gl": "BR", "ceid": "BR:pt-419"})
     try:
         return rss(url)[:15]
     except Exception as e:
@@ -280,9 +325,9 @@ def rss_google(q: str) -> list[dict]:
 # ---------------------------------------------------------------- Focus
 def focus(indicador: str, ano: int) -> list[tuple[dt.date, float]]:
     filtro = f"Indicador eq '{indicador}' and DataReferencia eq '{ano}' and baseCalculo eq 0"
+    q = urllib.parse.quote
     url = ("https://olinda.bcb.gov.br/olinda/servico/Expectativas/versao/v1/odata/ExpectativasMercadoAnuais?"
-           + urllib.parse.urlencode({"$filter": filtro, "$orderby": "Data desc", "$top": "10",
-                                     "$select": "Data,Mediana", "$format": "json"}))
+           f"$filter={q(filtro)}&$orderby={q('Data desc')}&$top=10&$select=Data,Mediana&$format=json")
     linhas = json.loads(baixar(url)).get("value", [])
     return [(dt.date.fromisoformat(x["Data"][:10]), float(x["Mediana"])) for x in linhas]
 
