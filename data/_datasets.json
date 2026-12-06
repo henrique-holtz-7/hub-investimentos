@@ -88,7 +88,7 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2026-12-06T06:44:22Z",
+   "at": "2026-12-06T06:47:28Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-06T06:44:22Z",
+   "at": "2026-12-06T06:47:28Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-06T06:44:22Z",
+   "at": "2026-12-06T06:47:28Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -293,7 +293,7 @@
   "description": "Regressão dos retornos diários de cada ativo e da carteira contra o BOVA11, em excesso ao CDI, nos últimos dois anos; método do projeto Carteira vs BOVA11.",
   "file": "capm.json",
   "updated": {
-   "at": "2026-12-06T06:45:00Z",
+   "at": "2026-12-06T06:47:58Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   }
  },
@@ -302,7 +302,7 @@
   "description": "Volatilidade média ponderada das ações contra a volatilidade da carteira, e o risco não sistemático eliminado.",
   "file": "diversificacao.json",
   "updated": {
-   "at": "2026-12-06T06:45:00Z",
+   "at": "2026-12-06T06:47:58Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   }
  },
@@ -311,7 +311,7 @@
   "description": "R$ 100 aplicados há dois anos com os pesos de hoje, mantidos até hoje, contra BOVA11 e CDI.",
   "file": "carteira_bova.json",
   "updated": {
-   "at": "2026-12-06T06:45:00Z",
+   "at": "2026-12-06T06:47:58Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   }
  }
