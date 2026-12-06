@@ -59,8 +59,8 @@
   "title": "Indicadores das empresas",
   "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
   "updated": {
-   "at": "2026-12-04T21:50:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T06:33:44Z",
+   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "fundamentos.json"
  },
@@ -68,8 +68,8 @@
   "title": "Histórico do patrimônio",
   "description": "Patrimônio e valor aplicado a cada atualização, a partir da compra em 26/10/2026.",
   "updated": {
-   "at": "2026-12-04T21:50:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T06:33:44Z",
+   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "schedule": "Todo dia útil depois do fechamento, pela tarefa agendada",
   "staleAfterHours": 96,
@@ -79,8 +79,8 @@
   "title": "Ibovespa e CDI desde 2000",
   "description": "Retornos mensais do Ibovespa e do CDI de jan/2000 a out/2026, das tabelas da Mais Retorno, conferidos contra o total de cada ano.",
   "updated": {
-   "at": "2026-11-03T21:00:00Z",
-   "by": "Claude (Mais Retorno)"
+   "at": "2026-12-06T06:33:44Z",
+   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "ibov_historico.json"
  },
@@ -88,8 +88,8 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2026-12-04T10:47:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T06:33:44Z",
+   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
   "staleAfterHours": 72,
@@ -99,8 +99,8 @@
   "title": "Índices desde a compra",
   "description": "Ibovespa, S&P 500 e CDI no início (26/10/2026) e na cotação mais recente encontrada, buscados em notícias de mercado; a coluna fonte diz de onde veio cada número.",
   "updated": {
-   "at": "2026-12-04T21:50:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T06:33:44Z",
+   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "indices.json"
  },
@@ -146,8 +146,8 @@
   "title": "Posições na XP",
   "description": "Ações e ETF da carteira na XP (quantidade, preço médio, preço atual), conferidos com o extrato da B3. Preços pelo fechamento de 4/12 (BBAS3 de 3/12).",
   "updated": {
-   "at": "2026-12-04T21:50:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T06:33:44Z",
+   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "posicoes.json"
  },
@@ -182,8 +182,8 @@
   "title": "Radar de oportunidades",
   "description": "Ações fora da carteira que bancos globais passaram a preferir após a eleição (Suzano, Embraer, WEG, Petrobras, Bradesco), com tese, encaixe na carteira, riscos e fontes, resumidos por Claude de notícias.",
   "updated": {
-   "at": "2026-12-04T21:50:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T06:33:44Z",
+   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "radar.json"
  },
@@ -211,8 +211,8 @@
   "title": "Retornos mensais (5 anos)",
   "description": "Retorno mensal ajustado por proventos de VALE3, ITUB4, BBAS3 e GGBR4, S&P 500 Total Return em dólar, dólar, Ibovespa e CDI, de nov/2021 a out/2026, copiados das tabelas de rentabilidade da Mais Retorno e conferidos contra o total de cada ano.",
   "updated": {
-   "at": "2026-11-03T17:50:00Z",
-   "by": "Claude (Mais Retorno)"
+   "at": "2026-12-06T06:33:44Z",
+   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "retornos_mensais.json"
  },
@@ -220,8 +220,8 @@
   "title": "Retornos mensais do radar",
   "description": "Retorno mensal ajustado por proventos de SUZB3, EMBJ3, WEGE3, PETR4 e BBDC4 de nov/2021 a out/2026, das tabelas de rentabilidade da Mais Retorno, conferidos contra o total de cada ano.",
   "updated": {
-   "at": "2026-11-03T21:00:00Z",
-   "by": "Claude (Mais Retorno)"
+   "at": "2026-12-06T06:33:44Z",
+   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "retornos_radar.json"
  },

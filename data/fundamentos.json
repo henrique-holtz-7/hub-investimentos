@@ -4,10 +4,10 @@
   "indicador": "Cotação",
   "valor": 58.4,
   "formato": "brl",
-  "nota": "Fechamento de 4/12 (+1,13%)",
+  "nota": "Fechamento de 04/12 (+1,13%)",
   "data": "2026-12-04",
-  "fonte": "Money Times",
-  "url": "https://www.moneytimes.com.br/ibovespa-4-12-26-lils/"
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/VALE3.SA"
  },
  {
   "ativo": "VALE3",
@@ -62,12 +62,12 @@
  {
   "ativo": "ITUB4",
   "indicador": "Cotação",
-  "valor": 40.8,
+  "valor": 40.81,
   "formato": "brl",
-  "nota": "Fechamento de 4/12 (+0,37%; fechamento de 3/12 era R$ 40,65 pela Dados de Mercado)",
+  "nota": "Fechamento de 04/12 (+0,39%)",
   "data": "2026-12-04",
-  "fonte": "Investidor10",
-  "url": "https://investidor10.com.br/acoes/itub4/"
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ITUB4.SA"
  },
  {
   "ativo": "ITUB4",
@@ -122,12 +122,12 @@
  {
   "ativo": "BBAS3",
   "indicador": "Cotação",
-  "valor": 15.63,
+  "valor": 15.33,
   "formato": "brl",
-  "nota": "Fechamento de 3/12 (-4,23%); fechamento de 4/12 não encontrado (InfoMoney indicava -1,98% no dia, mínima R$ 15,30)",
-  "data": "2026-12-03",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
+  "nota": "Fechamento de 04/12 (-1,92%)",
+  "data": "2026-12-04",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BBAS3.SA"
  },
  {
   "ativo": "BBAS3",
@@ -182,12 +182,12 @@
  {
   "ativo": "GGBR4",
   "indicador": "Cotação",
-  "valor": 25.56,
+  "valor": 25.68,
   "formato": "brl",
-  "nota": "Fechamento de 4/12 (+1,63%)",
+  "nota": "Fechamento de 04/12 (+2,11%)",
   "data": "2026-12-04",
-  "fonte": "Investidor10",
-  "url": "https://investidor10.com.br/acoes/ggbr4/"
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GGBR4.SA"
  },
  {
   "ativo": "GGBR4",

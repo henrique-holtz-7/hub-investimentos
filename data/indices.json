@@ -5,10 +5,10 @@
   "inicio": "2026-10-26",
   "valor_inicio": 176608.23,
   "referencia": "2026-12-04",
-  "valor_referencia": 170284.48,
+  "valor_referencia": 170285.0,
   "taxa_anual": null,
   "dias_uteis": null,
-  "fonte": "Fechamento de 26/10 (BMC News); 4/12 170.284,48 pts, -0,25%, -3,56% na semana (Money Times; Cruzeiro FM confirma -0,25%)"
+  "fonte": "Fechamento de 26/10/2026: 176.608,23 pts; 04/12: 170.285,00 pts (-0,24% no dia), Yahoo Finance"
  },
  {
   "indicador": "S&P 500 (US$)",
@@ -19,17 +19,17 @@
   "valor_referencia": 7297.07,
   "taxa_anual": null,
   "dias_uteis": null,
-  "fonte": "Fechamento de 26/10 (AP via KRMG); 4/12 7.297,07 pts, -1,47% (Money Times)"
+  "fonte": "Fechamento de 26/10/2026: 7.676,77; 04/12: 7.297,07 (-1,47% no dia), Yahoo Finance"
  },
  {
   "indicador": "CDI",
   "tipo": "taxa",
   "inicio": "2026-10-26",
   "valor_inicio": null,
-  "referencia": "2026-12-04",
+  "referencia": "2026-12-03",
   "valor_referencia": null,
   "taxa_anual": 0.1365,
-  "dias_uteis": 27,
-  "fonte": "CDI de nov/2026 a 13,65% a.a. (Dados de Mercado; Selic mantida em 13,75%; próximo Copom 8–9/12), 27 dias úteis de 27/10 a 4/12 (2/11 e 20/11 feriados)"
+  "dias_uteis": 26,
+  "fonte": "CDI diário do Banco Central (SGS 12): 26 dias úteis de 27/10 a 03/12, acumulado +1,33%"
  }
 ]

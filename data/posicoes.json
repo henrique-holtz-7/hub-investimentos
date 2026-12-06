@@ -9,7 +9,7 @@
   "preco_atual": 58.4,
   "cotado_em": "2026-12-04T18:00:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 27/11 (-2,66%), Investidor10 (variação confirmada pela InfoMoney)"
+  "fonte_cotacao": "Fechamento de 04/12 (+1,13%), Yahoo Finance"
  },
  {
   "ativo": "SPXI11",
@@ -18,10 +18,10 @@
   "corretora": "XP",
   "quantidade": 1,
   "preco_medio": 56.6,
-  "preco_atual": 57.2,
+  "preco_atual": 57.07,
   "cotado_em": "2026-12-04T18:00:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "27/11 às 18h15 (-1,23%), página de cotações da B3 (Bora Investir)"
+  "fonte_cotacao": "Fechamento de 04/12 (-0,99%), Yahoo Finance"
  },
  {
   "ativo": "ITUB4",
@@ -30,10 +30,10 @@
   "corretora": "XP",
   "quantidade": 1,
   "preco_medio": 41.49,
-  "preco_atual": 40.8,
+  "preco_atual": 40.81,
   "cotado_em": "2026-12-04T18:00:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 27/11 (+0,61%), Investidor10"
+  "fonte_cotacao": "Fechamento de 04/12 (+0,39%), Yahoo Finance"
  },
  {
   "ativo": "BBAS3",
@@ -42,10 +42,10 @@
   "corretora": "XP",
   "quantidade": 2,
   "preco_medio": 16.88,
-  "preco_atual": 15.63,
-  "cotado_em": "2026-12-03T18:00:00-03:00",
+  "preco_atual": 15.33,
+  "cotado_em": "2026-12-04T18:00:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 27/11 (+1,69%), HG Brasil (mercado fechado, 18h)"
+  "fonte_cotacao": "Fechamento de 04/12 (-1,92%), Yahoo Finance"
  },
  {
   "ativo": "GGBR4",
@@ -54,9 +54,9 @@
   "corretora": "XP",
   "quantidade": 1,
   "preco_medio": 23.94,
-  "preco_atual": 25.56,
+  "preco_atual": 25.68,
   "cotado_em": "2026-12-04T18:00:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 27/11 (-1,55%), Investidor10"
+  "fonte_cotacao": "Fechamento de 04/12 (+2,11%), Yahoo Finance"
  }
 ]

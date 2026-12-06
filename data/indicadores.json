@@ -2,24 +2,24 @@
  {
   "grupo": "Brasil",
   "indicador": "Ibovespa",
-  "valor": 170703.08,
+  "valor": 170285.0,
   "formato": "pts",
-  "variacao": -0.0111,
-  "data": "2026-12-03",
-  "nota": "Fechamento de quinta (3), 3ª queda seguida; fiscal pesou e bancos lideraram as perdas",
-  "fonte": "Exame",
-  "url": "https://exame.com/invest/mercados/ibovespa-hoje-03-12-2026/"
+  "variacao": -0.0024,
+  "data": "2026-12-04",
+  "nota": "Fechamento",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/%5EBVSP"
  },
  {
   "grupo": "Brasil",
   "indicador": "Dólar",
-  "valor": 5.686,
+  "valor": 5.6585,
   "formato": "brl",
-  "variacao": 0.0177,
-  "data": "2026-12-03",
-  "nota": "Comercial à vista, 4ª alta seguida; dúvidas sobre o pacote fiscal",
-  "fonte": "Exame",
-  "url": "https://exame.com/invest/mercados/ibovespa-hoje-03-12-2026/"
+  "variacao": 0.0126,
+  "data": "2026-12-04",
+  "nota": "Fechamento",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BRL%3DX"
  },
  {
   "grupo": "Brasil",
@@ -123,35 +123,35 @@
  {
   "grupo": "Global",
   "indicador": "S&P 500",
-  "valor": 7405.98,
+  "valor": 7297.07,
   "formato": "pts",
-  "variacao": 0.0006,
-  "data": "2026-12-03",
-  "nota": "Fechamento de quinta; chips subiram 3,9%; Dow -0,20%",
-  "fonte": "N環球",
-  "url": "https://nglobenews.com/en/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"
+  "variacao": -0.0147,
+  "data": "2026-12-04",
+  "nota": "Fechamento",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/%5EGSPC"
  },
  {
   "grupo": "Global",
   "indicador": "Treasury 10 anos",
-  "valor": 0.05059,
+  "valor": 0.05022,
   "formato": "pct",
   "variacao": null,
-  "data": "2026-12-03",
-  "nota": "Fechamento de quinta, -1,7 ponto-base; segue acima de 5%",
-  "fonte": "The Weekend Spread",
-  "url": "https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026"
+  "data": "2026-12-04",
+  "nota": "Fechamento",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/%5ETNX"
  },
  {
   "grupo": "Global",
   "indicador": "VIX",
-  "valor": 18.4,
+  "valor": 21.67,
   "formato": "num",
-  "variacao": null,
-  "data": "2026-12-03",
-  "nota": "Fechamento de quinta",
-  "fonte": "The Weekend Spread",
-  "url": "https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026"
+  "variacao": 0.1739,
+  "data": "2026-12-04",
+  "nota": "Fechamento",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/%5EVIX"
  },
  {
   "grupo": "Commodities",
@@ -167,34 +167,34 @@
  {
   "grupo": "Commodities",
   "indicador": "Cobre",
-  "valor": 5.651,
+  "valor": 5.6555,
   "formato": "usd_lb",
-  "variacao": null,
-  "data": "2026-12-03",
-  "nota": "Comex, contrato de março, manhã de quinta; -12,8% em um mês",
-  "fonte": "Price Futures Group",
-  "url": "https://blog.pricegroup.com/2026/12/03/someone-wants-copper-manic-metals-report-12-03-2026/"
+  "variacao": 0.0067,
+  "data": "2026-12-04",
+  "nota": "Fechamento",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/HG%3DF"
  },
  {
   "grupo": "Commodities",
   "indicador": "Petróleo Brent",
-  "valor": 92.94,
+  "valor": 91.63,
   "formato": "num",
-  "variacao": -0.0251,
-  "data": "2026-12-03",
-  "nota": "US$ por barril; devolve parte da alta com Ormuz",
-  "fonte": "Exame",
-  "url": "https://exame.com/invest/mercados/ibovespa-hoje-03-12-2026/"
+  "variacao": -0.0141,
+  "data": "2026-12-04",
+  "nota": "Fechamento",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BZ%3DF"
  },
  {
   "grupo": "Commodities",
   "indicador": "Ouro",
-  "valor": 3757.7,
+  "valor": 3783.3,
   "formato": "num",
-  "variacao": 0.0213,
-  "data": "2026-12-03",
-  "nota": "US$ por onça, contrato de fevereiro; +US$ 78,20 no dia",
-  "fonte": "Price Futures Group",
-  "url": "https://blog.pricegroup.com/2026/12/03/someone-wants-copper-manic-metals-report-12-03-2026/"
+  "variacao": 0.0033,
+  "data": "2026-12-04",
+  "nota": "Fechamento",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GC%3DF"
  }
 ]

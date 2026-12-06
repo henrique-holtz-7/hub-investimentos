@@ -133,8 +133,8 @@
  },
  {
   "data": "2026-12-04",
-  "patrimonio": 213.22,
+  "patrimonio": 212.62,
   "aplicado": 218.66,
-  "nota": "Fechamento (BBAS3 com fechamento de 3/12, R$ 15,63; VALE3, ITUB4 e SPXI11 também corrigidos pelos fechamentos de 3/12 das fontes)"
+  "nota": "Fechamento (automático)"
  }
 ]
