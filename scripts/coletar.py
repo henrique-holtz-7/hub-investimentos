@@ -254,6 +254,14 @@ def coletar_proventos_e_indicadores() -> None:
 
 
 # ---------------------------------------------------------------- mapa do Ibovespa
+SETORES_B3 = {
+    "Bens Indls": "Bens industriais", "Cons N Básico": "Consumo não cíclico", "Cons N Cíclico": "Consumo não cíclico",
+    "Consumo Cíclico": "Consumo cíclico", "Financ e Outros": "Financeiro", "Financeiro e Outros": "Financeiro",
+    "Mats Básicos": "Materiais básicos", "Petróleo, Gás e Biocombustíveis": "Petróleo e gás", "Tec.Informação": "Tecnologia",
+    "Telecomunicação": "Telecomunicações", "Utilidade Públ": "Utilidade pública", "Diversos": "Diversos", "Saúde": "Saúde",
+}
+
+
 def carteira_ibov() -> list[dict]:
     """Carteira teórica do Ibovespa do dia, com setor e peso (site da B3)."""
     import base64
@@ -268,6 +276,7 @@ def carteira_ibov() -> list[dict]:
         except ValueError:
             peso = 0.0
         setor = str(r.get("segment") or r.get("sector") or "Outros").split("/")[0].strip()
+        setor = SETORES_B3.get(re.sub(r"\s+", " ", setor), setor)
         out.append({"ticker": r["cod"].strip(), "nome": str(r.get("asset", "")).strip().title(), "setor": setor or "Outros", "peso": peso})
     return out
 

@@ -2,7 +2,7 @@
  {
   "ticker": "ITUB4",
   "nome": "Itauunibanco",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.09163,
   "preco": 40.81,
   "var": 0.0039,
@@ -12,7 +12,7 @@
  {
   "ticker": "VALE3",
   "nome": "Vale",
-  "setor": "Mats Básicos",
+  "setor": "Materiais básicos",
   "peso": 0.09058,
   "preco": 58.4,
   "var": 0.0113,
@@ -22,7 +22,7 @@
  {
   "ticker": "PETR4",
   "nome": "Petrobras",
-  "setor": "Petróleo, Gás e Biocombustíveis",
+  "setor": "Petróleo e gás",
   "peso": 0.07751999999999999,
   "preco": 41.78,
   "var": 0.0094,
@@ -32,7 +32,7 @@
  {
   "ticker": "PETR3",
   "nome": "Petrobras",
-  "setor": "Petróleo, Gás e Biocombustíveis",
+  "setor": "Petróleo e gás",
   "peso": 0.048369999999999996,
   "preco": 47.09,
   "var": 0.0109,
@@ -42,7 +42,7 @@
  {
   "ticker": "AXIA3",
   "nome": "Axia Energia",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.046130000000000004,
   "preco": 48.13,
   "var": -0.0178,
@@ -52,7 +52,7 @@
  {
   "ticker": "SBSP3",
   "nome": "Sabesp",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.04262,
   "preco": 28.75,
   "var": 0.001,
@@ -62,7 +62,7 @@
  {
   "ticker": "ITSA4",
   "nome": "Itausa",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.03368,
   "preco": 13.39,
   "var": 0.0,
@@ -72,7 +72,7 @@
  {
   "ticker": "EMBJ3",
   "nome": "Embraer",
-  "setor": "Bens Indls",
+  "setor": "Bens industriais",
   "peso": 0.03338,
   "preco": 111.5,
   "var": -0.0006,
@@ -82,7 +82,7 @@
  {
   "ticker": "B3SA3",
   "nome": "B3",
-  "setor": "Financeiro e Outros",
+  "setor": "Financeiro",
   "peso": 0.03263,
   "preco": 15.56,
   "var": -0.0226,
@@ -92,7 +92,7 @@
  {
   "ticker": "BBDC4",
   "nome": "Bradesco",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.03077,
   "preco": 14.34,
   "var": -0.0144,
@@ -102,7 +102,7 @@
  {
   "ticker": "WEGE3",
   "nome": "Weg",
-  "setor": "Bens Indls",
+  "setor": "Bens industriais",
   "peso": 0.030459999999999997,
   "preco": 49.59,
   "var": 0.0131,
@@ -112,7 +112,7 @@
  {
   "ticker": "BPAC11",
   "nome": "Btgp Banco",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.02862,
   "preco": 56.95,
   "var": -0.0189,
@@ -122,7 +122,7 @@
  {
   "ticker": "ABEV3",
   "nome": "Ambev S/A",
-  "setor": "Cons N Cíclico",
+  "setor": "Consumo não cíclico",
   "peso": 0.02762,
   "preco": 16.24,
   "var": 0.0169,
@@ -132,7 +132,7 @@
  {
   "ticker": "ENEV3",
   "nome": "Eneva",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.02276,
   "preco": 28.23,
   "var": -0.0201,
@@ -142,7 +142,7 @@
  {
   "ticker": "EQTL3",
   "nome": "Equatorial",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.01915,
   "preco": 36.54,
   "var": -0.0156,
@@ -152,7 +152,7 @@
  {
   "ticker": "CPLE3",
   "nome": "Copel",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.01905,
   "preco": 15.25,
   "var": -0.0206,
@@ -162,7 +162,7 @@
  {
   "ticker": "PRIO3",
   "nome": "Prio",
-  "setor": "Petróleo, Gás e Biocombustíveis",
+  "setor": "Petróleo e gás",
   "peso": 0.01902,
   "preco": 60.0,
   "var": -0.0249,
@@ -172,7 +172,7 @@
  {
   "ticker": "BBAS3",
   "nome": "Brasil",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.01833,
   "preco": 15.33,
   "var": -0.0192,
@@ -192,7 +192,7 @@
  {
   "ticker": "VBBR3",
   "nome": "Vibra",
-  "setor": "Petróleo, Gás e Biocombustíveis",
+  "setor": "Petróleo e gás",
   "peso": 0.01591,
   "preco": 31.67,
   "var": 0.0147,
@@ -202,7 +202,7 @@
  {
   "ticker": "UGPA3",
   "nome": "Ultrapar",
-  "setor": "Petróleo, Gás e Biocombustíveis",
+  "setor": "Petróleo e gás",
   "peso": 0.01379,
   "preco": 30.69,
   "var": 0.0152,
@@ -212,7 +212,7 @@
  {
   "ticker": "GGBR4",
   "nome": "Gerdau",
-  "setor": "Mats Básicos",
+  "setor": "Materiais básicos",
   "peso": 0.01344,
   "preco": 25.68,
   "var": 0.0211,
@@ -222,7 +222,7 @@
  {
   "ticker": "SUZB3",
   "nome": "Suzano S.A.",
-  "setor": "Mats Básicos",
+  "setor": "Materiais básicos",
   "peso": 0.013420000000000001,
   "preco": 52.44,
   "var": 0.0071,
@@ -242,7 +242,7 @@
  {
   "ticker": "CSMG3",
   "nome": "Copasa",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.010289999999999999,
   "preco": 64.49,
   "var": 0.0053,
@@ -252,7 +252,7 @@
  {
   "ticker": "VIVT3",
   "nome": "Telef Brasil",
-  "setor": "Telecomunicação",
+  "setor": "Telecomunicações",
   "peso": 0.01027,
   "preco": 34.54,
   "var": -0.0063,
@@ -262,7 +262,7 @@
  {
   "ticker": "RAIL3",
   "nome": "Rumo S.A.",
-  "setor": "Bens Indls",
+  "setor": "Bens industriais",
   "peso": 0.00986,
   "preco": 16.67,
   "var": -0.0171,
@@ -272,7 +272,7 @@
  {
   "ticker": "BBSE3",
   "nome": "Bbseguridade",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.00923,
   "preco": 35.6,
   "var": -0.007,
@@ -292,7 +292,7 @@
  {
   "ticker": "CMIG4",
   "nome": "Cemig",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.008579999999999999,
   "preco": 11.18,
   "var": 0.0036,
@@ -302,7 +302,7 @@
  {
   "ticker": "BBDC3",
   "nome": "Bradesco",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.008060000000000001,
   "preco": 13.09,
   "var": -0.0195,
@@ -312,7 +312,7 @@
  {
   "ticker": "ENGI11",
   "nome": "Energisa",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.00782,
   "preco": 51.89,
   "var": -0.0265,
@@ -322,7 +322,7 @@
  {
   "ticker": "TOTS3",
   "nome": "Totvs",
-  "setor": "Tec.Informação",
+  "setor": "Tecnologia",
   "peso": 0.0072699999999999996,
   "preco": 33.5,
   "var": 0.0009,
@@ -332,7 +332,7 @@
  {
   "ticker": "TIMS3",
   "nome": "Tim",
-  "setor": "Telecomunicação",
+  "setor": "Telecomunicações",
   "peso": 0.006999999999999999,
   "preco": 21.45,
   "var": -0.0241,
@@ -342,7 +342,7 @@
  {
   "ticker": "MOTV3",
   "nome": "Motiva Sa",
-  "setor": "Bens Indls",
+  "setor": "Bens industriais",
   "peso": 0.006979999999999999,
   "preco": 16.55,
   "var": -0.0131,
@@ -352,7 +352,7 @@
  {
   "ticker": "ASAI3",
   "nome": "Assai",
-  "setor": "Cons N Cíclico",
+  "setor": "Consumo não cíclico",
   "peso": 0.00592,
   "preco": 10.53,
   "var": -0.0223,
@@ -362,7 +362,7 @@
  {
   "ticker": "ALOS3",
   "nome": "Allos",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.005540000000000001,
   "preco": 27.51,
   "var": -0.0179,
@@ -372,7 +372,7 @@
  {
   "ticker": "MBRF3",
   "nome": "Marfrig",
-  "setor": "Cons N  Básico",
+  "setor": "Consumo não cíclico",
   "peso": 0.00536,
   "preco": 17.33,
   "var": -0.0165,
@@ -382,7 +382,7 @@
  {
   "ticker": "KLBN11",
   "nome": "Klabin S/A",
-  "setor": "Mats Básicos",
+  "setor": "Materiais básicos",
   "peso": 0.00517,
   "preco": 15.62,
   "var": -0.0133,
@@ -392,7 +392,7 @@
  {
   "ticker": "ISAE4",
   "nome": "Isa Energia",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.00509,
   "preco": 26.33,
   "var": -0.0135,
@@ -402,7 +402,7 @@
  {
   "ticker": "SMFT3",
   "nome": "Smart Fit",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.0049,
   "preco": 20.1,
   "var": 0.009,
@@ -412,7 +412,7 @@
  {
   "ticker": "EGIE3",
   "nome": "Engie Brasil",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.00481,
   "preco": 25.8,
   "var": -0.0058,
@@ -422,7 +422,7 @@
  {
   "ticker": "CXSE3",
   "nome": "Caixa Seguri",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.00473,
   "preco": 18.76,
   "var": -0.0021,
@@ -442,7 +442,7 @@
  {
   "ticker": "SANB11",
   "nome": "Santander Br",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.00409,
   "preco": 27.3,
   "var": -0.0127,
@@ -452,7 +452,7 @@
  {
   "ticker": "GOAU4",
   "nome": "Gerdau Met",
-  "setor": "Mats Básicos",
+  "setor": "Materiais básicos",
   "peso": 0.00396,
   "preco": 11.39,
   "var": 0.0124,
@@ -462,7 +462,7 @@
  {
   "ticker": "MULT3",
   "nome": "Multiplan",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.0039000000000000003,
   "preco": 28.78,
   "var": 0.0056,
@@ -472,7 +472,7 @@
  {
   "ticker": "LREN3",
   "nome": "Lojas Renner",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.00367,
   "preco": 8.95,
   "var": -0.0176,
@@ -482,7 +482,7 @@
  {
   "ticker": "TAEE11",
   "nome": "Taesa",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.0036,
   "preco": 39.15,
   "var": -0.0134,
@@ -492,7 +492,7 @@
  {
   "ticker": "CSAN3",
   "nome": "Cosan",
-  "setor": "Petróleo, Gás e Biocombustíveis",
+  "setor": "Petróleo e gás",
   "peso": 0.00356,
   "preco": 3.72,
   "var": 0.0276,
@@ -502,7 +502,7 @@
  {
   "ticker": "CPFE3",
   "nome": "Cpfl Energia",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.0034300000000000003,
   "preco": 43.4,
   "var": 0.0037,
@@ -512,7 +512,7 @@
  {
   "ticker": "CMIN3",
   "nome": "Csnmineracao",
-  "setor": "Mats Básicos",
+  "setor": "Materiais básicos",
   "peso": 0.00321,
   "preco": 4.85,
   "var": -0.0281,
@@ -522,7 +522,7 @@
  {
   "ticker": "PSSA3",
   "nome": "Porto Seguro",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.00319,
   "preco": 42.36,
   "var": -0.0084,
@@ -542,7 +542,7 @@
  {
   "ticker": "IGTI11",
   "nome": "Iguatemi S.A",
-  "setor": "Financ e Outros",
+  "setor": "Financeiro",
   "peso": 0.00218,
   "preco": 23.52,
   "var": -0.0038,
@@ -552,7 +552,7 @@
  {
   "ticker": "CYRE3",
   "nome": "Cyrela Realt",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.00217,
   "preco": 20.18,
   "var": -0.0161,
@@ -562,7 +562,7 @@
  {
   "ticker": "CURY3",
   "nome": "Cury S/A",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.0017499999999999998,
   "preco": 25.81,
   "var": -0.0209,
@@ -572,7 +572,7 @@
  {
   "ticker": "BRAP4",
   "nome": "Bradespar",
-  "setor": "Mats Básicos",
+  "setor": "Materiais básicos",
   "peso": 0.0017100000000000001,
   "preco": 16.21,
   "var": -0.0067,
@@ -582,7 +582,7 @@
  {
   "ticker": "MGLU3",
   "nome": "Magaz Luiza",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.0016200000000000001,
   "preco": 9.92,
   "var": 0.0,
@@ -592,7 +592,7 @@
  {
   "ticker": "AURE3",
   "nome": "Auren",
-  "setor": "Utilidade Públ",
+  "setor": "Utilidade pública",
   "peso": 0.00159,
   "preco": 11.88,
   "var": -0.0341,
@@ -612,7 +612,7 @@
  {
   "ticker": "NATU3",
   "nome": "Natura",
-  "setor": "Cons N Cíclico",
+  "setor": "Consumo não cíclico",
   "peso": 0.0014099999999999998,
   "preco": 4.01,
   "var": -0.0407,
@@ -622,7 +622,7 @@
  {
   "ticker": "BRAV3",
   "nome": "Brava",
-  "setor": "Petróleo, Gás e Biocombustíveis",
+  "setor": "Petróleo e gás",
   "peso": 0.0013700000000000001,
   "preco": 11.76,
   "var": -0.0416,
@@ -632,7 +632,7 @@
  {
   "ticker": "DIRR3",
   "nome": "Direcional",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.00121,
   "preco": 8.83,
   "var": -0.0254,
@@ -652,7 +652,7 @@
  {
   "ticker": "USIM5",
   "nome": "Usiminas",
-  "setor": "Mats Básicos",
+  "setor": "Materiais básicos",
   "peso": 0.00106,
   "preco": 4.85,
   "var": 0.0041,
@@ -662,7 +662,7 @@
  {
   "ticker": "CSNA3",
   "nome": "Sid Nacional",
-  "setor": "Mats Básicos",
+  "setor": "Materiais básicos",
   "peso": 0.0010299999999999999,
   "preco": 3.37,
   "var": -0.0288,
@@ -672,7 +672,7 @@
  {
   "ticker": "POMO4",
   "nome": "Marcopolo",
-  "setor": "Bens Indls",
+  "setor": "Bens industriais",
   "peso": 0.00097,
   "preco": 3.16,
   "var": -0.0733,
@@ -682,7 +682,7 @@
  {
   "ticker": "MRVE3",
   "nome": "Mrv",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.00086,
   "preco": 5.45,
   "var": 0.0055,
@@ -702,7 +702,7 @@
  {
   "ticker": "VIVA3",
   "nome": "Vivara S.A.",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.0008,
   "preco": 15.3,
   "var": -0.0091,
@@ -712,7 +712,7 @@
  {
   "ticker": "AZZA3",
   "nome": "Azzas 2154",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.00079,
   "preco": 14.45,
   "var": 0.0418,
@@ -722,7 +722,7 @@
  {
   "ticker": "TEND3",
   "nome": "Tenda",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.00079,
   "preco": 15.74,
   "var": -0.0175,
@@ -732,7 +732,7 @@
  {
   "ticker": "BEEF3",
   "nome": "Minerva",
-  "setor": "Cons N  Básico",
+  "setor": "Consumo não cíclico",
   "peso": 0.0007000000000000001,
   "preco": 3.77,
   "var": 0.008,
@@ -742,7 +742,7 @@
  {
   "ticker": "CEAB3",
   "nome": "Cea Modas",
-  "setor": "Consumo Cíclico",
+  "setor": "Consumo cíclico",
   "peso": 0.00067,
   "preco": 7.83,
   "var": -0.0139,
