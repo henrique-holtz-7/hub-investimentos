@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-06T06:47:28Z",
+   "at": "2026-12-06T06:53:00Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-06T06:47:28Z",
+   "at": "2026-12-06T06:53:00Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",

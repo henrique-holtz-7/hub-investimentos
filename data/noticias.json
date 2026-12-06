@@ -1,6 +1,6 @@
 [
  {
-  "categoria": "Global",
+  "categoria": "Commodities",
   "data": "2026-12-05",
   "titulo": "Dow Jones sobe na contramão de Wall Street com petróleo em alta e Nvidia sob pressão",
   "resumo": "",
@@ -52,7 +52,7 @@
   "hora": "19:56"
  },
  {
-  "categoria": "Macro Brasil",
+  "categoria": "Juros, bonds e crédito",
   "data": "2026-12-05",
   "titulo": "PIB encolhe mais que o esperado e pressiona Tesouro Direto; veja as taxas",
   "resumo": "",
@@ -104,7 +104,7 @@
   "hora": "11:37"
  },
  {
-  "categoria": "Commodities",
+  "categoria": "Macro Brasil",
   "data": "2026-12-05",
   "titulo": "Economistas alertam que choques de preços devem levar inflação ao pico de quatro anos",
   "resumo": "",
@@ -141,6 +141,19 @@
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYmx0NmY4dlFlVENSRTI2MTdKSVRoVXNGVzl4cEhuUmRTdWVGaHVYSnVoblR2ZDVuNC1uZDExX29LSGZualpUOVVYU0xwUGZGRnctZ3hPakJJZnYzTzJDNFQzWDRRTGhvVzVwQmFUZ3JubDN2UGVhNXJtZ2plMTA5LWQ4SDdZTUhWaTNRTlpJNmpybDNMNFI1SlJTZjBUc0I0NkxLeDF5SnJkVWg5R3JHN20yczlkSnBNY1dCZUR6UVNBNEFjWlZsQ216c3FVQQ?oc=5",
   "auto": true,
   "hora": "08:03"
+ },
+ {
+  "categoria": "Global",
+  "data": "2026-12-05",
+  "titulo": "Wall Street terá pregão de 23 horas a partir de domingo; entenda o que muda",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "CNN Brasil",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZFEzS0I5VzVJUDl3NFQxNzRCekN0M2c5bHpHblpiSVAyUGtSbjBjZFJPaHR6blNicFcxOVFFTk1IZEM5dmVLNTItbmdIaEdyeUJnWEVnS2ZkS3ZVUzFzSW40c0hkMEo2OEROV0xGMjJYUnhvSGQ1M3BzYzYxOXo0ZGd6TkI4NjNiV0tkQWswd3FOQTlVTUYzRGdRRWQ0eENPU1lEZWEtQVBhSFVNdVBoNG1wc0toZzJnclNfX3gwc0FTNmlwSXc?oc=5",
+  "auto": true,
+  "hora": "07:07"
  },
  {
   "categoria": "Meus ativos",
@@ -455,7 +468,7 @@
   "hora": "16:51"
  },
  {
-  "categoria": "Macro Brasil",
+  "categoria": "Global",
   "data": "2026-12-04",
   "titulo": "Super Quarta: Fed e Copom decidem juros em semana de inflação e indicadores econômicos",
   "resumo": "",
@@ -611,19 +624,6 @@
   "hora": "11:00"
  },
  {
-  "categoria": "Global",
-  "data": "2026-12-04",
-  "titulo": "Tempo real: Wall Street pressiona e Ibovespa fecha em queda aos 170 mil pontos; dólar tem leve alta e fecha a R$ 5,70",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Money Times",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Nci0yMmZ1blY5WFdSNlFuQ0JTbmJjeWNtZUZJaVlUOUc1U0J3WV9XcmJBekYyNkxaNHIzM280Yjh6dUdWZWpaQWNWVXh2dTNwbDBvUnExT0hXQ1Vqa2puZzd0eVMyUFQ1QWxmZkpmdTU2QmFtWkpF?oc=5",
-  "auto": true,
-  "hora": "10:52"
- },
- {
   "categoria": "Macro Brasil",
   "data": "2026-12-04",
   "titulo": "Itaú vê características de estagflação em 2027 e Selic parada em 13,75%",
@@ -678,6 +678,19 @@
  {
   "categoria": "Commodities",
   "data": "2026-12-04",
+  "titulo": "Juros dos Treasuries têm leve viés de queda antes do ‘payroll’, com recuo no petróleo e ações de tech",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Valor Econômico",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNU1ctc0RScVlQYklhTWFiSXdZQ3k1aFczRGJDQnpNWjdXMVYtVlE1cm91VHk3dy1vdlN1VHA0WjBHTWlWR0Radk5QdWNQQmF5SXdYbGF2bEZNQ1pURU1YNl9lTkYzSlVFTzZGaEJGNERfNGJLVHVKc05fbDg1YlhGTFg0MzEzQXZxeG51RG9uU080QzVqQ2loTEhLQ2FxRk40amJNMGY0al9aUHlqaVM5Tk9fdElZbVBRRW8xRXd6RnBHMHU0aV9kUnlHMUJRSlFZU3RDcWMwOTZWa2NYVjBSU1d6TzQ5UdIB9AFBVV95cUxOZURYcXVMclJfTjQxZEJKbHVpbTBQbWp6UHJLNEJFekR6ZGpDdzdmdFNDQWREMTMtV3lDR2VfMGs0S2tBSHFUSlo4MFNDaE5qdU5uVmNxODhIcVBhVXY4VzFmb2F6bFY5bU9oRG1YeTA2S3h0ZlF5aDVmM3k2V3NEamgxUmsyZ2J3UE54WXlYX2FlZjBaLVpuZkRocUgzV1g3MXlpdXo1TDd4T1RSX05GQkE1NXdYMFV1QnJrd2R4b25PM3dWbW0zYXdPWUJkcElTbmc2bHlOZWtZWlpJbm1XajVwY2x3WnZ0NEk5eEVQekZPendm?oc=5",
+  "auto": true,
+  "hora": "09:46"
+ },
+ {
+  "categoria": "Commodities",
+  "data": "2026-12-04",
   "titulo": "Petróleo amplia perdas com projeções de expansão da oferta global",
   "resumo": "",
   "impacto": "",
@@ -713,6 +726,19 @@
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd213SkFBRnBDTUx3T25aMHc5THM1UmdCdHN2emNKRk5waHJsa3AwZGhXWUJlSkNSY1d2dkVhU25fMGpSeUliZndwYmMxLUNNWG9hS3AzMVU4NnRCWmZwSGhKSkJWUTNiWDhCLWFFSmNtVWJoSHBxbklWVTZpQ25ndWlLemUzVlhxRno0dzh0OUwxYUNMWGRzcW1PRWNHRk1JQlc1bmR1TdIBrAFBVV95cUxOUV9fTW9JaTFDbFBGVEhPRlQzcnJCRS1nbnJ6ek1mYV9vX1R3c2JYNnRGMnktQ21WRnI3OUtSRDlXVk42LWtCdU1vTHA2b3FXTVhIbC1LUTFWYUxIY1N3VW1qUFJoQ3Q4LXhGdHo3X3VwT1JnbTUyUnFfeVhhcjU0QllCWDA4VVc0Nld3ZDhLQTExZ0d1VWltc20zMDJfcDRKWE9TTXFmenlRQTBH?oc=5",
   "auto": true,
   "hora": "09:26"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2026-12-04",
+  "titulo": "OCDE: Brasil resistiu às instabilidades, mas Selic, inflação e dívida pesam no crescimento",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Exame",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX0FaejVodW5PWDlQZ3kxalR3eXNEaS1jTVJwLVpUaEhfNVJEejFUUUZSbE5HelhDSWVSc193Rjk0MHhKU2tqSnFUdFFGUTE5TFhSWG9NanlackFUdlJuNlM1QzZQRUFnRmIxTENfQzQ0aHU3bVlFekFwakozSFhYalN4Mm1WekVHZXppaUZ2Qm1qQlpmWUtSTFJfMWlDMG9WWVA1dG44UUlVVjloaE96bEFPV0Z4Zw?oc=5",
+  "auto": true,
+  "hora": "08:23"
  },
  {
   "categoria": "Commodities",
