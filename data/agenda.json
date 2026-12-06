@@ -1,0 +1,224 @@
+[
+ {
+  "data": "2026-11-27",
+  "evento": "IGP-M de novembro (FGV)",
+  "por_que": "Inflação de atacado; reajusta aluguéis e alguns contratos.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-11-27",
+  "evento": "Bolsa americana fecha mais cedo (15h de Brasília)",
+  "por_que": "Saiu: S&P 500 subiu 1,60% e ganhou 5,60% na semana.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-11-27",
+  "evento": "Desemprego (Pnad, 9h) e resultado fiscal de outubro (8h30)",
+  "por_que": "Projeção de 5,1% para o desemprego; o fiscal entra na conta do novo ministro.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-11-29",
+  "evento": "Reunião da OPEP+ sobre cotas de 2027",
+  "por_que": "Saiu: sem acordo; cotas de 2027 ficaram para junho e as metas atuais valem no 1º tri.",
+  "categoria": "Commodities"
+ },
+ {
+  "data": "2026-11-30",
+  "evento": "Data-com do JCP mensal do Itaú",
+  "por_que": "Seu ativo: quem tiver ITUB4 no fim do dia recebe R$ 0,015 líquido por ação em 4/1.",
+  "categoria": "Meus ativos"
+ },
+ {
+  "data": "2026-11-30",
+  "evento": "Boletim Focus",
+  "por_que": "Saiu: IPCA 2026 subiu a 5,17%, IPCA 2027 a 5,19% e dólar a R$ 5,60.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-11-30",
+  "evento": "Prazo para Trabuco responder ao convite para a Fazenda",
+  "por_que": "Saiu: o governo oficializou Trabuco em nota; ele assume em 2027.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-11-30",
+  "evento": "Resultado fiscal de outubro (8h30) e Caged (14h30)",
+  "por_que": "Saiu: Caged de só 3,3 mil vagas; superávit de R$ 49,1 bi; dívida bruta em 83,7% do PIB.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-01",
+  "evento": "Pagamento do JCP mensal do Itaú",
+  "por_que": "Seu ativo: JCP com data-com em 30/10, já garantido.",
+  "categoria": "Meus ativos"
+ },
+ {
+  "data": "2026-12-01",
+  "evento": "Trabuco e Durigan no almoço da Febraban (11h30, SP)",
+  "por_que": "Saiu: fala sem medidas concretas; Ibovespa caiu 2,08% e Itaú 3,34%.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-01",
+  "evento": "ISM industrial e vagas JOLTS dos EUA (12h)",
+  "por_que": "Saiu: ISM em 55,4 e 7,74 milhões de vagas; Treasury de 10 anos voltou acima de 5%.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-01",
+  "evento": "Vale Day em Nova York",
+  "por_que": "Saiu: minério de 325 a 340 Mt em 2027, C1 de US$ 22 a 23,50/t e capex de US$ 5,3 a 5,7 bi.",
+  "categoria": "Meus ativos"
+ },
+ {
+  "data": "2026-12-01",
+  "evento": "PMI industrial RatingDog da China",
+  "por_que": "Saiu: 51,6 em novembro, ante 52,0; pesa sobre minério e aço.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-02",
+  "evento": "PIB do 3º trimestre (IBGE, 9h)",
+  "por_que": "Saiu: -0,4% no trimestre, pior que o esperado; 1ª queda desde 2021.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-02",
+  "evento": "Relatório ADP de emprego privado dos EUA",
+  "por_que": "Saiu: 76 mil vagas, ante 80 mil esperadas; Treasury de 10 anos foi a 5,076%.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-03",
+  "evento": "Produção industrial de outubro (IBGE, 9h)",
+  "por_que": "Saiu: -0,2% no mês, ante alta esperada de 0,5%; 3ª queda seguida.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-03",
+  "evento": "Jensen Huang, da Nvidia, depõe no Senado dos EUA (10h em Washington)",
+  "por_que": "Saiu: Huang negou ter mentido sobre desvio de chips; Nvidia caiu 0,81%.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-03",
+  "evento": "Durigan leva a Lula o texto da PEC fiscal",
+  "por_que": "Saiu: Lula fechou com Alcolumbre e Motta o anúncio do pacote para 4/12.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-04",
+  "evento": "Payroll dos EUA (novembro)",
+  "por_que": "Sai às 10h30 de Brasília; consenso de 90 mil vagas e desemprego em 4,1%. Último dado antes do Fed.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-04",
+  "evento": "Investor Day da Gerdau (cancelado)",
+  "por_que": "Seu ativo: a Gerdau cancelou o evento; não haverá encontro com investidores nesta data.",
+  "categoria": "Meus ativos"
+ },
+ {
+  "data": "2026-12-04",
+  "evento": "Anúncio da 2ª etapa do pacote fiscal",
+  "por_que": "PEC e projeto de lei com corte de emendas e gatilhos de gastos; mexe com juros, dólar e bancos.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-04",
+  "evento": "Balança comercial de novembro",
+  "por_que": "Bradesco projeta superávit de US$ 8,7 bilhões.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-07",
+  "evento": "Boletim Focus",
+  "por_que": "Última leitura antes do Copom de 8 e 9/12.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-07",
+  "evento": "Prazo para pedidos de fala sobre as novas tarifas dos EUA",
+  "por_que": "Primeira etapa da consulta sobre a tarifa de 10% em aviões do Brasil.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-09",
+  "evento": "Decisão do Fed (reunião de 8 e 9/12)",
+  "por_que": "Mercado vê cerca de 90% de chance de alta de 0,25 ponto; mexe com o SPXI11.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-09",
+  "evento": "Decisão do Copom (última do ano)",
+  "por_que": "Reunião de 8 e 9/12.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-10",
+  "evento": "CPI dos EUA (novembro)",
+  "por_que": "Sai um dia depois da decisão do Fed.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-11",
+  "evento": "IPCA de novembro (IBGE)",
+  "por_que": "Inflação oficial; sai dois dias depois do Copom.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-14",
+  "evento": "Boletim Focus",
+  "por_que": "Mostra a reação das expectativas ao Copom.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-15",
+  "evento": "Pagamento do dividendo da Gerdau",
+  "por_que": "Seu ativo: R$ 0,34 por ação, já garantido (data-com foi 10/11).",
+  "categoria": "Meus ativos"
+ },
+ {
+  "data": "2026-12-15",
+  "evento": "Assembleia do Santander aprova aumento de capital para a OPA do Santander Brasil",
+  "por_que": "Maior operação de M&A bancário do ano no Brasil.",
+  "categoria": "M&A"
+ },
+ {
+  "data": "2026-12-15",
+  "evento": "Ata do Copom",
+  "por_que": "Detalha a decisão de 8 e 9/12 e os próximos passos dos juros.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-15",
+  "evento": "Prazo político para a PEC que limita gastos obrigatórios",
+  "por_que": "Peça central do ajuste fiscal; afeta juros e bancos.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-17",
+  "evento": "Secretário de Comércio dos EUA, Lutnick, convocado ao Senado",
+  "por_que": "Tema de chips e China, que mexe com Nvidia e o SPXI11.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-21",
+  "evento": "Boletim Focus",
+  "por_que": "Penúltima leitura do ano das expectativas de inflação e Selic.",
+  "categoria": "Macro Brasil"
+ },
+ {
+  "data": "2026-12-30",
+  "evento": "Fim do prazo de comentários sobre as tarifas dos EUA",
+  "por_que": "Decisão final pode sair em janeiro, após audiência em 14/1.",
+  "categoria": "Global"
+ },
+ {
+  "data": "2026-12-30",
+  "evento": "Data-com do JCP mensal do Itaú",
+  "por_que": "Seu ativo: quem tiver ITUB4 no fim do dia recebe R$ 0,015 líquido por ação em 1/2/2027.",
+  "categoria": "Meus ativos"
+ }
+]

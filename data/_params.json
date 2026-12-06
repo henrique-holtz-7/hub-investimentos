@@ -1,0 +1,15 @@
+{
+ "alvo": "Mesmo risco, mais retorno",
+ "aporte": 1000,
+ "ativo": "VALE3",
+ "proj_anos": 20,
+ "proj_aporte": 500,
+ "proj_meta": 100000,
+ "proj_ret": 5,
+ "rf_anos": 2,
+ "rf_cdb": 110,
+ "rf_cdi": 13.5,
+ "rf_ipca": 4.76,
+ "rf_lci": 92,
+ "rf_valor": 10000
+}

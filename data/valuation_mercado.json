@@ -1,0 +1,50 @@
+[
+ {
+  "item": "Ibovespa",
+  "metrica": "P/L projetado",
+  "valor": 7.0,
+  "formato": "x",
+  "referencia": 10.5,
+  "ref_nome": "média de 10 anos (Citi)",
+  "data": "2026-11-18",
+  "fonte": "Goldman Sachs via TV Sim Brasil",
+  "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/18/goldman-sachs-rebaixa-bolsa-brasileira-pib-fraco",
+  "nota": "Lucro estimado, cerca de 7x segundo o Goldman (Citi via 7,3x em 17/11)"
+ },
+ {
+  "item": "Ibovespa",
+  "metrica": "Prêmio de risco",
+  "valor": 0.045,
+  "formato": "pct",
+  "referencia": null,
+  "ref_nome": "",
+  "data": "2026-11-03",
+  "fonte": "XP via InfoMoney",
+  "url": "https://www.infomoney.com.br/mercados/xp-rebaixa-bolsa-para-neutra-apos-tombo-pos-eleicao-e-ve-ibovespa-a-200-mil-pontos-em-2027/",
+  "nota": "Calculado pela XP"
+ },
+ {
+  "item": "Ibovespa",
+  "metrica": "P/L antes da eleição",
+  "valor": 10,
+  "formato": "x",
+  "referencia": 11,
+  "ref_nome": "média de longo prazo (Inter)",
+  "data": "2026-10-16",
+  "fonte": "Inter via Money Times",
+  "url": "https://www.moneytimes.com.br/nao-e-hora-de-vender-bolsa-inter-eleva-projecao-do-ibovespa-para-240-mil-pontos-lils/",
+  "nota": "Pouco acima de 10 vezes, com o Ibovespa em 205 mil pontos"
+ },
+ {
+  "item": "S&P 500",
+  "metrica": "P/L projetado",
+  "valor": 21,
+  "formato": "x",
+  "referencia": null,
+  "ref_nome": "",
+  "data": "2026-05-28",
+  "fonte": "Goldman Sachs",
+  "url": "https://www.goldmansachs.com/insights/articles/s-and-p-500-forecast-to-climb-as-earnings-growth-powers-stocks-higher",
+  "nota": "Lucro projetado"
+ }
+]

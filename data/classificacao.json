@@ -1,0 +1,32 @@
+[
+{
+"ativo": "VALE3",
+"setor": "Mineração",
+"exposicao_dolar": "Alta (exportadora)",
+"nota": "Exportadora: vende minério cotado em dólar"
+},
+{
+"ativo": "GGBR4",
+"setor": "Siderurgia",
+"exposicao_dolar": "Relevante",
+"nota": "Parte relevante da receita vem de operações nos EUA e exportações"
+},
+{
+"ativo": "ITUB4",
+"setor": "Bancos",
+"exposicao_dolar": "Baixa",
+"nota": "Receita concentrada no Brasil, em reais"
+},
+{
+"ativo": "BBAS3",
+"setor": "Bancos",
+"exposicao_dolar": "Baixa",
+"nota": "Receita concentrada no Brasil, em reais"
+},
+{
+"ativo": "SPXI11",
+"setor": "Ações dos EUA",
+"exposicao_dolar": "Total",
+"nota": "Replica o S&P 500 sem proteção cambial"
+}
+]

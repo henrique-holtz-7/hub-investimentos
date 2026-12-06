@@ -1,0 +1,282 @@
+[
+ {
+  "ativo": "VALE3",
+  "indicador": "Cotação",
+  "valor": 58.4,
+  "formato": "brl",
+  "nota": "Fechamento de 4/12 (+1,13%)",
+  "data": "2026-12-04",
+  "fonte": "Money Times",
+  "url": "https://www.moneytimes.com.br/ibovespa-4-12-26-lils/"
+ },
+ {
+  "ativo": "VALE3",
+  "indicador": "Valor de mercado",
+  "valor": 259.29,
+  "formato": "bi",
+  "nota": "Pelo preço de 4/12 (Investidor10, R$ 58,41)",
+  "data": "2026-12-04",
+  "fonte": "Investidor10",
+  "url": "https://investidor10.com.br/acoes/vale3/"
+ },
+ {
+  "ativo": "VALE3",
+  "indicador": "P/L",
+  "valor": 126.5,
+  "formato": "x",
+  "nota": "Distorcido: lucro contábil de 12 meses muito baixo",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/vale3"
+ },
+ {
+  "ativo": "VALE3",
+  "indicador": "P/VP",
+  "valor": 1.42,
+  "formato": "x",
+  "nota": "",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/vale3"
+ },
+ {
+  "ativo": "VALE3",
+  "indicador": "Margem Ebitda ajustada",
+  "valor": 0.3893,
+  "formato": "pct",
+  "nota": "12 meses",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/vale3"
+ },
+ {
+  "ativo": "VALE3",
+  "indicador": "Dívida líquida",
+  "valor": 67.85,
+  "formato": "bi",
+  "nota": "3º tri 2026",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/vale3"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "Cotação",
+  "valor": 40.8,
+  "formato": "brl",
+  "nota": "Fechamento de 4/12 (+0,37%; fechamento de 3/12 era R$ 40,65 pela Dados de Mercado)",
+  "data": "2026-12-04",
+  "fonte": "Investidor10",
+  "url": "https://investidor10.com.br/acoes/itub4/"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "Valor de mercado",
+  "valor": 449.89,
+  "formato": "bi",
+  "nota": "Estimado pelo preço de 4/12 (proporcional ao valor de 3/12 da Dados de Mercado, R$ 448,24 bi a R$ 40,65)",
+  "data": "2026-12-04",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "P/L",
+  "valor": 9.83,
+  "formato": "x",
+  "nota": "12 meses até o 3º tri",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "P/VP",
+  "valor": 2.1,
+  "formato": "x",
+  "nota": "",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "ROE",
+  "valor": 0.2137,
+  "formato": "pct",
+  "nota": "12 meses",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "Lucro em 12 meses",
+  "valor": 46.61,
+  "formato": "bi",
+  "nota": "",
+  "data": "2026-06-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "Cotação",
+  "valor": 15.63,
+  "formato": "brl",
+  "nota": "Fechamento de 3/12 (-4,23%); fechamento de 4/12 não encontrado (InfoMoney indicava -1,98% no dia, mínima R$ 15,30)",
+  "data": "2026-12-03",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "Valor de mercado",
+  "valor": 89.57,
+  "formato": "bi",
+  "nota": "Pelo preço de 3/12 (Dados de Mercado)",
+  "data": "2026-12-03",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "P/L",
+  "valor": 6.39,
+  "formato": "x",
+  "nota": "12 meses até o 3º tri, pela cotação de 18/11",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "P/VP",
+  "valor": 0.45,
+  "formato": "x",
+  "nota": "Pela cotação de 18/11",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "ROE",
+  "valor": 0.0699,
+  "formato": "pct",
+  "nota": "12 meses até o 3º tri; no 3º tri o ROE anualizado caiu para 2,8% (Exame)",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "Inadimplência",
+  "valor": 0.0608,
+  "formato": "pct",
+  "nota": "Acima de 90 dias, setembro de 2026 (era 4,51% um ano antes); agro 6,92%, pessoa física 9,14%",
+  "data": "2026-09-30",
+  "fonte": "Exame",
+  "url": "https://exame.com/invest/mercados/banco-do-brasil-ve-lucro-cair-66-no-3o-tri-e-corta-pela-metade-a-previsao-para-2026/"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "Cotação",
+  "valor": 25.56,
+  "formato": "brl",
+  "nota": "Fechamento de 4/12 (+1,63%)",
+  "data": "2026-12-04",
+  "fonte": "Investidor10",
+  "url": "https://investidor10.com.br/acoes/ggbr4/"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "Valor de mercado",
+  "valor": 47.66,
+  "formato": "bi",
+  "nota": "Pelo preço de 4/12 (Investidor10)",
+  "data": "2026-12-04",
+  "fonte": "Investidor10",
+  "url": "https://investidor10.com.br/acoes/ggbr4/"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "P/L",
+  "valor": 18.15,
+  "formato": "x",
+  "nota": "12 meses até o 3º tri; lucro do ciclo fraco no Brasil",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/ggbr4"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "P/VP",
+  "valor": 0.9,
+  "formato": "x",
+  "nota": "",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/ggbr4"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "ROE",
+  "valor": 0.0501,
+  "formato": "pct",
+  "nota": "12 meses",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/ggbr4"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "Margem Ebitda",
+  "valor": 0.1255,
+  "formato": "pct",
+  "nota": "12 meses",
+  "data": "2026-06-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/ggbr4"
+ },
+ {
+  "ativo": "SPXI11",
+  "indicador": "Patrimônio do fundo",
+  "valor": 1.96,
+  "formato": "bi",
+  "nota": "",
+  "data": "2026-10-22",
+  "fonte": "Mais Retorno",
+  "url": "https://maisretorno.com/fundo/it-now-sp500-trn-indice"
+ },
+ {
+  "ativo": "SPXI11",
+  "indicador": "Cotistas",
+  "valor": 25790,
+  "formato": "int",
+  "nota": "",
+  "data": "2026-10-22",
+  "fonte": "Mais Retorno",
+  "url": "https://maisretorno.com/fundo/it-now-sp500-trn-indice"
+ },
+ {
+  "ativo": "SPXI11",
+  "indicador": "Taxa de administração",
+  "valor": 0.0021,
+  "formato": "pct",
+  "nota": "Dado de 2020, confirme no site do Itaú",
+  "data": "2020-09-03",
+  "fonte": "Mais Retorno",
+  "url": "https://maisretorno.com/portal/ivvb11-ou-spxi11-qual-a-melhor-etf-de-sp500"
+ },
+ {
+  "ativo": "SPXI11",
+  "indicador": "P/L do S&P 500",
+  "valor": 21,
+  "formato": "x",
+  "nota": "Projetado pelo Goldman",
+  "data": "2026-05-28",
+  "fonte": "Goldman Sachs",
+  "url": "https://www.goldmansachs.com/insights/articles/s-and-p-500-forecast-to-climb-as-earnings-growth-powers-stocks-higher"
+ }
+]

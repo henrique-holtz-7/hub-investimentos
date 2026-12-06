@@ -1,0 +1,56 @@
+[
+ {
+  "produto": "Tesouro Selic",
+  "indexador": "pos",
+  "taxa": 1.0,
+  "ir": "regressivo",
+  "custodia": "selic",
+  "nota": "Liquidez diária; base da reserva de emergência",
+  "fonte": "Tesouro Direto / B3"
+ },
+ {
+  "produto": "CDB",
+  "indexador": "pos_cdb",
+  "taxa": null,
+  "ir": "regressivo",
+  "custodia": "nao",
+  "nota": "% do CDI que você escolhe acima; garantido pelo FGC até R$ 250 mil",
+  "fonte": "Exemplo"
+ },
+ {
+  "produto": "LCI / LCA",
+  "indexador": "pos_lci",
+  "taxa": null,
+  "ir": "isento",
+  "custodia": "nao",
+  "nota": "% do CDI que você escolhe acima; isenta de IR; FGC",
+  "fonte": "Exemplo"
+ },
+ {
+  "produto": "Tesouro Prefixado 2029",
+  "indexador": "pre",
+  "taxa": 0.1375,
+  "ir": "regressivo",
+  "custodia": "tesouro",
+  "nota": "Taxa da abertura de 3/12; levado até o vencimento",
+  "fonte": "InvestNews / Tesouro Direto"
+ },
+ {
+  "produto": "Tesouro IPCA+",
+  "indexador": "ipca",
+  "taxa": 0.0746,
+  "ir": "regressivo",
+  "custodia": "tesouro",
+  "nota": "IPCA+ 2032, taxa da abertura de 3/12; levado até o vencimento",
+  "fonte": "InvestNews / Tesouro Direto"
+ },
+ {
+  "produto": "Debênture incentivada",
+  "indexador": "ipca",
+  "taxa": 0.0808,
+  "ir": "isento",
+  "custodia": "nao",
+  "nota": "Média de 213 papéis em 8/10; tem risco de crédito da empresa",
+  "fonte": "InfoMoney / Vitrify"
+ }
+]

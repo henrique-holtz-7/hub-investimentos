@@ -1,0 +1,200 @@
+[
+ {
+  "grupo": "Brasil",
+  "indicador": "Ibovespa",
+  "valor": 170703.08,
+  "formato": "pts",
+  "variacao": -0.0111,
+  "data": "2026-12-03",
+  "nota": "Fechamento de quinta (3), 3ª queda seguida; fiscal pesou e bancos lideraram as perdas",
+  "fonte": "Exame",
+  "url": "https://exame.com/invest/mercados/ibovespa-hoje-03-12-2026/"
+ },
+ {
+  "grupo": "Brasil",
+  "indicador": "Dólar",
+  "valor": 5.686,
+  "formato": "brl",
+  "variacao": 0.0177,
+  "data": "2026-12-03",
+  "nota": "Comercial à vista, 4ª alta seguida; dúvidas sobre o pacote fiscal",
+  "fonte": "Exame",
+  "url": "https://exame.com/invest/mercados/ibovespa-hoje-03-12-2026/"
+ },
+ {
+  "grupo": "Brasil",
+  "indicador": "Selic",
+  "valor": 0.1375,
+  "formato": "pct",
+  "variacao": null,
+  "data": "2026-11-04",
+  "nota": "Mantida pelo Copom em 4/11, por unanimidade",
+  "fonte": "Metrópoles",
+  "url": "https://www.metropoles.com/brasil/copom-mantem-taxa-selic-e-juros-ficam-em-1375-ao-ano"
+ },
+ {
+  "grupo": "Brasil",
+  "indicador": "Risco-país (CDS 5 anos)",
+  "valor": 151,
+  "formato": "pb",
+  "variacao": null,
+  "data": "2026-11-27",
+  "nota": "Fechamento da semana; -30 pontos-base em cinco pregões",
+  "fonte": "Genial Investimentos",
+  "url": "https://analisa.genialinvestimentos.com.br/macro-strategy/analises/Expresso-expresso-bolsa-semanal-ajuste-fiscal-trabuco-dolar-juros/"
+ },
+ {
+  "grupo": "Brasil",
+  "indicador": "DI janeiro 2029",
+  "valor": 0.139,
+  "formato": "pct",
+  "variacao": null,
+  "data": "2026-12-03",
+  "nota": "Fechamento de quinta; era 13,604%; DI 2031 subiu a 14,245%",
+  "fonte": "Correio do Estado",
+  "url": "https://correiodoestado.com.br/economia/2026/12/04/taxas-de-juros-tem-firme-alta-com-recuo-de-lula-sobre-conteudo-de-pec-fiscal.html"
+ },
+ {
+  "grupo": "Brasil",
+  "indicador": "Tesouro IPCA+",
+  "valor": 0.0746,
+  "formato": "pct_real",
+  "variacao": null,
+  "data": "2026-12-03",
+  "nota": "IPCA+ 2032 na abertura de 3/12; prefixado 2029 a 13,75%; à tarde os juros subiram",
+  "fonte": "InvestNews",
+  "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-03122026/"
+ },
+ {
+  "grupo": "Expectativas (Focus)",
+  "indicador": "IPCA 2026",
+  "valor": 0.0517,
+  "formato": "pct",
+  "variacao": null,
+  "data": "2026-11-30",
+  "nota": "Semana anterior: 5,15%; 2ª alta seguida",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+ },
+ {
+  "grupo": "Expectativas (Focus)",
+  "indicador": "IPCA 2027",
+  "valor": 0.0519,
+  "formato": "pct",
+  "variacao": null,
+  "data": "2026-11-30",
+  "nota": "Semana anterior: 5,12%; 7ª alta seguida",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+ },
+ {
+  "grupo": "Expectativas (Focus)",
+  "indicador": "Selic fim de 2026",
+  "valor": 0.1375,
+  "formato": "pct",
+  "variacao": null,
+  "data": "2026-11-30",
+  "nota": "Estável; Selic 2027 em 13%",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+ },
+ {
+  "grupo": "Expectativas (Focus)",
+  "indicador": "Dólar fim de 2026",
+  "valor": 5.6,
+  "formato": "brl",
+  "variacao": null,
+  "data": "2026-11-30",
+  "nota": "Semana anterior: R$ 5,55",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+ },
+ {
+  "grupo": "Expectativas (Focus)",
+  "indicador": "PIB 2026",
+  "valor": 0.017,
+  "formato": "pct",
+  "variacao": null,
+  "data": "2026-11-30",
+  "nota": "Estável em 1,70%",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+ },
+ {
+  "grupo": "Global",
+  "indicador": "S&P 500",
+  "valor": 7405.98,
+  "formato": "pts",
+  "variacao": 0.0006,
+  "data": "2026-12-03",
+  "nota": "Fechamento de quinta; chips subiram 3,9%; Dow -0,20%",
+  "fonte": "N環球",
+  "url": "https://nglobenews.com/en/article/us-stocks-close-dec3-mixed-dow-streak-ends-2026-12-03"
+ },
+ {
+  "grupo": "Global",
+  "indicador": "Treasury 10 anos",
+  "valor": 0.05059,
+  "formato": "pct",
+  "variacao": null,
+  "data": "2026-12-03",
+  "nota": "Fechamento de quinta, -1,7 ponto-base; segue acima de 5%",
+  "fonte": "The Weekend Spread",
+  "url": "https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026"
+ },
+ {
+  "grupo": "Global",
+  "indicador": "VIX",
+  "valor": 18.4,
+  "formato": "num",
+  "variacao": null,
+  "data": "2026-12-03",
+  "nota": "Fechamento de quinta",
+  "fonte": "The Weekend Spread",
+  "url": "https://theweekendspread.substack.com/p/the-close-thursday-december-3-2026"
+ },
+ {
+  "grupo": "Commodities",
+  "indicador": "Minério de ferro",
+  "valor": 92.25,
+  "formato": "usd_t",
+  "variacao": null,
+  "data": "2026-12-03",
+  "nota": "Singapura, contrato de dezembro; Dalian a 675 iuanes (+0,07%); estoques nos portos +2,4%",
+  "fonte": "Hellenic Shipping News (MMI)",
+  "url": "https://www.hellenicshippingnews.com/mmi-daily-iron-ore-index-report-december-3-2026/"
+ },
+ {
+  "grupo": "Commodities",
+  "indicador": "Cobre",
+  "valor": 5.651,
+  "formato": "usd_lb",
+  "variacao": null,
+  "data": "2026-12-03",
+  "nota": "Comex, contrato de março, manhã de quinta; -12,8% em um mês",
+  "fonte": "Price Futures Group",
+  "url": "https://blog.pricegroup.com/2026/12/03/someone-wants-copper-manic-metals-report-12-03-2026/"
+ },
+ {
+  "grupo": "Commodities",
+  "indicador": "Petróleo Brent",
+  "valor": 92.94,
+  "formato": "num",
+  "variacao": -0.0251,
+  "data": "2026-12-03",
+  "nota": "US$ por barril; devolve parte da alta com Ormuz",
+  "fonte": "Exame",
+  "url": "https://exame.com/invest/mercados/ibovespa-hoje-03-12-2026/"
+ },
+ {
+  "grupo": "Commodities",
+  "indicador": "Ouro",
+  "valor": 3757.7,
+  "formato": "num",
+  "variacao": 0.0213,
+  "data": "2026-12-03",
+  "nota": "US$ por onça, contrato de fevereiro; +US$ 78,20 no dia",
+  "fonte": "Price Futures Group",
+  "url": "https://blog.pricegroup.com/2026/12/03/someone-wants-copper-manic-metals-report-12-03-2026/"
+ }
+]

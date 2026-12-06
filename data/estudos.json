@@ -1,0 +1,52 @@
+[
+ {
+  "ativo": "VALE3",
+  "empresa": "Vale",
+  "setor": "Mineração",
+  "resumo": "Maior produtora de minério de ferro do mundo, com uma divisão de cobre e níquel (Vale Base Metals) que cresce. Vende em dólar, principalmente para a China.",
+  "tese": "Negocia com desconto contra as mineradoras globais (4,9x EV/Ebitda contra 6,9x, segundo o JPMorgan)|Gera muito caixa: os bancos estimam FCF yield de 7% a 10%, base para dividendos|O cobre é o motor de crescimento: Ebitda de metais básicos subiu 61% no 3º trimestre|Exportadora: ganha quando o real se desvaloriza, e o Morgan Stanley aumentou a posição depois da eleição",
+  "riscos": "Minério perto do pico do ciclo, com mais oferta global (Goldman); caiu 13,8% em 12 meses|Dívida líquida expandida de US$ 16,4 bi deixa pouco espaço para dividendos extraordinários|Custos subindo: C1 de US$ 23,1/t (+12%) no 3º trimestre|Dependência da China e passivos de Mariana e Brumadinho",
+  "catalisadores": "Recompra de ações citada pelo CFO|Anúncio de dividendos, que costuma sair em dezembro|Estímulos na China e preço do minério|Crescimento do cobre",
+  "anotacoes": "Maior posição da carteira (28%) e pior ativo em risco e retorno nos últimos 5 anos.|1/12 (Vale Day em Nova York): guidance para 2027 veio como esperado (XP, BTG); BTG mantém compra e estima custo de US$ 61,8/t, mas não vê gatilho de curto prazo; Itaú BBA neutro, alvo R$ 77 para o fim de 2027 (Prensa Mercosur)"
+ },
+ {
+  "ativo": "ITUB4",
+  "empresa": "Itaú Unibanco",
+  "setor": "Bancos",
+  "resumo": "Maior banco privado do país, com a maior rentabilidade entre os grandes. Paga JCP todo mês e extraordinários algumas vezes por ano.",
+  "tese": "Rentabilidade alta e estável: ROE de 22,5% em 12 meses|Carteira de crédito de melhor qualidade que os pares, segundo o Goldman|Banco favorito de JPMorgan e Goldman (alvos de R$ 60 e R$ 54)|Proventos frequentes: R$ 3,17 por ação em 12 meses",
+  "riscos": "Já negocia com prêmio: 2,05 vezes o patrimônio|Inadimplência do sistema subindo (de 3% para 4,6% em 18 meses)|Risco regulatório: ideias como tabelamento de juros|Desaceleração da economia em 2027",
+  "catalisadores": "Possíveis dividendos extraordinários no fim do ano|Uma futura queda da Selic",
+  "anotacoes": "Melhor ativo da carteira em risco e retorno; o Markowitz sugere aumentar o peso.|3T26 (3/11): lucro recorrente de R$ 12,6 bi (+6,2% em um ano, levemente abaixo do consenso de R$ 12,7 bi), ROE de 23,6%, inadimplência 90 dias de 2,0%; guidance mantido, alíquota de IR revisada para 28% a 29%"
+ },
+ {
+  "ativo": "BBAS3",
+  "empresa": "Banco do Brasil",
+  "setor": "Bancos",
+  "resumo": "Banco controlado pelo governo federal e líder no crédito ao agronegócio. Negocia com desconto grande, mas a rentabilidade caiu.",
+  "tese": "Muito barato: 0,52 vez o patrimônio e P/L de 6,5|Se a inadimplência rural normalizar, o lucro pode se recuperar a partir de 2028 (JPMorgan)|Ainda paga JCP trimestral",
+  "riscos": "JPMorgan e Goldman recomendam venda|Inadimplência de 5,6% e pressão no crédito rural e em cartões|ROE de 8% e o Citi vê lucro 40% menor no 3º trimestre|Ingerência do governo controlador|Caiu 28,6% em outubro|Lucro do 3º tri de R$ 1,27 bi (-66,5%) e ROE de 2,8%; inadimplência 90 dias de 6,08%|Guidance de lucro de 2026 cortado de R$ 18-22 bi para R$ 9-11 bi",
+  "catalisadores": "Política de dividendos para 2027|Renegociações do crédito rural|Complemento de dividendos de 2026 a anunciar em 17/02/2027 (pagamento previsto em 10/03/2027)|Balanço do 4º trimestre",
+  "anotacoes": "Os bancos rebaixaram o ativo e a alocação-alvo propõe reduzir o peso dele para 4%.|12/11: ação caiu 8,7% (R$ 15,42) após o balanço; payout cortado para 25% em 2026 e 2027, sem dividendos intermediários em 2027.|13/11: caiu mais 2,45% (R$ 15,10); o Goldman manteve venda e cortou o alvo para R$ 13. O banco prevê lucro de até R$ 2 bi no 4º tri (Money Times)."
+ },
+ {
+  "ativo": "GGBR4",
+  "empresa": "Gerdau",
+  "setor": "Siderurgia",
+  "resumo": "Siderúrgica com operação grande na América do Norte, que hoje é a parte mais rentável do negócio.",
+  "tese": "Defensiva: os EUA protegem os resultados enquanto o aço no Brasil sofre (Goldman e Morgan Stanley)|Receita em dólar e dívida baixa (cerca de 0,9 vez o Ebitda)|Negocia abaixo do patrimônio (P/VP 0,90)|Subiu em outubro mesmo com a queda da bolsa",
+  "riscos": "Demanda fraca e aço importado no Brasil|P/L de 18, porque o lucro ainda está deprimido|Ciclo do aço e tarifas nos EUA|Hibernou os altos-fornos de Divinópolis (MG), cerca de 600 mil t/ano ou 4% da capacidade; a laminação segue em escala menor (resposta à CVM em 6/11; a empresa diz que não é fato relevante)",
+  "catalisadores": "Dividendo de R$ 0,34 com data-com em 10/11|Resultados da operação americana|Medidas antidumping no Brasil",
+  "anotacoes": "Os bancos têm visão de neutra a positiva, com alvo de R$ 29.|3T26 (26/10): lucro de R$ 1,52 bi (+39,7% em um ano), dívida líquida/Ebitda de 0,58x e fluxo de caixa livre de R$ 1,4 bi; dividendo de R$ 0,34"
+ },
+ {
+  "ativo": "SPXI11",
+  "empresa": "It Now S&P 500 (Itaú)",
+  "setor": "Ações dos EUA",
+  "resumo": "ETF negociado na B3 que replica o S&P 500 (com dividendos reinvestidos), sem proteção cambial: ganha com as ações americanas e com a alta do dólar.",
+  "tese": "Principal diversificador da carteira: correlação negativa com os bancos brasileiros|Protege contra a desvalorização do real|Lucro das empresas americanas crescendo; o Goldman projeta o S&P 500 em 8.700 pontos em 12 meses",
+  "riscos": "Concentração em tecnologia e IA: o Nasdaq entrou em correção|Valuation esticado (cerca de 21 vezes o lucro)|Se o real se valorizar, o retorno em reais cai|IR de 15% sobre o lucro, sem isenção de R$ 20 mil",
+  "catalisadores": "Resultado das eleições de meio de mandato nos EUA|Decisão do Fed em 9/12|Balanços das empresas de IA",
+  "anotacoes": "O Markowitz e a alocação-alvo sugerem aumentar o exterior para 30%."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "banco": "Morgan Stanley",
+  "tema": "Ações do Brasil",
+  "data": "2026-10-26",
+  "antes": "Overweight",
+  "depois": "Equal-weight (neutro)",
+  "resumo": "Rebaixou o Brasil no dia seguinte à eleição: risco fiscal maior, real mais fraco e juros altos por mais tempo. Evitou underweight porque exportadoras e grandes bancos seguram o lucro do índice. Cortou B3, BTG, XP, Nubank e Mercado Livre.",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/mercados/bancos-reduzem-exposicao-ao-brasil-apos-eleicao-e-buscam-protecoes-na-bolsa/"
+ },
+ {
+  "banco": "JPMorgan",
+  "tema": "Real e títulos brasileiros",
+  "data": "2026-10-26",
+  "antes": "Compra",
+  "depois": "Neutra",
+  "resumo": "Rebaixou o real e os títulos locais após a surpresa eleitoral. Próximos passos dependem da postura da oposição, da composição do governo e dos preços dos ativos. Domésticas sofrem mais; exportadoras ganham com dólar alto.",
+  "fonte": "Bradock Show / Reuters",
+  "url": "https://bradockshow.com.br/jpmorgan-rebaixa-recomendacao-para-ativos-brasileiros-apos-reeleicao-de-lula/"
+ },
+ {
+  "banco": "Citi",
+  "tema": "Ações do Brasil e real",
+  "data": "2026-10-28",
+  "antes": "Overweight e comprado em real",
+  "depois": "Sem overweight; zerou o real",
+  "resumo": "Encerrou a recomendação acima da média para o Brasil e a posição comprada na moeda.",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/mercados/bancos-reduzem-exposicao-ao-brasil-apos-eleicao-e-buscam-protecoes-na-bolsa/"
+ },
+ {
+  "banco": "Goldman Sachs",
+  "tema": "Cenário pré-eleição",
+  "data": "2026-10-07",
+  "antes": "",
+  "depois": "Não se confirmou",
+  "resumo": "Antes do segundo turno via Ibovespa entre 215 e 225 mil pontos e dólar entre R$ 4,50 e R$ 4,80 num cenário de ajuste fiscal. Com a reeleição, o mercado foi para o lado oposto.",
+  "fonte": "Brasil em Folhas",
+  "url": "https://www.brasilemfolhas.com.br/2026/10/morgan-stanley-jpmorgan-e-goldman-elevam-aposta-em-bolsa-e-real/"
+ },
+ {
+  "banco": "XP (corretora local)",
+  "tema": "Renda fixa",
+  "data": "2026-10-27",
+  "antes": "",
+  "depois": "Oportunidade",
+  "resumo": "Com os juros subindo após a eleição, vê valor em prefixados de até 2 anos e IPCA+ de prazo intermediário (perto de 6 anos); Tesouro Selic segue relevante; evita vencimentos longos pela volatilidade fiscal.",
+  "fonte": "Seu Dinheiro",
+  "url": "https://www.seudinheiro.com/2026/renda-fixa/renda-fixa-em-promocao-juros-sobem-apos-a-eleicao-e-xp-ve-oportunidade-mlim/"
+ },
+ {
+  "banco": "JPMorgan",
+  "tema": "Ajuste fiscal e ações do Brasil",
+  "data": "2026-11-13",
+  "antes": "",
+  "depois": "Cautela",
+  "resumo": "Estrategistas avaliam que as medidas do ajuste fiscal aprovado no Senado pesam mais sobre a receita do que sobre o gasto, o que pode piorar as perspectivas das ações brasileiras; recomendam cautela e preferem exportadoras.",
+  "fonte": "Reuters / Investing.com; InfoMoney",
+  "url": "https://br.investing.com/news/stock-market-news/ibovespa-fecha-em-alta-com-apoio-de-itau-e-petrobras-2127060"
+ },
+ {
+  "banco": "Morgan Stanley",
+  "tema": "Ações do Brasil",
+  "data": "2026-11-16",
+  "antes": "Equal-weight (neutro)",
+  "depois": "Underweight",
+  "resumo": "Rebaixou o Brasil na carteira de América Latina e vê o Ibovespa em 160 mil pontos no fim de 2027 (cerca de -7%), a ~8x lucro. Cita juros altos inibindo investimento, lucros das empresas que podem cair 10% a 20%, falta de regra fiscal que estabilize a dívida, economia em fim de ciclo e custo de capital perto de 20%. Prefere exportadoras e receita em dólar: Petrobras, Embraer, Suzano, JBS, Itaú, BTG, Sabesp e Axia.",
+  "fonte": "InfoMoney; Exame",
+  "url": "https://www.infomoney.com.br/mercados/morgan-stanley-rebaixa-brasil-para-underweight-e-ve-ibovespa-a-160-mil-pontos-em-2027/"
+ },
+ {
+  "banco": "UBS",
+  "tema": "Ações do Brasil",
+  "data": "2026-11-13",
+  "antes": "Neutro",
+  "depois": "Underweight",
+  "resumo": "Rebaixou o Brasil na estratégia de ações emergentes para 2027: economia mais fraca, dúvidas fiscais (dívida perto de 102% do PIB no fim da década) e pouco espaço para cortar juros. Diz que o desconto da bolsa se explica quase todo pelos juros altos dos títulos públicos. Elevou a África do Sul e pôs o México em neutro.",
+  "fonte": "InfoMoney / BP Money",
+  "url": "https://www.infomoney.com.br/mercados/ubs-rebaixa-brasil-entre-acoes-emergentes-e-destaca-paises-mais-atrativos-para-2027/"
+ },
+ {
+  "banco": "Goldman Sachs",
+  "tema": "Ações do Brasil",
+  "data": "2026-11-18",
+  "antes": "Overweight",
+  "depois": "Marketweight (neutro)",
+  "resumo": "Rebaixou as ações brasileiras: vê o PIB desacelerando de 1,6% em 2026 para 0,6% em 2027 e pouco espaço para cortar a Selic (13,75%) em 2027. Com o Ibovespa a cerca de 7x lucro, diz que o preço já reflete o cenário, mas sem margem de alta se os lucros de 2027 forem revistos para baixo. Elevou o México para overweight e manteve Índia e China em compra.",
+  "fonte": "TV Sim Brasil",
+  "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/18/goldman-sachs-rebaixa-bolsa-brasileira-pib-fraco"
+ },
+ {
+  "banco": "Bradesco BBI (banco local)",
+  "tema": "Ações do Brasil",
+  "data": "2026-11-26",
+  "antes": "Neutra",
+  "depois": "Overweight",
+  "resumo": "Elevou o Brasil com a confirmação de Trabuco na Fazenda; alvo de US$ 1.920 para o MSCI Brazil, cerca de 30% de alta em dólares, pela média de quatro cenários (o pessimista, com 20% de chance, prevê queda de 22%). Pôs XP, Ultrapar e Localiza na carteira, aumentou BTG e reduziu Suzano, Embraer e JBS.",
+  "fonte": "Bloomberg Línea; NeoFeed",
+  "url": "https://www.bloomberglinea.com.br/mercados/bradesco-bbi-eleva-acoes-do-brasil-com-trabuco-na-fazenda-e-ve-espaco-para-alta-de-30/"
+ },
+ {
+  "banco": "Citi / JPMorgan / UBS",
+  "tema": "Trabuco na Fazenda",
+  "data": "2026-11-27",
+  "antes": "",
+  "depois": "Sem mudança de recomendação",
+  "resumo": "Citi vê a escolha como gatilho de curto prazo que reduz prêmios de risco, mas diz que uma alta duradoura depende de medidas fiscais concretas; prefere financeiras (XP, B3, BTG, Bradesco, Inter). JPMorgan manteve o cenário-base e vê mais chance de revisão fiscal ampla, mas acha improvável estabilizar a dívida no curto prazo. UBS questiona se haverá apoio político a medidas fiscais difíceis.",
+  "fonte": "Times Brasil; BPMoney; NeoFeed",
+  "url": "https://timesbrasil.com.br/brasil/bancos-estrangeiros-avaliam-positivamente-a-escolha-de-trabuco-para-a-fazenda-mas-alertam-para-desafios-fiscais/"
+ },
+ {
+  "banco": "JPMorgan",
+  "tema": "Ações do Brasil (carteira de emergentes)",
+  "data": "2026-12-02",
+  "antes": "Overweight",
+  "depois": "Neutra",
+  "resumo": "Rebaixou o Brasil e elevou o México para overweight. Espera a Selic em 13,75% até o fim de 2027, o que, com crescimento mais fraco e inflação persistente, é \"um golpe para as ações brasileiras\". Cita também lucros crescendo só um dígito, petróleo mais barato e risco de Fed mais duro e dólar forte para a América Latina.",
+  "fonte": "Reuters via CNN Brasil",
+  "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/jp-morgan-reduz-classificacao-de-acoes-do-brasil-entre-emergentes/"
+ }
+]

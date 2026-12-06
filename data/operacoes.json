@@ -1,0 +1,102 @@
+[
+{
+"data": "2026-10-26",
+"ativo": "VALE3",
+"tipo": "C",
+"quantidade": 1,
+"preco": 62.87,
+"custos": 0,
+"motivo": "Compra logo após a eleição ('Lula day'), com a bolsa em queda forte. Liquidada na XP em 29/10, segundo o extrato da B3.",
+"revisar_em": "2027-01-26"
+},
+{
+"data": "2026-10-26",
+"ativo": "SPXI11",
+"tipo": "C",
+"quantidade": 1,
+"preco": 56.6,
+"custos": 0,
+"motivo": "Compra logo após a eleição ('Lula day'), com a bolsa em queda forte. Liquidada na XP em 29/10, segundo o extrato da B3.",
+"revisar_em": "2027-01-26"
+},
+{
+"data": "2026-10-26",
+"ativo": "ITUB4",
+"tipo": "C",
+"quantidade": 1,
+"preco": 41.49,
+"custos": 0,
+"motivo": "Compra logo após a eleição ('Lula day'), com a bolsa em queda forte. Liquidada na XP em 29/10, segundo o extrato da B3.",
+"revisar_em": "2027-01-26"
+},
+{
+"data": "2026-10-26",
+"ativo": "BBAS3",
+"tipo": "C",
+"quantidade": 2,
+"preco": 16.88,
+"custos": 0,
+"motivo": "Compra logo após a eleição ('Lula day'), com a bolsa em queda forte. Liquidada na XP em 30/10, segundo o extrato da B3.",
+"revisar_em": "2027-01-26"
+},
+{
+"data": "2026-10-26",
+"ativo": "GGBR4",
+"tipo": "C",
+"quantidade": 1,
+"preco": 23.94,
+"custos": 0,
+"motivo": "Compra logo após a eleição ('Lula day'), com a bolsa em queda forte. Liquidada na XP em 30/10, segundo o extrato da B3.",
+"revisar_em": "2027-01-26"
+},
+{
+"data": "2026-10-27",
+"ativo": "CDB CDBC254NM87",
+"tipo": "C",
+"quantidade": 89,
+"preco": 1.13446,
+"custos": 0,
+"motivo": "Do extrato da B3 (XP). Taxa e vencimento a confirmar.",
+"revisar_em": ""
+},
+{
+"data": "2026-10-28",
+"ativo": "CDB CDBC254NM87",
+"tipo": "C",
+"quantidade": 36,
+"preco": 1.135076,
+"custos": 0,
+"motivo": "Do extrato da B3 (XP). Taxa e vencimento a confirmar.",
+"revisar_em": ""
+},
+{
+"data": "2026-10-28",
+"ativo": "CDB CDBA26EBBE3",
+"tipo": "C",
+"quantidade": 1,
+"preco": 100.0,
+"custos": 0,
+"motivo": "Do extrato da B3 (XP). Taxa e vencimento a confirmar.",
+"revisar_em": ""
+},
+{
+"data": "2026-11-05",
+"ativo": "Renda fixa (CDBs)",
+"tipo": "Nota",
+"quantidade": 0,
+"preco": null,
+"custos": 0,
+"motivo": "Resgatou os dois CDBs (CDBC254NM87 e CDBA26EBBE3, R$ 241,83 aplicados). Renda fixa zerada por enquanto.",
+"revisar_em": ""
+},
+{
+"data": "2026-11-05",
+"ativo": "Caixa na XP",
+"tipo": "Nota",
+"quantidade": 0,
+"preco": null,
+"custos": 0,
+"motivo": "Os R$ 241,83 resgatados dos CDBs estão parados na conta da XP, sem render, e nenhuma compra nova foi feita.",
+"revisar_em": "2026-11-12"
+}
+]

@@ -1,0 +1,264 @@
+{
+ "agenda": {
+  "title": "Agenda de eventos",
+  "description": "Datas de balanços, Copom, Fed, dados econômicos e eventos de proventos que importam para a carteira.",
+  "updated": {
+   "at": "2026-12-04T10:47:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "schedule": "Dias úteis de manhã, pela tarefa agendada",
+  "staleAfterHours": 72,
+  "file": "agenda.json"
+ },
+ "alocacao_alvo": {
+  "title": "Alocação-alvo",
+  "description": "Peso-alvo de cada ativo e título, proposto por Claude como ponto de partida (30% renda fixa, 40% ações BR, 30% exterior) para Henrique ajustar.",
+  "updated": {
+   "at": "2026-11-03T18:40:00Z",
+   "by": "Claude (proposta)"
+  },
+  "file": "alocacao_alvo.json"
+ },
+ "classificacao": {
+  "title": "Setor e dólar por ativo",
+  "description": "Setor de cada ativo e o quanto da receita vem em dólar, classificados por Claude a partir do perfil de cada empresa.",
+  "updated": {
+   "at": "2026-11-03T18:20:00Z",
+   "by": "Claude"
+  },
+  "file": "classificacao.json"
+ },
+ "estudos": {
+  "title": "Estudos por ativo",
+  "description": "Resumo, tese, riscos, catalisadores e anotações de cada ativo, rascunhados por Claude a partir dos relatórios e notícias do painel.",
+  "updated": {
+   "at": "2026-12-02T21:45:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "estudos.json"
+ },
+ "fiis": {
+  "title": "Radar de FIIs (BTG)",
+  "description": "Os 15 fundos imobiliários da carteira recomendada do BTG Pactual para novembro de 2026, com peso, segmento e rendimento anualizado de outubro, como publicado pela BPMoney.",
+  "updated": {
+   "at": "2026-12-01T21:47:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "fiis.json"
+ },
+ "fiis_contexto": {
+  "title": "Contexto dos FIIs",
+  "description": "Fatos recentes sobre o mercado de fundos imobiliários após a eleição, resumidos por Claude das fontes linkadas.",
+  "updated": {
+   "at": "2026-12-01T21:47:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "fiis_contexto.json"
+ },
+ "fundamentos": {
+  "title": "Indicadores das empresas",
+  "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
+  "updated": {
+   "at": "2026-12-04T21:50:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "fundamentos.json"
+ },
+ "historico_patrimonio": {
+  "title": "Histórico do patrimônio",
+  "description": "Patrimônio e valor aplicado a cada atualização, a partir da compra em 26/10/2026.",
+  "updated": {
+   "at": "2026-12-04T21:50:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "schedule": "Todo dia útil depois do fechamento, pela tarefa agendada",
+  "staleAfterHours": 96,
+  "file": "historico_patrimonio.json"
+ },
+ "ibov_historico": {
+  "title": "Ibovespa e CDI desde 2000",
+  "description": "Retornos mensais do Ibovespa e do CDI de jan/2000 a out/2026, das tabelas da Mais Retorno, conferidos contra o total de cada ano.",
+  "updated": {
+   "at": "2026-11-03T21:00:00Z",
+   "by": "Claude (Mais Retorno)"
+  },
+  "file": "ibov_historico.json"
+ },
+ "indicadores": {
+  "title": "Indicadores de mercado",
+  "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
+  "updated": {
+   "at": "2026-12-04T10:47:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "schedule": "Dias úteis de manhã, pela tarefa agendada",
+  "staleAfterHours": 72,
+  "file": "indicadores.json"
+ },
+ "indices": {
+  "title": "Índices desde a compra",
+  "description": "Ibovespa, S&P 500 e CDI no início (26/10/2026) e na cotação mais recente encontrada, buscados em notícias de mercado; a coluna fonte diz de onde veio cada número.",
+  "updated": {
+   "at": "2026-12-04T21:50:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "indices.json"
+ },
+ "noticias": {
+  "title": "Notícias do mercado",
+  "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
+  "updated": {
+   "at": "2026-12-04T10:47:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "schedule": "Dias úteis de manhã, pela tarefa agendada",
+  "staleAfterHours": 72,
+  "file": "noticias.json"
+ },
+ "operacoes": {
+  "title": "Diário de operações",
+  "description": "Compras, vendas e notas de decisão (data, ativo, tipo C, V ou Nota, quantidade, preço, custos, motivo, data para revisar), registradas por Claude a pedido do Henrique.",
+  "updated": {
+   "at": "2026-11-05T14:10:00Z",
+   "by": "Henrique (via Claude)"
+  },
+  "file": "operacoes.json"
+ },
+ "otimizacao": {
+  "title": "Otimização de Markowitz",
+  "description": "Fronteira eficiente e carteiras de mínima variância, máximo Sharpe (CDI como taxa livre de risco) e mais retorno com o risco de hoje, calculadas por Claude em Python (scipy, sem venda a descoberto) sobre os retornos mensais desta página.",
+  "updated": {
+   "at": "2026-11-03T17:55:00Z",
+   "by": "Claude (cálculo próprio)"
+  },
+  "file": "otimizacao.json"
+ },
+ "otimizacao_ampliada": {
+  "title": "Otimização com 10 ativos",
+  "description": "Fronteira e carteiras de mínima variância, máximo Sharpe e mais retorno com o risco de hoje, com os 5 ativos da carteira e os 5 do radar, máximo de 25% por ativo, calculadas por Claude em Python (scipy) sobre os retornos mensais de 5 anos.",
+  "updated": {
+   "at": "2026-11-03T21:00:00Z",
+   "by": "Claude (cálculo próprio)"
+  },
+  "file": "otimizacao_ampliada.json"
+ },
+ "posicoes": {
+  "title": "Posições na XP",
+  "description": "Ações e ETF da carteira na XP (quantidade, preço médio, preço atual), conferidos com o extrato da B3. Preços pelo fechamento de 4/12 (BBAS3 de 3/12).",
+  "updated": {
+   "at": "2026-12-04T21:50:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "posicoes.json"
+ },
+ "produtos_rf": {
+  "title": "Produtos de renda fixa",
+  "description": "Produtos comparados no simulador: Tesouro Selic, CDB, LCI/LCA, Tesouro Prefixado 2029, Tesouro IPCA+ e debênture incentivada, com as taxas encontradas em notícias.",
+  "updated": {
+   "at": "2026-12-03T21:47:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "produtos_rf.json"
+ },
+ "proventos": {
+  "title": "Proventos anunciados",
+  "description": "Dividendos e JCP dos seus ativos com data-com depois de 26/10/2026, buscados em notícias de mercado; o valor da Gerdau é aproximado.",
+  "updated": {
+   "at": "2026-12-04T21:50:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "proventos.json"
+ },
+ "proventos_historico": {
+  "title": "Histórico de proventos",
+  "description": "Dividendos e JCP por ação (brutos) de VALE3, ITUB4, BBAS3 e GGBR4 com data-com de nov/2025 em diante, copiados da Dados de Mercado.",
+  "updated": {
+   "at": "2026-12-04T21:50:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "proventos_historico.json"
+ },
+ "radar": {
+  "title": "Radar de oportunidades",
+  "description": "Ações fora da carteira que bancos globais passaram a preferir após a eleição (Suzano, Embraer, WEG, Petrobras, Bradesco), com tese, encaixe na carteira, riscos e fontes, resumidos por Claude de notícias.",
+  "updated": {
+   "at": "2026-12-04T21:50:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "radar.json"
+ },
+ "renda_fixa": {
+  "title": "Meus títulos de renda fixa",
+  "description": "Títulos de renda fixa da carteira (título, categoria, taxa, vencimento, valor aplicado, valor atual). Vazio: os CDBs foram resgatados em 5/11/2026.",
+  "updated": {
+   "at": "2026-11-05T14:02:00Z",
+   "by": "Henrique"
+  },
+  "file": "renda_fixa.csv"
+ },
+ "resumo_mercado": {
+  "title": "Resumo do dia",
+  "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
+  "updated": {
+   "at": "2026-12-04T10:47:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "schedule": "Dias úteis de manhã, pela tarefa agendada",
+  "staleAfterHours": 72,
+  "file": "resumo_mercado.json"
+ },
+ "retornos_mensais": {
+  "title": "Retornos mensais (5 anos)",
+  "description": "Retorno mensal ajustado por proventos de VALE3, ITUB4, BBAS3 e GGBR4, S&P 500 Total Return em dólar, dólar, Ibovespa e CDI, de nov/2021 a out/2026, copiados das tabelas de rentabilidade da Mais Retorno e conferidos contra o total de cada ano.",
+  "updated": {
+   "at": "2026-11-03T17:50:00Z",
+   "by": "Claude (Mais Retorno)"
+  },
+  "file": "retornos_mensais.json"
+ },
+ "retornos_radar": {
+  "title": "Retornos mensais do radar",
+  "description": "Retorno mensal ajustado por proventos de SUZB3, EMBJ3, WEGE3, PETR4 e BBDC4 de nov/2021 a out/2026, das tabelas de rentabilidade da Mais Retorno, conferidos contra o total de cada ano.",
+  "updated": {
+   "at": "2026-11-03T21:00:00Z",
+   "by": "Claude (Mais Retorno)"
+  },
+  "file": "retornos_radar.json"
+ },
+ "taxas_rf": {
+  "title": "Taxas de renda fixa",
+  "description": "Selic, CDI, Tesouro IPCA+ e Tesouro Prefixado 2029 mais recentes encontrados em notícias.",
+  "updated": {
+   "at": "2026-12-03T21:47:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "taxas_rf.json"
+ },
+ "valuation_mercado": {
+  "title": "Valuation do mercado",
+  "description": "P/L e prêmio de risco do Ibovespa e P/L projetado do S&P 500, das fontes citadas em cada linha.",
+  "updated": {
+   "at": "2026-11-18T21:46:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "valuation_mercado.json"
+ },
+ "visao_bancos": {
+  "title": "Recomendações dos bancos",
+  "description": "Recomendação, preço-alvo e tese de JPMorgan, Goldman Sachs, Morgan Stanley, Bank of America e Citi para os ativos da carteira, como noticiados pela imprensa (cada linha tem a fonte e o link).",
+  "updated": {
+   "at": "2026-12-02T21:45:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "visao_bancos.json"
+ },
+ "visao_macro": {
+  "title": "Bancos sobre o Brasil",
+  "description": "O que os bancos globais fizeram com Brasil, real e renda fixa antes e depois da eleição, como noticiado pela imprensa.",
+  "updated": {
+   "at": "2026-12-02T21:45:00Z",
+   "by": "Claude (atualização diária)"
+  },
+  "file": "visao_macro.json"
+ }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "ativo": "VALE3",
+  "nome": "Vale",
+  "classe": "Ações BR",
+  "corretora": "XP",
+  "quantidade": 1,
+  "preco_medio": 62.87,
+  "preco_atual": 58.4,
+  "cotado_em": "2026-12-04T18:00:00-03:00",
+  "data_compra": "2026-10-26",
+  "fonte_cotacao": "Fechamento de 27/11 (-2,66%), Investidor10 (variação confirmada pela InfoMoney)"
+ },
+ {
+  "ativo": "SPXI11",
+  "nome": "It Now S&P 500",
+  "classe": "Exterior",
+  "corretora": "XP",
+  "quantidade": 1,
+  "preco_medio": 56.6,
+  "preco_atual": 57.2,
+  "cotado_em": "2026-12-04T18:00:00-03:00",
+  "data_compra": "2026-10-26",
+  "fonte_cotacao": "27/11 às 18h15 (-1,23%), página de cotações da B3 (Bora Investir)"
+ },
+ {
+  "ativo": "ITUB4",
+  "nome": "Itaú Unibanco",
+  "classe": "Ações BR",
+  "corretora": "XP",
+  "quantidade": 1,
+  "preco_medio": 41.49,
+  "preco_atual": 40.8,
+  "cotado_em": "2026-12-04T18:00:00-03:00",
+  "data_compra": "2026-10-26",
+  "fonte_cotacao": "Fechamento de 27/11 (+0,61%), Investidor10"
+ },
+ {
+  "ativo": "BBAS3",
+  "nome": "Banco do Brasil",
+  "classe": "Ações BR",
+  "corretora": "XP",
+  "quantidade": 2,
+  "preco_medio": 16.88,
+  "preco_atual": 15.63,
+  "cotado_em": "2026-12-03T18:00:00-03:00",
+  "data_compra": "2026-10-26",
+  "fonte_cotacao": "Fechamento de 27/11 (+1,69%), HG Brasil (mercado fechado, 18h)"
+ },
+ {
+  "ativo": "GGBR4",
+  "nome": "Gerdau",
+  "classe": "Ações BR",
+  "corretora": "XP",
+  "quantidade": 1,
+  "preco_medio": 23.94,
+  "preco_atual": 25.56,
+  "cotado_em": "2026-12-04T18:00:00-03:00",
+  "data_compra": "2026-10-26",
+  "fonte_cotacao": "Fechamento de 27/11 (-1,55%), Investidor10"
+ }
+]

@@ -1,0 +1,185 @@
+[
+{
+"carteira": "Fronteira 01",
+"tipo": "fronteira",
+"retorno": 0.129575,
+"volatilidade": 0.101777
+},
+{
+"carteira": "Fronteira 02",
+"tipo": "fronteira",
+"retorno": 0.133082,
+"volatilidade": 0.102117
+},
+{
+"carteira": "Fronteira 03",
+"tipo": "fronteira",
+"retorno": 0.13659,
+"volatilidade": 0.103135
+},
+{
+"carteira": "Fronteira 04",
+"tipo": "fronteira",
+"retorno": 0.140098,
+"volatilidade": 0.10481
+},
+{
+"carteira": "Fronteira 05",
+"tipo": "fronteira",
+"retorno": 0.143606,
+"volatilidade": 0.107112
+},
+{
+"carteira": "Fronteira 06",
+"tipo": "fronteira",
+"retorno": 0.147113,
+"volatilidade": 0.110005
+},
+{
+"carteira": "Fronteira 07",
+"tipo": "fronteira",
+"retorno": 0.150621,
+"volatilidade": 0.113431
+},
+{
+"carteira": "Fronteira 08",
+"tipo": "fronteira",
+"retorno": 0.154129,
+"volatilidade": 0.117357
+},
+{
+"carteira": "Fronteira 09",
+"tipo": "fronteira",
+"retorno": 0.157636,
+"volatilidade": 0.121717
+},
+{
+"carteira": "Fronteira 10",
+"tipo": "fronteira",
+"retorno": 0.161144,
+"volatilidade": 0.12647
+},
+{
+"carteira": "Fronteira 11",
+"tipo": "fronteira",
+"retorno": 0.164652,
+"volatilidade": 0.132054
+},
+{
+"carteira": "Fronteira 12",
+"tipo": "fronteira",
+"retorno": 0.16816,
+"volatilidade": 0.138527
+},
+{
+"carteira": "Fronteira 13",
+"tipo": "fronteira",
+"retorno": 0.171667,
+"volatilidade": 0.145772
+},
+{
+"carteira": "Fronteira 14",
+"tipo": "fronteira",
+"retorno": 0.175175,
+"volatilidade": 0.153678
+},
+{
+"carteira": "Fronteira 15",
+"tipo": "fronteira",
+"retorno": 0.178683,
+"volatilidade": 0.16215
+},
+{
+"carteira": "Fronteira 16",
+"tipo": "fronteira",
+"retorno": 0.182191,
+"volatilidade": 0.171103
+},
+{
+"carteira": "Fronteira 17",
+"tipo": "fronteira",
+"retorno": 0.185698,
+"volatilidade": 0.180465
+},
+{
+"carteira": "Fronteira 18",
+"tipo": "fronteira",
+"retorno": 0.189206,
+"volatilidade": 0.190177
+},
+{
+"carteira": "Fronteira 19",
+"tipo": "fronteira",
+"retorno": 0.192714,
+"volatilidade": 0.200187
+},
+{
+"carteira": "Fronteira 20",
+"tipo": "fronteira",
+"retorno": 0.196221,
+"volatilidade": 0.210453
+},
+{
+"carteira": "Fronteira 21",
+"tipo": "fronteira",
+"retorno": 0.199729,
+"volatilidade": 0.220939
+},
+{
+"carteira": "Fronteira 22",
+"tipo": "fronteira",
+"retorno": 0.203237,
+"volatilidade": 0.231615
+},
+{
+"carteira": "Fronteira 23",
+"tipo": "fronteira",
+"retorno": 0.206745,
+"volatilidade": 0.242457
+},
+{
+"carteira": "Fronteira 24",
+"tipo": "fronteira",
+"retorno": 0.210252,
+"volatilidade": 0.253448
+},
+{
+"carteira": "Fronteira 25",
+"tipo": "fronteira",
+"retorno": 0.21376,
+"volatilidade": 0.265273
+},
+{
+"carteira": "Mínima variância",
+"tipo": "otima",
+"retorno": 0.129575,
+"volatilidade": 0.101781,
+"VALE3": 0.1398,
+"SPXI11": 0.6068,
+"ITUB4": 0.1391,
+"BBAS3": 0.1143,
+"GGBR4": 0.0
+},
+{
+"carteira": "Máximo Sharpe",
+"tipo": "otima",
+"retorno": 0.202597,
+"volatilidade": 0.229654,
+"VALE3": 0.0,
+"SPXI11": 0.0808,
+"ITUB4": 0.8656,
+"BBAS3": 0.0,
+"GGBR4": 0.0536
+},
+{
+"carteira": "Mesmo risco, mais retorno",
+"tipo": "otima",
+"retorno": 0.169998,
+"volatilidade": 0.142235,
+"VALE3": 0.0,
+"SPXI11": 0.4394,
+"ITUB4": 0.5349,
+"BBAS3": 0.0,
+"GGBR4": 0.0256
+}
+]

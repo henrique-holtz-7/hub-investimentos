@@ -1,0 +1,178 @@
+[
+ {
+  "fundo": "TRXF11",
+  "segmento": "Híbrido",
+  "tipo": "Outros",
+  "peso_btg": 0.07,
+  "dy": 0.196,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "KNHF11",
+  "segmento": "Multiestratégia (hedge fund)",
+  "tipo": "Outros",
+  "peso_btg": 0.06,
+  "dy": 0.132,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "MCCI11",
+  "segmento": "Papel (recebíveis)",
+  "tipo": "Papel",
+  "peso_btg": 0.085,
+  "dy": 0.131,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "GZIT11",
+  "segmento": "Tijolo: shoppings",
+  "tipo": "Tijolo",
+  "peso_btg": 0.02,
+  "dy": 0.13,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "KNCR11",
+  "segmento": "Papel (recebíveis)",
+  "tipo": "Papel",
+  "peso_btg": 0.14,
+  "dy": 0.126,
+  "nota": "BTG reduziu o peso em dezembro (era 15%)",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "BTCI11",
+  "segmento": "Papel (recebíveis)",
+  "tipo": "Papel",
+  "peso_btg": 0.05,
+  "dy": 0.119,
+  "nota": "BTG reduziu o peso em dezembro (era 6%)",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "BRCR11",
+  "segmento": "Tijolo: lajes corporativas",
+  "tipo": "Tijolo",
+  "peso_btg": 0.045,
+  "dy": 0.113,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "HSML11",
+  "segmento": "Tijolo: shoppings",
+  "tipo": "Tijolo",
+  "peso_btg": 0.02,
+  "dy": 0.108,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "VILG11",
+  "segmento": "Tijolo: logística",
+  "tipo": "Tijolo",
+  "peso_btg": 0.055,
+  "dy": 0.107,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "BRCO11",
+  "segmento": "Tijolo: logística",
+  "tipo": "Tijolo",
+  "peso_btg": 0.02,
+  "dy": 0.101,
+  "nota": "BTG reduziu o peso em dezembro (era 2,5%)",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "JSRE11",
+  "segmento": "Tijolo: lajes corporativas",
+  "tipo": "Tijolo",
+  "peso_btg": 0.02,
+  "dy": 0.1,
+  "nota": "Entrou em dezembro: BTG vê desconto excessivo (0,59x o valor patrimonial)",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "BTLG11",
+  "segmento": "Tijolo: logística",
+  "tipo": "Tijolo",
+  "peso_btg": 0.14,
+  "dy": 0.099,
+  "nota": "BTG aumentou o peso em dezembro (era 13%)",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "KNIP11",
+  "segmento": "Papel (recebíveis)",
+  "tipo": "Papel",
+  "peso_btg": 0.14,
+  "dy": 0.095,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "HGLG11",
+  "segmento": "Tijolo: logística",
+  "tipo": "Tijolo",
+  "peso_btg": 0.03,
+  "dy": 0.095,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "VISC11",
+  "segmento": "Tijolo: shoppings",
+  "tipo": "Tijolo",
+  "peso_btg": 0.06,
+  "dy": 0.095,
+  "nota": "",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ },
+ {
+  "fundo": "PVBI11",
+  "segmento": "Tijolo: lajes corporativas",
+  "tipo": "Tijolo",
+  "peso_btg": 0.045,
+  "dy": 0.065,
+  "nota": "BTG reduziu o peso em dezembro (era 5%)",
+  "data": "2026-12-01",
+  "fonte": "BTG Pactual via Gazeta Mercantil / Forbes",
+  "url": "https://gazetamercantil.com/fundos-imobiliarios-recomendados-btg-dezembro-2026"
+ }
+]

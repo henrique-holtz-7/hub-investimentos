@@ -1,0 +1,56 @@
+name: Atualizar cotações
+
+on:
+  schedule:
+    # 18h40 em Brasília (21h40 UTC), de segunda a sexta
+    - cron: "40 21 * * 1-5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: atualizar-dados
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    outputs:
+      mudou: ${{ steps.salvar.outputs.mudou }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Buscar cotações e atualizar data/
+        run: python scripts/atualizar.py
+
+      - name: Salvar no repositório
+        id: salvar
+        run: |
+          if git diff --quiet -- data; then
+            echo "Nada mudou."
+            echo "mudou=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Cotações de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git push
+          echo "mudou=true" >> "$GITHUB_OUTPUT"
+
+  publicar:
+    needs: atualizar
+    if: needs.atualizar.outputs.mudou == 'true'
+    uses: ./.github/workflows/pages.yml

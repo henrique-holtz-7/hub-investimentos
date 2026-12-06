@@ -1,0 +1,37 @@
+[
+{
+"item": "ITUB4",
+"classe": "Ações BR",
+"alvo": 0.16
+},
+{
+"item": "VALE3",
+"classe": "Ações BR",
+"alvo": 0.12
+},
+{
+"item": "GGBR4",
+"classe": "Ações BR",
+"alvo": 0.08
+},
+{
+"item": "BBAS3",
+"classe": "Ações BR",
+"alvo": 0.04
+},
+{
+"item": "SPXI11",
+"classe": "Exterior",
+"alvo": 0.3
+},
+{
+"item": "Tesouro Selic",
+"classe": "Renda fixa",
+"alvo": 0.15
+},
+{
+"item": "Tesouro IPCA+ (prazo médio)",
+"classe": "Renda fixa",
+"alvo": 0.15
+}
+]
