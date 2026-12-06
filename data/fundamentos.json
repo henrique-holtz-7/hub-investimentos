@@ -12,32 +12,32 @@
  {
   "ativo": "VALE3",
   "indicador": "Valor de mercado",
-  "valor": 259.29,
+  "valor": 248.5366,
   "formato": "bi",
-  "nota": "Pelo preço de 4/12 (Investidor10, R$ 58,41)",
-  "data": "2026-12-04",
-  "fonte": "Investidor10",
-  "url": "https://investidor10.com.br/acoes/vale3/"
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
  },
  {
   "ativo": "VALE3",
   "indicador": "P/L",
-  "valor": 126.5,
+  "valor": 70.3615,
   "formato": "x",
-  "nota": "Distorcido: lucro contábil de 12 meses muito baixo",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/vale3"
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
  },
  {
   "ativo": "VALE3",
   "indicador": "P/VP",
-  "valor": 1.42,
+  "valor": 1.2761,
   "formato": "x",
-  "nota": "",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/vale3"
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
  },
  {
   "ativo": "VALE3",
@@ -60,184 +60,14 @@
   "url": "https://www.dadosdemercado.com.br/acoes/vale3"
  },
  {
-  "ativo": "ITUB4",
-  "indicador": "Cotação",
-  "valor": 40.81,
-  "formato": "brl",
-  "nota": "Fechamento de 04/12 (+0,39%)",
-  "data": "2026-12-04",
+  "ativo": "VALE3",
+  "indicador": "Dividend yield 12m",
+  "formato": "pct",
+  "valor": 0.0961,
+  "data": "2026-12-06",
+  "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
   "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/ITUB4.SA"
- },
- {
-  "ativo": "ITUB4",
-  "indicador": "Valor de mercado",
-  "valor": 449.89,
-  "formato": "bi",
-  "nota": "Estimado pelo preço de 4/12 (proporcional ao valor de 3/12 da Dados de Mercado, R$ 448,24 bi a R$ 40,65)",
-  "data": "2026-12-04",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
- },
- {
-  "ativo": "ITUB4",
-  "indicador": "P/L",
-  "valor": 9.83,
-  "formato": "x",
-  "nota": "12 meses até o 3º tri",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
- },
- {
-  "ativo": "ITUB4",
-  "indicador": "P/VP",
-  "valor": 2.1,
-  "formato": "x",
-  "nota": "",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
- },
- {
-  "ativo": "ITUB4",
-  "indicador": "ROE",
-  "valor": 0.2137,
-  "formato": "pct",
-  "nota": "12 meses",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
- },
- {
-  "ativo": "ITUB4",
-  "indicador": "Lucro em 12 meses",
-  "valor": 46.61,
-  "formato": "bi",
-  "nota": "",
-  "data": "2026-06-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
- },
- {
-  "ativo": "BBAS3",
-  "indicador": "Cotação",
-  "valor": 15.33,
-  "formato": "brl",
-  "nota": "Fechamento de 04/12 (-1,92%)",
-  "data": "2026-12-04",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/BBAS3.SA"
- },
- {
-  "ativo": "BBAS3",
-  "indicador": "Valor de mercado",
-  "valor": 89.57,
-  "formato": "bi",
-  "nota": "Pelo preço de 3/12 (Dados de Mercado)",
-  "data": "2026-12-03",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
- },
- {
-  "ativo": "BBAS3",
-  "indicador": "P/L",
-  "valor": 6.39,
-  "formato": "x",
-  "nota": "12 meses até o 3º tri, pela cotação de 18/11",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
- },
- {
-  "ativo": "BBAS3",
-  "indicador": "P/VP",
-  "valor": 0.45,
-  "formato": "x",
-  "nota": "Pela cotação de 18/11",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
- },
- {
-  "ativo": "BBAS3",
-  "indicador": "ROE",
-  "valor": 0.0699,
-  "formato": "pct",
-  "nota": "12 meses até o 3º tri; no 3º tri o ROE anualizado caiu para 2,8% (Exame)",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
- },
- {
-  "ativo": "BBAS3",
-  "indicador": "Inadimplência",
-  "valor": 0.0608,
-  "formato": "pct",
-  "nota": "Acima de 90 dias, setembro de 2026 (era 4,51% um ano antes); agro 6,92%, pessoa física 9,14%",
-  "data": "2026-09-30",
-  "fonte": "Exame",
-  "url": "https://exame.com/invest/mercados/banco-do-brasil-ve-lucro-cair-66-no-3o-tri-e-corta-pela-metade-a-previsao-para-2026/"
- },
- {
-  "ativo": "GGBR4",
-  "indicador": "Cotação",
-  "valor": 25.68,
-  "formato": "brl",
-  "nota": "Fechamento de 04/12 (+2,11%)",
-  "data": "2026-12-04",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/GGBR4.SA"
- },
- {
-  "ativo": "GGBR4",
-  "indicador": "Valor de mercado",
-  "valor": 47.66,
-  "formato": "bi",
-  "nota": "Pelo preço de 4/12 (Investidor10)",
-  "data": "2026-12-04",
-  "fonte": "Investidor10",
-  "url": "https://investidor10.com.br/acoes/ggbr4/"
- },
- {
-  "ativo": "GGBR4",
-  "indicador": "P/L",
-  "valor": 18.15,
-  "formato": "x",
-  "nota": "12 meses até o 3º tri; lucro do ciclo fraco no Brasil",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/ggbr4"
- },
- {
-  "ativo": "GGBR4",
-  "indicador": "P/VP",
-  "valor": 0.9,
-  "formato": "x",
-  "nota": "",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/ggbr4"
- },
- {
-  "ativo": "GGBR4",
-  "indicador": "ROE",
-  "valor": 0.0501,
-  "formato": "pct",
-  "nota": "12 meses",
-  "data": "2026-09-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/ggbr4"
- },
- {
-  "ativo": "GGBR4",
-  "indicador": "Margem Ebitda",
-  "valor": 0.1255,
-  "formato": "pct",
-  "nota": "12 meses",
-  "data": "2026-06-30",
-  "fonte": "Dados de Mercado",
-  "url": "https://www.dadosdemercado.com.br/acoes/ggbr4"
+  "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
  },
  {
   "ativo": "SPXI11",
@@ -278,5 +108,215 @@
   "data": "2026-05-28",
   "fonte": "Goldman Sachs",
   "url": "https://www.goldmansachs.com/insights/articles/s-and-p-500-forecast-to-climb-as-earnings-growth-powers-stocks-higher"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "Cotação",
+  "valor": 40.81,
+  "formato": "brl",
+  "nota": "Fechamento de 04/12 (+0,39%)",
+  "data": "2026-12-04",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ITUB4.SA"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "Valor de mercado",
+  "valor": 449.8089,
+  "formato": "bi",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "P/L",
+  "valor": 9.6478,
+  "formato": "x",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "P/VP",
+  "valor": 1.9619,
+  "formato": "x",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "ROE",
+  "valor": 0.2095,
+  "formato": "pct",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "Lucro em 12 meses",
+  "valor": 46.61,
+  "formato": "bi",
+  "nota": "",
+  "data": "2026-06-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/itub4"
+ },
+ {
+  "ativo": "ITUB4",
+  "indicador": "Dividend yield 12m",
+  "formato": "pct",
+  "valor": 0.076,
+  "data": "2026-12-06",
+  "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "Cotação",
+  "valor": 15.33,
+  "formato": "brl",
+  "nota": "Fechamento de 04/12 (-1,92%)",
+  "data": "2026-12-04",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BBAS3.SA"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "Valor de mercado",
+  "valor": 87.5178,
+  "formato": "bi",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "P/L",
+  "valor": 7.943,
+  "formato": "x",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "P/VP",
+  "valor": 0.4805,
+  "formato": "x",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "ROE",
+  "valor": 0.0699,
+  "formato": "pct",
+  "nota": "12 meses até o 3º tri; no 3º tri o ROE anualizado caiu para 2,8% (Exame)",
+  "data": "2026-09-30",
+  "fonte": "Dados de Mercado",
+  "url": "https://www.dadosdemercado.com.br/acoes/bbas3"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "Inadimplência",
+  "valor": 0.0608,
+  "formato": "pct",
+  "nota": "Acima de 90 dias, setembro de 2026 (era 4,51% um ano antes); agro 6,92%, pessoa física 9,14%",
+  "data": "2026-09-30",
+  "fonte": "Exame",
+  "url": "https://exame.com/invest/mercados/banco-do-brasil-ve-lucro-cair-66-no-3o-tri-e-corta-pela-metade-a-previsao-para-2026/"
+ },
+ {
+  "ativo": "BBAS3",
+  "indicador": "Dividend yield 12m",
+  "formato": "pct",
+  "valor": 0.035,
+  "data": "2026-12-06",
+  "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "Cotação",
+  "valor": 25.68,
+  "formato": "brl",
+  "nota": "Fechamento de 04/12 (+2,11%)",
+  "data": "2026-12-04",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GGBR4.SA"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "Valor de mercado",
+  "valor": 50.3687,
+  "formato": "bi",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "P/L",
+  "valor": 18.4748,
+  "formato": "x",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "P/VP",
+  "valor": 0.9217,
+  "formato": "x",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "ROE",
+  "valor": 0.0502,
+  "formato": "pct",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "Margem Ebitda",
+  "valor": 0.1581,
+  "formato": "pct",
+  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "data": "2026-12-06",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
+ },
+ {
+  "ativo": "GGBR4",
+  "indicador": "Dividend yield 12m",
+  "formato": "pct",
+  "valor": 0.0331,
+  "data": "2026-12-06",
+  "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
+  "fonte": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
  }
 ]

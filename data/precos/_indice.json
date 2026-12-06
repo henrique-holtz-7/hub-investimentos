@@ -80,6 +80,46 @@
   "n": 498
  },
  {
+  "ativo": "ABEV3",
+  "nome": "Ambev",
+  "grupo": "Acompanhando",
+  "simbolo": "ABEV3.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "EQTL3",
+  "nome": "Equatorial",
+  "grupo": "Acompanhando",
+  "simbolo": "EQTL3.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "ITSA4",
+  "nome": "Itaúsa",
+  "grupo": "Acompanhando",
+  "simbolo": "ITSA4.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "TAEE11",
+  "nome": "Taesa",
+  "grupo": "Acompanhando",
+  "simbolo": "TAEE11.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "IVVB11",
+  "nome": "iShares S&P 500 (IVVB11)",
+  "grupo": "Acompanhando",
+  "simbolo": "IVVB11.SA",
+  "ultimo": "2026-12-04",
+  "n": 497
+ },
+ {
   "ativo": "IBOV",
   "nome": "Ibovespa",
   "grupo": "Mercado",

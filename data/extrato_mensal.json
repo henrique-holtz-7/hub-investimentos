@@ -1,0 +1,35 @@
+[
+ {
+  "mes": "2026-10",
+  "carteira": -0.014589,
+  "cdi": 0.002033,
+  "ibov": -0.049182,
+  "patrimonio": 215.47,
+  "aportes": 218.66,
+  "dias": 5,
+  "ate": "2026-10-30",
+  "parcial": false
+ },
+ {
+  "mes": "2026-11",
+  "carteira": 0.00789,
+  "cdi": 0.009694,
+  "ibov": 0.062088,
+  "patrimonio": 217.17,
+  "aportes": 0.0,
+  "dias": 19,
+  "ate": "2026-11-30",
+  "parcial": false
+ },
+ {
+  "mes": "2026-12",
+  "carteira": -0.020951,
+  "cdi": 0.002033,
+  "ibov": -0.045209,
+  "patrimonio": 212.62,
+  "aportes": 0.0,
+  "dias": 4,
+  "ate": "2026-12-04",
+  "parcial": true
+ }
+]

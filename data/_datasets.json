@@ -59,8 +59,8 @@
   "title": "Indicadores das empresas",
   "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
   "updated": {
-   "at": "2026-12-06T06:33:44Z",
-   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
+   "at": "2026-12-06T07:13:28Z",
+   "by": "GitHub Actions (coleta automática)"
   },
   "file": "fundamentos.json"
  },
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-06T06:53:00Z",
+   "at": "2026-12-06T07:13:28Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -164,8 +164,8 @@
   "title": "Proventos anunciados",
   "description": "Dividendos e JCP dos seus ativos com data-com depois de 26/10/2026, buscados em notícias de mercado; o valor da Gerdau é aproximado.",
   "updated": {
-   "at": "2026-12-04T21:50:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T07:13:28Z",
+   "by": "GitHub Actions (coleta automática)"
   },
   "file": "proventos.json"
  },
@@ -173,8 +173,8 @@
   "title": "Histórico de proventos",
   "description": "Dividendos e JCP por ação (brutos) de VALE3, ITUB4, BBAS3 e GGBR4 com data-com de nov/2025 em diante, copiados da Dados de Mercado.",
   "updated": {
-   "at": "2026-12-04T21:50:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T07:13:28Z",
+   "by": "GitHub Actions (coleta automática)"
   },
   "file": "proventos_historico.json"
  },
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-06T06:53:00Z",
+   "at": "2026-12-06T07:13:28Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -313,6 +313,33 @@
   "updated": {
    "at": "2026-12-06T06:47:58Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
+  }
+ },
+ "mapa_ibov": {
+  "title": "Mapa do Ibovespa",
+  "description": "Ações do Ibovespa com setor e peso da carteira teórica da B3 e a variação do dia (Yahoo Finance).",
+  "file": "mapa_ibov.json",
+  "updated": {
+   "at": "2026-12-06T07:13:28Z",
+   "by": "GitHub Actions (coleta automática)"
+  }
+ },
+ "extrato_mensal": {
+  "title": "Extrato mensal da carteira",
+  "description": "Rentabilidade de cada mês desde a primeira compra, por cota (aportes não contam como ganho), contra CDI e Ibovespa.",
+  "file": "extrato_mensal.json",
+  "updated": {
+   "at": "2026-12-06T07:14:04Z",
+   "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
+  }
+ },
+ "relatorios": {
+  "title": "Relatórios mensais",
+  "description": "PDF de cada mês fechado.",
+  "file": "relatorios.json",
+  "updated": {
+   "at": "2026-12-06T07:14:06Z",
+   "by": "GitHub Actions (relatório mensal)"
   }
  }
 }
