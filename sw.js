@@ -1,6 +1,6 @@
 // Service worker do Hub: abre rápido e funciona sem internet com os últimos dados vistos.
 // Tudo vem da rede primeiro; o cache só é usado sem internet.
-const CACHE = 'hub-v2';
+const CACHE = 'hub-v3';
 const BASE = ['./', 'manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {

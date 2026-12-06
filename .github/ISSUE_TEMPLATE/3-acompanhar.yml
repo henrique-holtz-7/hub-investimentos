@@ -1,0 +1,26 @@
+name: Acompanhar ou deixar de acompanhar um ativo
+description: Põe ou tira um ticker da lista de acompanhamento (aparece na aba Ativo, na fita e nos alertas).
+title: "Acompanhar"
+labels: ["acompanhar"]
+body:
+  - type: dropdown
+    id: acao
+    attributes:
+      label: O que fazer
+      options: ["Acompanhar", "Parar de acompanhar"]
+    validations: {required: true}
+  - type: input
+    id: ativo
+    attributes:
+      label: Ativo (ticker da B3)
+      placeholder: "WEGE3"
+    validations: {required: true}
+  - type: input
+    id: nome
+    attributes:
+      label: Nome (opcional)
+      placeholder: "WEG"
+  - type: input
+    id: nota
+    attributes:
+      label: Nota (opcional)

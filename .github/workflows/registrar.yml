@@ -1,0 +1,58 @@
+name: Registrar pelo formulário
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: registrar
+  cancel-in-progress: false
+
+jobs:
+  registrar:
+    # só o dono do repositório pode mexer na carteira
+    if: github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      ok: ${{ steps.reg.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Registrar
+        id: reg
+        run: |
+          if python scripts/registrar.py; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Salvar no repositório
+        if: steps.reg.outputs.ok == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Formulário #${{ github.event.issue.number }}: ${{ github.event.issue.title }}" || exit 0
+          git pull --rebase origin main
+          git push
+
+      - name: Responder e fechar a issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body-file resposta.md
+          gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }} \
+            --reason ${{ steps.reg.outputs.ok == 'true' && 'completed' || 'not planned' }}
+
+  atualizar:
+    needs: registrar
+    if: needs.registrar.outputs.ok == 'true'
+    uses: ./.github/workflows/atualizar.yml

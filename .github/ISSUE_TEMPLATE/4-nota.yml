@@ -1,0 +1,20 @@
+name: Anotar no diário
+description: Uma decisão ou observação sem compra nem venda (por exemplo, "esperar o balanço").
+title: "Nota"
+labels: ["nota"]
+body:
+  - type: input
+    id: ativo
+    attributes:
+      label: Assunto ou ativo
+      placeholder: "BBAS3"
+    validations: {required: true}
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Anotação
+    validations: {required: true}
+  - type: input
+    id: revisar
+    attributes:
+      label: Revisar em (dd/mm/aaaa)

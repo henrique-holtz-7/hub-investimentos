@@ -19,6 +19,7 @@ import email.utils
 import html
 import io
 import json
+import math
 import re
 import sys
 import unicodedata
@@ -100,7 +101,12 @@ posicoes = ler("posicoes")
 radar = ler("radar")
 CARTEIRA = [p["ativo"] for p in posicoes]
 RADAR = [r["ticker"] for r in radar]
-NOMES = {p["ativo"]: p.get("nome", p["ativo"]) for p in posicoes} | {r["ticker"]: r.get("empresa", r["ticker"]) for r in radar}
+try:
+    WATCH = [w["ativo"] for w in ler("watchlist") if w["ativo"] not in CARTEIRA + RADAR]
+    NOMES_WATCH = {w["ativo"]: w.get("nome") or w["ativo"] for w in ler("watchlist")}
+except Exception:
+    WATCH, NOMES_WATCH = [], {}
+NOMES = NOMES_WATCH | {p["ativo"]: p.get("nome", p["ativo"]) for p in posicoes} | {r["ticker"]: r.get("empresa", r["ticker"]) for r in radar}
 EXTRAS = {"IBOV": ("^BVSP", "Ibovespa"), "BOVA11": ("BOVA11.SA", "BOVA11 (ETF do Ibovespa)"),
           "SPX": ("^GSPC", "S&P 500"), "USDBRL": ("BRL=X", "Dólar comercial")}
 
@@ -129,7 +135,7 @@ def ajustar_desdobramentos(t: str, sub: pd.DataFrame) -> pd.DataFrame:
 
 
 def coletar_precos() -> None:
-    simbolos = {t: t + ".SA" for t in CARTEIRA + RADAR} | {k: v[0] for k, v in EXTRAS.items()}
+    simbolos = {t: t + ".SA" for t in CARTEIRA + RADAR + WATCH} | {k: v[0] for k, v in EXTRAS.items()}
     df = yf.download(sorted(set(simbolos.values())), period="2y", interval="1d", auto_adjust=False,
                      progress=False, group_by="ticker", threads=True)
     indice = []
@@ -144,13 +150,154 @@ def coletar_precos() -> None:
             if not linhas:
                 raise ValueError("vazio")
             gravar(f"precos/{t}", linhas)
-            grupo = "Carteira" if t in CARTEIRA else "Radar" if t in RADAR else "Mercado"
+            grupo = "Carteira" if t in CARTEIRA else "Radar" if t in RADAR else "Acompanhando" if t in WATCH else "Mercado"
             indice.append({"ativo": t, "nome": EXTRAS[t][1] if t in EXTRAS else NOMES.get(t, t), "grupo": grupo,
                            "simbolo": sym, "ultimo": linhas[-1]["d"], "n": len(linhas)})
         except Exception as e:
             log.append(f"candles sem {t}: {e}")
     if indice:
         gravar("precos/_indice", indice)
+
+
+# ---------------------------------------------------------------- proventos e indicadores
+def coletar_proventos_e_indicadores() -> None:
+    hist = ler("proventos_historico")
+    futuros = ler("proventos")
+    fund = ler("fundamentos")
+    novos_hist, novos_fut = 0, 0
+    for tk in CARTEIRA + RADAR:
+        if tk.endswith("11"):
+            continue  # ETF: sem proventos nem indicadores de empresa
+        tkr = yf.Ticker(tk + ".SA")
+        # proventos (o Yahoo dá a data-ex e o valor por ação, já ajustado por desdobramentos)
+        try:
+            divs = tkr.dividends
+            divs.index = pd.to_datetime(divs.index).tz_localize(None)
+        except Exception as e:
+            log.append(f"proventos {tk}: {e}")
+            divs = pd.Series(dtype=float)
+        dy12 = None
+        if len(divs):
+            corte = pd.Timestamp(hoje - dt.timedelta(days=365))
+            soma12 = float(divs[(divs.index > corte) & (divs.index <= pd.Timestamp(hoje))].sum())
+            preco = None
+            try:
+                preco = float(json.loads((DATA / f"precos/{tk}.json").read_text())[-1]["c"])
+            except Exception:
+                pass
+            dy12 = soma12 / preco if preco else None
+            for ex, valor in divs[divs.index > pd.Timestamp(hoje - dt.timedelta(days=200))].items():
+                ex_d = ex.date()
+                ja = [h for h in hist + futuros if h.get("ativo") == tk and h.get("data_com")
+                      and -2 <= (ex_d - dt.date.fromisoformat(str(h["data_com"])[:10])).days <= 6]
+                if ja:
+                    continue
+                data_com = (pd.Timestamp(ex_d) - pd.offsets.BDay(1)).date().isoformat()
+                linha = {"ativo": tk, "tipo": "Provento", "valor_bruto_acao": round(float(valor), 6), "data_com": data_com, "pagamento": None}
+                if ex_d > hoje:
+                    if tk in CARTEIRA:
+                        futuros.append({**linha, "valor_liquido_acao": round(float(valor), 6), "situacao": "Anunciado",
+                                        "fonte": f"Yahoo Finance (data-ex {ex_d:%d/%m/%Y}; tipo e pagamento a confirmar)"})
+                        novos_fut += 1
+                else:
+                    hist.append(linha)
+                    novos_hist += 1
+        if tk not in CARTEIRA:
+            continue
+        # indicadores da empresa
+        try:
+            info = tkr.info or {}
+        except Exception as e:
+            log.append(f"indicadores {tk}: {e}")
+            info = {}
+        valores = {
+            "Valor de mercado": (info.get("marketCap") or 0) / 1e9 or None,
+            "P/L": info.get("trailingPE") if info.get("trailingPE") and 0 < info["trailingPE"] < 500 else None,
+            "P/VP": info.get("priceToBook") if info.get("priceToBook") and 0 < info["priceToBook"] < 50 else None,
+            "ROE": info.get("returnOnEquity"),
+            "Margem Ebitda": info.get("ebitdaMargins"),
+            "Dividend yield 12m": dy12,
+        }
+        formato = {"Valor de mercado": "bi", "P/L": "x", "P/VP": "x", "ROE": "pct", "Margem Ebitda": "pct", "Dividend yield 12m": "pct"}
+        for ind, v in valores.items():
+            if v is None or not isinstance(v, (int, float)) or not math.isfinite(v):
+                continue
+            linha = next((f for f in fund if f["ativo"] == tk and f["indicador"] == ind), None)
+            if linha is None:
+                if ind not in ("Dividend yield 12m", "Valor de mercado", "P/L", "P/VP"):
+                    continue  # só acrescenta indicadores que fazem sentido para qualquer empresa
+                linha = {"ativo": tk, "indicador": ind, "formato": formato[ind]}
+                fund.append(linha)
+            nota = "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje" if ind == "Dividend yield 12m" else "Últimos 12 meses (Yahoo Finance)"
+            linha.update(valor=round(float(v), 4), data=hoje.isoformat(), nota=nota, fonte="Yahoo Finance",
+                         url=f"https://finance.yahoo.com/quote/{tk}.SA/key-statistics")
+    # a receber: tira o que já foi pago; marca como garantido o que já passou da data-com
+    vivos = []
+    for f in futuros:
+        pg = str(f.get("pagamento") or "")
+        if pg and pg < hoje.isoformat():
+            continue
+        if not pg and str(f.get("data_com")) < (hoje - dt.timedelta(days=60)).isoformat():
+            continue
+        if str(f.get("data_com")) < hoje.isoformat() and f.get("situacao") == "Anunciado":
+            f["situacao"] = "Garantido"
+        vivos.append(f)
+    futuros = vivos
+    hist.sort(key=lambda h: (h["ativo"], str(h["data_com"])), reverse=False)
+    ordem = {t: i for i, t in enumerate(CARTEIRA + RADAR)}
+    fund.sort(key=lambda f: ordem.get(f["ativo"], 99))
+    gravar("proventos_historico", hist)
+    gravar("proventos", futuros)
+    gravar("fundamentos", fund)
+    if novos_hist or novos_fut:
+        log.append(f"proventos: {novos_hist} no histórico e {novos_fut} a receber")
+
+
+# ---------------------------------------------------------------- mapa do Ibovespa
+def carteira_ibov() -> list[dict]:
+    """Carteira teórica do Ibovespa do dia, com setor e peso (site da B3)."""
+    import base64
+    params = {"language": "pt-br", "pageNumber": 1, "pageSize": 150, "index": "IBOV", "segment": "2"}
+    url = ("https://sistemaswebb3-listados.b3.com.br/indexProxy/indexCall/GetPortfolioDay/"
+           + base64.b64encode(json.dumps(params).encode()).decode())
+    res = json.loads(baixar(url, 60)).get("results", [])
+    out = []
+    for r in res:
+        try:
+            peso = float(str(r.get("part", "0")).replace(".", "").replace(",", ".")) / 100
+        except ValueError:
+            peso = 0.0
+        setor = str(r.get("segment") or r.get("sector") or "Outros").split("/")[0].strip()
+        out.append({"ticker": r["cod"].strip(), "nome": str(r.get("asset", "")).strip().title(), "setor": setor or "Outros", "peso": peso})
+    return out
+
+
+def coletar_mapa() -> None:
+    try:
+        comp = carteira_ibov()
+    except Exception as e:
+        log.append(f"carteira do Ibovespa na B3: {e}")
+        comp = []
+    if len(comp) < 40:
+        antigo = ler("mapa_ibov") if (DATA / "mapa_ibov.json").exists() else []
+        comp = [{k: x[k] for k in ("ticker", "nome", "setor", "peso")} for x in antigo]
+        if not comp:
+            return
+    df = yf.download([c["ticker"] + ".SA" for c in comp], period="7d", interval="1d", auto_adjust=False,
+                     progress=False, group_by="ticker", threads=True)
+    linhas = []
+    for c in comp:
+        try:
+            s = df[c["ticker"] + ".SA"]["Close"].dropna()
+            if len(s) < 2:
+                continue
+            linhas.append({**c, "preco": round(float(s.iloc[-1]), 2), "var": round(float(s.iloc[-1] / s.iloc[-2] - 1), 4),
+                           "var5": round(float(s.iloc[-1] / s.iloc[0] - 1), 4), "data": s.index[-1].date().isoformat()})
+        except Exception:
+            continue
+    if len(linhas) >= 30:
+        gravar("mapa_ibov", sorted(linhas, key=lambda x: -x["peso"]),
+               meta={"title": "Mapa do Ibovespa", "description": "Ações do Ibovespa com setor e peso da carteira teórica da B3 e a variação do dia (Yahoo Finance)."})
 
 
 # ---------------------------------------------------------------- CDI diário (para analise.py)
@@ -484,6 +631,8 @@ def montar_resumo() -> None:
 # ---------------------------------------------------------------- execução
 passo("candles", coletar_precos)
 passo("CDI diário", coletar_cdi)
+passo("proventos e indicadores", coletar_proventos_e_indicadores)
+passo("mapa do Ibovespa", coletar_mapa)
 passo("notícias", coletar_noticias)
 passo("Focus", coletar_focus)
 passo("Tesouro", coletar_tesouro)

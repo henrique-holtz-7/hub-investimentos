@@ -1,0 +1,38 @@
+name: Registrar renda fixa
+description: Acrescenta ou atualiza um título de renda fixa (CDB, Tesouro, LCI...).
+title: "Renda fixa"
+labels: ["renda-fixa"]
+body:
+  - type: input
+    id: titulo
+    attributes:
+      label: Título
+      description: Se já existir um título com este nome, ele é atualizado.
+      placeholder: "CDB Banco X 2028"
+    validations: {required: true}
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoria
+      options: ["Tesouro Selic", "Tesouro IPCA+", "Tesouro Prefixado", "CDB", "LCI/LCA", "Debênture", "Outro"]
+    validations: {required: true}
+  - type: input
+    id: taxa
+    attributes:
+      label: Taxa
+      placeholder: "110% do CDI"
+  - type: input
+    id: vencimento
+    attributes:
+      label: Vencimento (dd/mm/aaaa)
+  - type: input
+    id: aplicado
+    attributes:
+      label: Valor aplicado (R$)
+      placeholder: "1.000,00"
+    validations: {required: true}
+  - type: input
+    id: atual
+    attributes:
+      label: Valor atual (R$)
+      description: Deixe em branco para usar o valor aplicado. Use 0 para dizer que resgatou tudo (o título sai da lista).

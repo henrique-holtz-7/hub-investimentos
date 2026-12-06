@@ -50,6 +50,8 @@ META = {
              "Regressão dos retornos diários de cada ativo e da carteira contra o BOVA11, em excesso ao CDI, nos últimos dois anos; método do projeto Carteira vs BOVA11."),
     "diversificacao": ("Efeito da diversificação",
                        "Volatilidade média ponderada das ações contra a volatilidade da carteira, e o risco não sistemático eliminado."),
+    "extrato_mensal": ("Extrato mensal da carteira",
+                       "Rentabilidade de cada mês desde a primeira compra, por cota (aportes não contam como ganho), contra CDI e Ibovespa."),
     "carteira_bova": ("Carteira contra BOVA11 (diário)",
                       "R$ 100 aplicados há dois anos com os pesos de hoje, mantidos até hoje, contra BOVA11 e CDI."),
 }
@@ -99,7 +101,17 @@ def cdi_diario(indice: pd.DatetimeIndex) -> pd.Series:
 
 # ---------------------------------------------------------------- CAPM e Sharpe diários
 def analisar_diario() -> None:
-    precos = pd.DataFrame({t: candles(t) for t in ativos + ["BOVA11"]}).dropna()
+    global ativos, pesos_hoje
+    series = {}
+    for t in ativos + ["BOVA11"]:
+        try:
+            series[t] = candles(t)
+        except Exception:
+            log.append(f"{t}: sem candles, fica fora da análise diária")
+    ativos_ok = [a for a in ativos if a in series]
+    pesos = np.array([valor[a] for a in ativos_ok]); pesos = pesos / pesos.sum()
+    ativos, pesos_hoje = ativos_ok, pesos
+    precos = pd.DataFrame(series).dropna()
     precos = precos[precos.index >= precos.index.max() - pd.Timedelta(days=730)]
     ret = precos.pct_change().dropna()
     rf = cdi_diario(ret.index)
@@ -168,6 +180,8 @@ def analisar_diario() -> None:
 def otimizar() -> None:
     rm = pd.DataFrame(ler("retornos_mensais")).set_index("mes")
     rm["SPXI11"] = (1 + rm["SP500_TR_USD"]) * (1 + rm["DOLAR"]) - 1
+    ativos = [a for a in [p["ativo"] for p in posicoes] if a in rm.columns]
+    w_hoje = np.array([valor[a] for a in ativos]); w_hoje = w_hoje / w_hoje.sum()
     X = rm[ativos].astype(float)
     mu = X.mean().values * 12
     cov = X.cov().values * 12
@@ -189,7 +203,7 @@ def otimizar() -> None:
 
     w_min = resolve(vol)
     w_sharpe = resolve(lambda w: -(ret_(w) - rf) / vol(w))
-    risco_hoje = vol(pesos_hoje)
+    risco_hoje = vol(w_hoje)
     try:
         w_mesmo = resolve(lambda w: -ret_(w), [{"type": "ineq", "fun": lambda w: risco_hoje - vol(w)}])
     except Exception:
@@ -210,7 +224,68 @@ def otimizar() -> None:
     gravar("otimizacao", linhas)
 
 
-for nome, fn in (("CAPM e diversificação", analisar_diario), ("Markowitz", otimizar)):
+# ---------------------------------------------------------------- extrato mensal
+def extrato() -> None:
+    """Rentabilidade mês a mês desde a primeira compra, por cota (descontando aportes e retiradas)."""
+    import re
+    ops = [o for o in ler("operacoes") if str(o.get("tipo", "")).upper()[:1] in ("C", "V") and o.get("preco")
+           and re.fullmatch(r"[A-Z]{4}\d{1,2}", str(o.get("ativo", "")))]
+    if not ops:
+        return
+    tickers = sorted({o["ativo"] for o in ops})
+    series = {}
+    for t in tickers:
+        try:
+            series[t] = candles(t)
+        except Exception:
+            log.append(f"extrato: sem candles de {t}")
+    inicio = pd.Timestamp(min(o["data"] for o in ops))
+    precos = pd.DataFrame(series).sort_index().ffill()
+    precos = precos[precos.index >= inicio]
+    if precos.empty:
+        return
+    qtd = pd.DataFrame(0.0, index=precos.index, columns=precos.columns)
+    fluxo = pd.Series(0.0, index=precos.index)
+    for o in ops:
+        if o["ativo"] not in precos.columns:
+            continue
+        d = precos.index[precos.index.searchsorted(pd.Timestamp(o["data"]))] if pd.Timestamp(o["data"]) <= precos.index[-1] else None
+        if d is None:
+            continue
+        sinal = 1 if str(o["tipo"]).upper().startswith("C") else -1
+        q = float(o["quantidade"]) * sinal
+        qtd.loc[d:, o["ativo"]] += q
+        fluxo[d] += q * float(o["preco"]) + (float(o.get("custos") or 0) if sinal > 0 else -float(o.get("custos") or 0))
+    valor = (qtd * precos).sum(axis=1)
+    # retorno diário por cota: no dia da compra, compara com o que foi pago
+    ret = pd.Series(0.0, index=valor.index)
+    for i, d in enumerate(valor.index):
+        base = (valor.iloc[i - 1] if i else 0.0) + fluxo[d]
+        ret[d] = valor[d] / base - 1 if base > 0 else 0.0
+    rf = cdi_diario(valor.index)
+    try:
+        ib = candles("IBOV").reindex(valor.index).ffill()
+        ib_ini = candles("IBOV")
+        ib_ini = ib_ini[ib_ini.index < valor.index[0]].iloc[-1] if (ib_ini.index < valor.index[0]).any() else ib.iloc[0]
+    except Exception:
+        ib, ib_ini = None, None
+    linhas = []
+    for mes, grupo in ret.groupby(valor.index.to_period("M")):
+        dias = grupo.index
+        # no primeiro mês, o Ibovespa parte do fechamento do dia da compra, como a carteira
+        anterior = (ib[dias[0]] if dias[0] == valor.index[0] else ib[ib.index < dias[0]].iloc[-1]) if ib is not None else None
+        linhas.append({
+            "mes": str(mes), "carteira": r(float((1 + grupo).prod() - 1)),
+            "cdi": r(float((1 + rf[dias].iloc[1:] if dias[0] == valor.index[0] else 1 + rf[dias]).prod() - 1)),
+            "ibov": r(float(ib[dias[-1]] / anterior - 1)) if ib is not None else None,
+            "patrimonio": r(float(valor[dias[-1]]), 2), "aportes": r(float(fluxo[dias].sum()), 2),
+            "dias": int(len(dias)), "ate": dias[-1].date().isoformat(),
+            "parcial": bool(dias[-1].to_period("M") == pd.Timestamp(agora.date()).to_period("M")),
+        })
+    gravar("extrato_mensal", linhas)
+
+
+for nome, fn in (("CAPM e diversificação", analisar_diario), ("Markowitz", otimizar), ("extrato mensal", extrato)):
     try:
         fn()
     except Exception as e:

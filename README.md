@@ -46,6 +46,17 @@ edito os arquivos (ou peço ao Claude).
 
 Para rodar na hora: aba **Actions → Atualizar dados → Run workflow**.
 
+## Registrar pelo celular
+
+Na aba Carteira, o cartão **Registrar** abre formulários do GitHub: compra ou venda (atualiza quantidade,
+preço médio e diário), renda fixa, acompanhar um ativo e nota no diário. O workflow `registrar.yml` aplica a
+mudança, responde na própria issue e roda a atualização. Só o dono do repositório consegue usar.
+
+## Alertas, relatório mensal e site privado
+
+Veja [docs/CONFIGURAR.md](docs/CONFIGURAR.md): alertas no Telegram (`scripts/alertas.py`), PDF do mês por
+e-mail (`scripts/relatorio.py`) e como deixar o site com senha no Cloudflare.
+
 ## Rodar no computador
 
 ```bash
@@ -57,7 +68,7 @@ Atualizar os dados localmente:
 
 ```bash
 pip install -r requirements.txt
-python scripts/atualizar.py && python scripts/coletar.py && python scripts/analise.py
+python scripts/atualizar.py && python scripts/coletar.py && python scripts/analise.py && python scripts/relatorio.py
 python scripts/atualizar.py --dry-run  # só mostra o que mudaria
 ```
 

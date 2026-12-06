@@ -1,0 +1,56 @@
+name: Registrar compra ou venda
+description: Atualiza a posição, o preço médio e o diário de decisões do hub.
+title: "Operação"
+labels: ["operacao"]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: ["Compra", "Venda"]
+    validations: {required: true}
+  - type: input
+    id: ativo
+    attributes:
+      label: Ativo (ticker)
+      placeholder: "ITUB4"
+    validations: {required: true}
+  - type: input
+    id: quantidade
+    attributes:
+      label: Quantidade
+      placeholder: "5"
+    validations: {required: true}
+  - type: input
+    id: preco
+    attributes:
+      label: Preço por unidade (R$)
+      placeholder: "38,50"
+    validations: {required: true}
+  - type: input
+    id: data
+    attributes:
+      label: Data (dd/mm/aaaa)
+      description: Deixe em branco para hoje.
+      placeholder: "06/12/2026"
+  - type: input
+    id: custos
+    attributes:
+      label: Custos e taxas (R$)
+      description: Corretagem e emolumentos, se houver. Entram no preço médio da compra e no IR da venda.
+      placeholder: "0"
+  - type: dropdown
+    id: classe
+    attributes:
+      label: Classe (só para ativo novo)
+      options: ["Ações BR", "Exterior", "FIIs", "ETF Brasil"]
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por que
+      description: Vai para o diário de decisões.
+  - type: input
+    id: revisar
+    attributes:
+      label: Revisar em (dd/mm/aaaa)
+      description: Opcional. Quando quer reavaliar a decisão.

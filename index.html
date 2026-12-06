@@ -15,10 +15,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
-<link rel="stylesheet" href="assets/theme.css?v=202612060358">
+<link rel="stylesheet" href="assets/theme.css?v=202612060412">
 <script>try{var t=localStorage.getItem("hub-tema");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<script src="assets/d3.min.js?v=202612060358"></script>
-<script src="assets/runtime.js?v=202612060358"></script>
+<script src="assets/d3.min.js?v=202612060412"></script>
+<script src="assets/runtime.js?v=202612060412"></script>
 </head>
 <body>
 <main class="hub-shell">
@@ -352,9 +352,32 @@
     </div>
   </section>
 
+  <section class="cw-card" id="registrar">
+    <h2>Registrar</h2>
+    <p class="cw-note">Abre um formulário no GitHub (entre com a sua conta). Ao enviar, a carteira, o diário e o site se atualizam sozinhos em 1 ou 2 minutos, e a resposta aparece na própria página do formulário.</p>
+    <div class="cw-gotos">
+      <a class="cw-goto" href="https://github.com/henrique-holtz-7/hub-investimentos/issues/new?template=1-operacao.yml" target="_blank" rel="noopener"><b>Compra ou venda</b><span>Atualiza quantidade, preço médio e diário</span></a>
+      <a class="cw-goto" href="https://github.com/henrique-holtz-7/hub-investimentos/issues/new?template=2-renda-fixa.yml" target="_blank" rel="noopener"><b>Renda fixa</b><span>CDB, Tesouro, LCI: aplicar, atualizar ou resgatar</span></a>
+      <a class="cw-goto" href="https://github.com/henrique-holtz-7/hub-investimentos/issues/new?template=3-acompanhar.yml" target="_blank" rel="noopener"><b>Acompanhar ativo</b><span>Põe ou tira da lista, com candles e alertas</span></a>
+      <a class="cw-goto" href="https://github.com/henrique-holtz-7/hub-investimentos/issues/new?template=4-nota.yml" target="_blank" rel="noopener"><b>Nota no diário</b><span>Uma decisão sem compra nem venda</span></a>
+    </div>
+  </section>
+
+  <section class="cw-card" id="extrato">
+    <h2>Extrato mensal</h2>
+    <p class="cw-note">Rentabilidade de cada mês por cota, como extrato de fundo: aportes não contam como ganho. Proventos não incluídos. O primeiro mês começa no dia da compra.</p>
+    <div class="cw-table-wrap">
+      <table>
+        <thead><tr><th class="cw-left">Mês</th><th>Carteira</th><th>CDI</th><th>Ibovespa</th><th class="cw-hide">Contra o CDI</th><th>Patrimônio</th><th class="cw-hide">Aportes</th></tr></thead>
+        <tbody data-draw="t-extrato" data-source="extrato_mensal"></tbody>
+      </table>
+    </div>
+    <p class="cw-note" data-draw="t-relatorios" data-source="relatorios">—</p>
+  </section>
+
   <section class="cw-card" id="diario">
     <h2>Diário de decisões</h2>
-    <p class="cw-note">Cada compra, venda ou decisão com o motivo, e como foi desde então. Para registrar, me diga algo como "comprei 5 ITUB4 a R$ 38 porque...". As vendas daqui alimentam o cálculo de IR.</p>
+    <p class="cw-note">Cada compra, venda ou decisão com o motivo, e como foi desde então. Para registrar, use o cartão Registrar acima (ou me peça). As vendas daqui alimentam o cálculo de IR.</p>
     <div class="cw-table-wrap">
       <table data-source="diario_calc" data-row-key="chave">
         <thead>
@@ -453,6 +476,13 @@
       <div class="cw-legend"><span style="--sw: var(--chart-1)">MM20</span><span style="--sw: var(--chart-2)">MM50</span><span style="--sw: var(--chart-4)">MM200</span></div>
     </section>
 
+    <section class="cw-card" id="comparar">
+      <h2>Comparar (base 100)</h2>
+      <p class="cw-note">Escolha os ativos para ver quanto cada um rendeu no período do gráfico acima, todos partindo de 100. Preços sem proventos.</p>
+      <div class="t-pick" data-draw="t-comp-pick" data-source="posicoes">—</div>
+      <div class="cw-chart t-comp" data-draw="t-comp" data-source="posicoes">—</div>
+    </section>
+
     <section class="cw-grid">
       <div class="cw-card">
         <h2>Sua posição</h2>
@@ -505,6 +535,18 @@
         <button type="button" data-cat="Commodities" aria-pressed="false">Commodities</button>
       </div>
       <div class="cw-list dash-skeleton" data-draw="noticias" data-source="noticias">—</div>
+    </section>
+
+    <section class="cw-card" id="mapa">
+      <div class="t-chart-head">
+        <h2>Mapa do Ibovespa</h2>
+        <div class="cw-chips t-mapa-per" role="group" aria-label="Período do mapa">
+          <button type="button" data-mper="var" aria-pressed="true">Dia</button>
+          <button type="button" data-mper="var5" aria-pressed="false">5 dias</button>
+        </div>
+      </div>
+      <p class="cw-note" data-draw="t-mapa-nota" data-source="mapa_ibov">Cada bloco é uma ação do índice, do tamanho do seu peso na carteira teórica da B3, agrupada por setor. Clique para abrir o ativo quando ele estiver na sua lista.</p>
+      <div class="cw-chart t-mapa" data-draw="t-mapa" data-source="mapa_ibov">—</div>
     </section>
 
     <section class="cw-grid">
@@ -749,6 +791,13 @@
         <p class="cw-sim-sum">Partindo de <b data-draw="proj-inicio">—</b>, no cenário base você chega a <b data-draw="proj-final">—</b>, tendo aportado <b data-draw="proj-aportado">—</b>. <span data-draw="proj-meta">—</span></p>
         <div class="cw-chart dash-skeleton" data-draw="proj-grafico">—</div>
       </div>
+    </section>
+
+    <section class="cw-card" id="monte-carlo">
+      <h2>Chance de bater a meta (Monte Carlo)</h2>
+      <p class="cw-note">5.000 futuros sorteados com o aporte, o prazo, o retorno real e a meta acima, e com a volatilidade da sua carteira. A faixa mostra onde caem 80% dos cenários; a linha do meio é o cenário mediano. Valores em reais de hoje.</p>
+      <p class="cw-sim-sum" data-draw="t-mc-sum" data-source="capm">—</p>
+      <div class="cw-chart t-mc" data-draw="t-mc" data-source="capm">—</div>
     </section>
 
     <section class="cw-card" id="estresse">
@@ -3528,7 +3577,7 @@ dash.calc('bandas', {
 })();
 </script>
 
-<script src="assets/parte2.js?v=202612060358"></script>
+<script src="assets/parte2.js?v=202612060412"></script>
 
 <footer class="hub-foot">
   <span id="hub-upd">Carregando dados…</span>
@@ -3536,7 +3585,7 @@ dash.calc('bandas', {
   <div class="hub-fresh" id="hub-fresh" hidden></div>
 </footer>
 </main>
-<script src="assets/footer.js?v=202612060358"></script>
-<script src="assets/terminal.js?v=202612060358"></script>
+<script src="assets/footer.js?v=202612060412"></script>
+<script src="assets/terminal.js?v=202612060412"></script>
 </body>
 </html>

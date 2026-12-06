@@ -56,6 +56,9 @@
     INFLEX: ['inflexoes'], VALUATION: ['inflexoes'], ESTUDOS: ['estudos'], RISCO: ['markowitz'], MARKOWITZ: ['markowitz'], CAPM: ['markowitz', 'projeto-bova'],
     BOVA: ['markowitz', 'projeto-bova'], PLAN: ['planejamento'], TOOLS: ['ferramentas'], FERRAMENTAS: ['ferramentas'], BANCOS: ['bancos'], RADAR: ['bancos'],
     GLOSS: ['glossario'], GLOSSARIO: ['glossario'], ATIVO: ['ativo'],
+    MAPA: ['mercado', 'mapa'], HEAT: ['mercado', 'mapa'], EXTRATO: ['carteira', 'extrato'], RELATORIO: ['carteira', 'extrato'],
+    REGISTRAR: ['carteira', 'registrar'], COMPRA: ['carteira', 'registrar'], VENDA: ['carteira', 'registrar'],
+    COMP: ['ativo', 'comparar'], COMPARAR: ['ativo', 'comparar'], MC: ['ferramentas', 'monte-carlo'], META: ['ferramentas', 'monte-carlo'],
   };
   const ALIAS = {DOLAR: 'USDBRL', USD: 'USDBRL', SP500: 'SPX', 'S&P': 'SPX', IBOVESPA: 'IBOV'};
   const lista = $('#t-cmd-list');
@@ -162,7 +165,7 @@
   // ---------------------------------------------------------------- aba Ativo
   D.draw('t-pick', (box) => {
     const ts = tickers(); if (!ts.length) return;
-    const grupos = indice.length ? ['Carteira', 'Radar', 'Mercado'].map((g) => [g, indice.filter((i) => i.grupo === g).map((i) => i.ativo)]) : [['Ativos', ts]];
+    const grupos = indice.length ? ['Carteira', 'Radar', 'Acompanhando', 'Mercado'].map((g) => [g, indice.filter((i) => i.grupo === g).map((i) => i.ativo)]) : [['Ativos', ts]];
     const tk = atual();
     box.replaceChildren(...grupos.flatMap(([g, lst]) => lst.length ? [el('span', 'g', g), ...lst.map((t) => {
       const b = el('button', null, t); b.type = 'button'; b.title = nomes[t] || t; b.setAttribute('aria-pressed', String(t === tk));
@@ -426,6 +429,162 @@
       'Beta acima de 1 amplifica o mercado; abaixo de 1, amortece. Alfa é o retorno que o mercado não explica; com p-valor acima de 0,05 ele não é estatisticamente diferente de zero. ' +
       (sig.length ? `Alfa significativo a 5% (marcado com *): ${sig.join(', ')}. ` : 'Nenhum alfa foi significativo a 5%, como no projeto. ') +
       'CAPM é o retorno que o modelo esperaria pelo beta de cada um.';
+  });
+
+
+  // ---------------------------------------------------------------- comparador base 100
+  const CORES = ['--chart-1', '--chart-2', '--chart-3', '--chart-4', '--chart-5', '--chart-6', '--chart-7', '--chart-8'];
+  const comparados = () => { const c = D.params().cmp; return Array.isArray(c) && c.length ? c : [atual(), 'IBOV']; };
+  D.draw('t-comp-pick', (box) => {
+    const ts = tickers(); if (!ts.length) return;
+    const sel = comparados();
+    box.classList.remove('dash-skeleton');
+    box.replaceChildren(...ts.map((t) => {
+      const b = el('button', null, t); b.type = 'button'; b.setAttribute('aria-pressed', String(sel.includes(t)));
+      b.addEventListener('click', () => { const atualSel = comparados(); D.setParams({cmp: atualSel.includes(t) ? atualSel.filter((x) => x !== t) : [...atualSel, t].slice(-8)}); });
+      return b;
+    }));
+  });
+  D.draw('t-comp', (box) => {
+    const sel = comparados();
+    const faixa = Number(D.params().tr) || 126;
+    const dados = sel.map((t) => [t, precos(t)]);
+    if (dados.some(([, c]) => c === null)) { box.replaceChildren(el('p', 't-empty', 'Carregando…')); return; }
+    const validos = dados.filter(([, c]) => c && c.length);
+    if (!validos.length) { box.replaceChildren(el('p', 't-empty', 'Escolha ao menos um ativo.')); return; }
+    const inicio = validos.map(([, c]) => c[Math.max(0, c.length - faixa)].d).sort().pop();
+    linhas(box, validos.map(([t, c], i) => {
+      const fat = c.filter((x) => x.d >= inicio); const b = fat[0].c;
+      return {nome: t, cor: `var(${CORES[sel.indexOf(t) % CORES.length]})`, pts: fat.map((x) => ({x: new Date(x.d + 'T12:00:00Z'), y: x.c / b * 100}))};
+    }), {fy: (v) => n0.format(v), fx: mesAno, tempo: true, direita: 110, rotulo: 'Comparação em base 100'});
+  });
+
+  // ---------------------------------------------------------------- mapa do Ibovespa
+  $$('.t-mapa-per [data-mper]').forEach((b) => b.addEventListener('click', () => D.setParams({mper: b.getAttribute('data-mper')})));
+  D.draw('t-mapa-nota', (box) => {
+    const m = ok('mapa_ibov'); if (!m || !m.length) return;
+    const k = D.params().mper === 'var5' ? 'var5' : 'var';
+    const sobe = m.filter((x) => x[k] > 0).length;
+    const pond = m.reduce((s, x) => s + x.peso * x[k], 0) / (m.reduce((s, x) => s + x.peso, 0) || 1);
+    box.textContent = `Cada bloco é uma ação do Ibovespa, do tamanho do seu peso na carteira teórica da B3, agrupada por setor. ${sobe} de ${m.length} subiram ${k === 'var' ? 'no dia' : 'em 5 pregões'}; média ponderada de ${pct(pond)}. Pregão de ${dataBR(m[0].data)}. Clique numa ação acompanhada para abrir o gráfico dela.`;
+  });
+  D.draw('t-mapa', (box) => {
+    const m = ok('mapa_ibov');
+    box.classList.remove('dash-skeleton');
+    if (!m || !m.length) { box.replaceChildren(el('p', 't-empty', 'O mapa aparece depois da próxima atualização automática.')); return; }
+    const k = D.params().mper === 'var5' ? 'var5' : 'var';
+    $$('.t-mapa-per [data-mper]').forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-mper') === k)));
+    const W = box.clientWidth || 800, H = Math.round(Math.max(340, Math.min(560, W * 0.55)));
+    const setores = d3.group(m, (x) => x.setor);
+    const raiz = d3.hierarchy({children: [...setores].map(([nome, filhos]) => ({nome, children: filhos}))}).sum((x) => x.peso || 0.0005).sort((a, b) => b.value - a.value);
+    d3.treemap().size([W, H]).paddingOuter(2).paddingTop(16).paddingInner(1).round(true)(raiz);
+    const lim = k === 'var' ? 0.03 : 0.08;
+    const cor = d3.scaleLinear().domain([-lim, 0, lim]).range([css('--color-bad'), css('--color-panel'), css('--color-ok')]).clamp(true);
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', 'Mapa de calor do Ibovespa');
+    raiz.children.forEach((g) => {
+      svg.append('rect').attr('x', g.x0).attr('y', g.y0).attr('width', g.x1 - g.x0).attr('height', g.y1 - g.y0).attr('fill', 'none').attr('stroke', 'var(--color-border-line)');
+      if (g.x1 - g.x0 > 50) svg.append('text').attr('x', g.x0 + 4).attr('y', g.y0 + 11).style('font-size', '10px').style('text-transform', 'uppercase').text(g.data.nome.slice(0, Math.floor((g.x1 - g.x0) / 6.5)));
+    });
+    const meus = new Set(tickers());
+    raiz.leaves().forEach((f) => {
+      const x = f.data, w = f.x1 - f.x0, h = f.y1 - f.y0;
+      const gg = svg.append('g').attr('transform', `translate(${f.x0},${f.y0})`).style('cursor', meus.has(x.ticker) ? 'pointer' : 'default');
+      gg.append('rect').attr('width', w).attr('height', h).attr('fill', cor(x[k])).attr('stroke', meus.has(x.ticker) ? 'var(--accent)' : 'none').attr('stroke-width', 1.5);
+      gg.append('title').text(`${x.ticker} · ${x.nome}\n${x.setor}\nPeso ${nf(2).format(x.peso * 100)}%\n${brl(x.preco)} · dia ${pct(x.var)} · 5 dias ${pct(x.var5)}`);
+      if (w > 34 && h > 22) {
+        const fs = Math.max(9, Math.min(16, Math.sqrt(w * h) / 5));
+        gg.append('text').attr('x', w / 2).attr('y', h / 2 - (h > 34 ? fs * 0.35 : 0)).attr('text-anchor', 'middle').attr('dy', '0.35em').style('font-size', fs + 'px').style('font-weight', 600).style('fill', 'var(--color-fg)').text(x.ticker);
+        if (h > 34) gg.append('text').attr('x', w / 2).attr('y', h / 2 + fs * 0.75).attr('text-anchor', 'middle').attr('dy', '0.35em').style('font-size', Math.max(8, fs * 0.75) + 'px').style('fill', 'var(--color-fg)').text(pct(x[k], 1));
+      }
+      if (meus.has(x.ticker)) gg.on('click', () => abrirAtivo(x.ticker));
+    });
+    box.replaceChildren(svg.node());
+  });
+
+  // ---------------------------------------------------------------- extrato e relatórios
+  D.draw('t-extrato', (tb) => {
+    const e = ok('extrato_mensal'); if (!e) return;
+    const meses = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+    const linhasE = e.slice().reverse().map((r) => {
+      const tr = el('tr', r.parcial ? 'cw-past' : '');
+      const [a, mm] = r.mes.split('-');
+      const dif = r.carteira - r.cdi;
+      tr.append(el('td', 'cw-left cw-ticker', meses[Number(mm) - 1] + '/' + a + (r.parcial ? ' (até ' + dataBR(r.ate).slice(0, 5) + ')' : '')),
+        el('td', tone(r.carteira), pct(r.carteira)), el('td', null, pct(r.cdi)), el('td', tone(r.ibov), pct(r.ibov)),
+        el('td', 'cw-hide ' + tone(dif), (dif >= 0 ? '+' : '−') + nf(2).format(Math.abs(dif * 100)) + ' p.p.'), el('td', null, brl(r.patrimonio)), el('td', 'cw-hide', r.aportes ? brl(r.aportes) : '—'));
+      return tr;
+    });
+    const acum = (k) => e.reduce((p, r) => p * (1 + (r[k] || 0)), 1) - 1;
+    const tot = el('tr', 'cw-hl');
+    tot.append(el('td', 'cw-left cw-ticker', 'Desde o início'), el('td', tone(acum('carteira')), pct(acum('carteira'))), el('td', null, pct(acum('cdi'))), el('td', tone(acum('ibov')), pct(acum('ibov'))),
+      el('td', 'cw-hide', ''), el('td', null, ''), el('td', 'cw-hide', brl(e.reduce((s, r) => s + (r.aportes || 0), 0))));
+    tb.replaceChildren(tot, ...linhasE);
+  });
+  D.draw('t-relatorios', (box) => {
+    const r = D.data('relatorios');
+    box.classList.remove('dash-skeleton');
+    if (r.status !== 'ok' || !r.data.length) { box.textContent = 'O relatório em PDF de cada mês aparece aqui quando o mês fecha.'; return; }
+    box.replaceChildren('Relatórios em PDF: ', ...r.data.flatMap((x, i) => { const a = el('a', null, x.titulo.replace('Relatório de ', '')); a.href = x.arquivo; a.target = '_blank'; return i ? [' · ', a] : [a]; }));
+  });
+
+  // ---------------------------------------------------------------- Monte Carlo
+  let mcCache = {key: '', res: null};
+  function monteCarlo() {
+    const P = window.cwP || ((n) => Number(D.params()[n]));
+    const aporte = P('proj_aporte'), anos = Math.max(1, Math.min(50, Math.round(P('proj_anos')))), ret = P('proj_ret') / 100, meta = P('proj_meta');
+    const capm = ok('capm'); const cart = capm && capm.find((x) => x.ativo === 'Minha carteira');
+    const vol = cart && cart.volatilidade ? cart.volatilidade : 0.15;
+    const pg = ok('patrimonio_geral'); const tot = ok('totais');
+    const ini = pg && pg[0] && pg[0].total ? pg[0].total : tot && tot[0] ? tot[0].patrimonio : 0;
+    const key = [aporte, anos, ret, meta, vol, ini].join('|');
+    if (mcCache.key === key) return mcCache.res;
+    let seed = 20261206;
+    const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+    const normal = () => Math.sqrt(-2 * Math.log(rnd() || 1e-12)) * Math.cos(2 * Math.PI * rnd());
+    const N = 5000, meses = anos * 12, sm = vol / Math.sqrt(12), mu = Math.log(1 + ret) / 12 - sm * sm / 2;
+    const porAno = Array.from({length: anos + 1}, () => new Float64Array(N));
+    let bate = 0;
+    for (let i = 0; i < N; i++) {
+      let v = ini; porAno[0][i] = v;
+      for (let mth = 1; mth <= meses; mth++) { v = v * Math.exp(mu + sm * normal()) + aporte; if (mth % 12 === 0) porAno[mth / 12][i] = v; }
+      if (v >= meta) bate++;
+    }
+    const q = (arr, p) => { const s = Array.from(arr).sort((a, b) => a - b); return s[Math.floor(p * (s.length - 1))]; };
+    const serie = porAno.map((arr, a) => ({ano: a, p10: q(arr, 0.1), p50: q(arr, 0.5), p90: q(arr, 0.9)}));
+    const investido = ini + aporte * meses;
+    const res = {serie, prob: bate / N, meta, anos, aporte, ret, vol, ini, investido};
+    mcCache = {key, res};
+    return res;
+  }
+  D.draw('t-mc-sum', (box) => {
+    if (!ok('capm') && !ok('totais')) return;
+    const r = monteCarlo(); const u = r.serie[r.serie.length - 1];
+    box.classList.remove('dash-skeleton');
+    box.replaceChildren('Com ', el('b', null, brl(r.aporte)), ' por mês por ', el('b', null, r.anos + ' anos'), ', retorno real de ', el('b', null, nf(1).format(r.ret * 100) + '% ao ano'),
+      ' e volatilidade de ', el('b', null, nf(1).format(r.vol * 100) + '%'), ', a chance de chegar a ', el('b', null, brl(r.meta)), ' é de ', el('b', r.prob >= 0.5 ? 'pos' : 'neg', nf(0).format(r.prob * 100) + '%'),
+      '. Cenário mediano: ', el('b', null, brl(u.p50)), ' (entre ', brl(u.p10), ' e ', brl(u.p90), ' em 80% dos casos), para ', brl(r.investido), ' investidos.');
+  });
+  D.draw('t-mc', (box) => {
+    if (!ok('capm') && !ok('totais')) return;
+    const r = monteCarlo();
+    const W = box.clientWidth || 640, H = Math.round(Math.max(240, Math.min(340, W * 0.45)));
+    const m = {t: 12, r: 120, b: 26, l: 70};
+    const x = d3.scaleLinear().domain([0, r.anos]).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([0, Math.max(r.meta * 1.1, d3.max(r.serie, (s) => s.p90))]).nice(5).range([H - m.b, m.t]);
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('role', 'img').attr('aria-label', 'Leque de cenários do Monte Carlo');
+    y.ticks(5).forEach((t) => { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).attr('stroke', 'var(--cds-chart-grid)'); svg.append('text').attr('x', m.l - 6).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor', 'end').text(big(t)); });
+    x.ticks(Math.min(r.anos, 10)).forEach((t) => svg.append('text').attr('x', x(t)).attr('y', H - 6).attr('text-anchor', 'middle').text(t + 'a'));
+    svg.append('path').attr('d', d3.area().x((s) => x(s.ano)).y0((s) => y(s.p10)).y1((s) => y(s.p90))(r.serie)).attr('fill', 'var(--chart-1)').attr('opacity', 0.18);
+    svg.append('path').attr('d', d3.line().x((s) => x(s.ano)).y((s) => y(s.p50))(r.serie)).attr('fill', 'none').attr('stroke', 'var(--chart-1)').attr('stroke-width', 2);
+    const inv = r.serie.map((s) => ({ano: s.ano, v: r.ini + r.aporte * 12 * s.ano}));
+    svg.append('path').attr('d', d3.line().x((s) => x(s.ano)).y((s) => y(s.v))(inv)).attr('fill', 'none').attr('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 3');
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(r.meta)).attr('y2', y(r.meta)).attr('stroke', 'var(--color-warn)').attr('stroke-dasharray', '2 3');
+    const u = r.serie[r.serie.length - 1];
+    const labs = [[y(u.p90), 'Otimista ' + big(u.p90), 'var(--chart-1)'], [y(u.p50), 'Mediano ' + big(u.p50), 'var(--chart-1)'], [y(u.p10), 'Pessimista ' + big(u.p10), 'var(--chart-1)'], [y(r.meta), 'Meta ' + big(r.meta), 'var(--color-warn)'], [y(inv[inv.length - 1].v), 'Investido ' + big(inv[inv.length - 1].v), 'var(--cds-chart-reference)']]
+      .sort((a, b) => a[0] - b[0]);
+    labs.forEach((l, i) => { if (i && l[0] - labs[i - 1][0] < 13) l[0] = labs[i - 1][0] + 13; svg.append('text').attr('x', W - m.r + 6).attr('y', l[0]).attr('dy', '0.32em').style('fill', l[2]).text(l[1]); });
+    box.classList.remove('dash-skeleton');
+    box.replaceChildren(svg.node());
   });
 
   // ---------------------------------------------------------------- a cada renderização
