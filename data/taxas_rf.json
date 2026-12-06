@@ -3,32 +3,32 @@
   "titulo": "Selic",
   "taxa": 0.1375,
   "base": "ao ano",
-  "data": "2026-11-04",
-  "nota": "Mantida pelo Copom em 4/11, por unanimidade; interrompeu os cortes",
-  "fonte": "Money Times"
+  "data": "2026-12-06",
+  "nota": "Meta definida pelo Copom",
+  "fonte": "Banco Central (SGS 432)"
  },
  {
   "titulo": "CDI",
   "taxa": 0.1365,
   "base": "ao ano",
-  "data": "2026-11-04",
-  "nota": "Taxa de novembro; sem mudança (Selic mantida em 4/11)",
-  "fonte": "Dados de Mercado"
+  "data": "2026-12-03",
+  "nota": "CDI anualizado (base 252)",
+  "fonte": "Banco Central (SGS 4389)"
  },
  {
-  "titulo": "Tesouro IPCA+",
-  "taxa": 0.0746,
+  "titulo": "Tesouro IPCA+ 2032",
+  "taxa": 0.0767,
   "base": "ao ano + IPCA",
-  "data": "2026-12-03",
-  "nota": "IPCA+ 2032, abertura de 3/12 (7,44% em 30/11); IPCA+ recuou poucos centésimos",
-  "fonte": "InvestNews / Tesouro Direto"
+  "data": "2026-12-04",
+  "nota": "Taxa da manhã no Tesouro Direto",
+  "fonte": "Tesouro Transparente"
  },
  {
   "titulo": "Tesouro Prefixado 2029",
-  "taxa": 0.1375,
+  "taxa": 0.1415,
   "base": "ao ano",
-  "data": "2026-12-03",
-  "nota": "Abertura de 3/12 (13,65% em 2/12); prefixados subiram com o dólar e a incerteza fiscal",
-  "fonte": "InvestNews / Tesouro Direto"
+  "data": "2026-12-04",
+  "nota": "Taxa da manhã no Tesouro Direto",
+  "fonte": "Tesouro Transparente"
  }
 ]

@@ -88,8 +88,8 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2026-12-06T06:33:44Z",
-   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
+   "at": "2026-12-06T06:44:22Z",
+   "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
   "staleAfterHours": 72,
@@ -108,8 +108,8 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-04T10:47:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T06:44:22Z",
+   "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
   "staleAfterHours": 72,
@@ -126,10 +126,10 @@
  },
  "otimizacao": {
   "title": "Otimização de Markowitz",
-  "description": "Fronteira eficiente e carteiras de mínima variância, máximo Sharpe (CDI como taxa livre de risco) e mais retorno com o risco de hoje, calculadas por Claude em Python (scipy, sem venda a descoberto) sobre os retornos mensais desta página.",
+  "description": "Fronteira eficiente e carteiras de mínima variância, máximo Sharpe (CDI como taxa livre de risco) e mais retorno com o risco de hoje, com cada ativo entre 5% e 35% (limites do projeto Carteira vs BOVA11), recalculadas em Python (scipy) sobre os retornos mensais.",
   "updated": {
-   "at": "2026-11-03T17:55:00Z",
-   "by": "Claude (cálculo próprio)"
+   "at": "2026-12-06T06:45:00Z",
+   "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   },
   "file": "otimizacao.json"
  },
@@ -146,7 +146,7 @@
   "title": "Posições na XP",
   "description": "Ações e ETF da carteira na XP (quantidade, preço médio, preço atual), conferidos com o extrato da B3. Preços pelo fechamento de 4/12 (BBAS3 de 3/12).",
   "updated": {
-   "at": "2026-12-06T06:33:44Z",
+   "at": "2026-12-06T06:44:18Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "posicoes.json"
@@ -182,7 +182,7 @@
   "title": "Radar de oportunidades",
   "description": "Ações fora da carteira que bancos globais passaram a preferir após a eleição (Suzano, Embraer, WEG, Petrobras, Bradesco), com tese, encaixe na carteira, riscos e fontes, resumidos por Claude de notícias.",
   "updated": {
-   "at": "2026-12-06T06:33:44Z",
+   "at": "2026-12-06T06:44:18Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "radar.json"
@@ -200,8 +200,8 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-04T10:47:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T06:44:22Z",
+   "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
   "staleAfterHours": 72,
@@ -229,8 +229,8 @@
   "title": "Taxas de renda fixa",
   "description": "Selic, CDI, Tesouro IPCA+ e Tesouro Prefixado 2029 mais recentes encontrados em notícias.",
   "updated": {
-   "at": "2026-12-03T21:47:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-06T06:44:22Z",
+   "by": "GitHub Actions (coleta automática)"
   },
   "file": "taxas_rf.json"
  },
@@ -260,5 +260,59 @@
    "by": "Claude (atualização diária)"
   },
   "file": "visao_macro.json"
+ },
+ "cdi_diario": {
+  "title": "CDI diário",
+  "description": "Taxa do CDI de cada dia útil nos últimos dois anos (Banco Central, SGS 12).",
+  "file": "cdi_diario.json",
+  "updated": {
+   "at": "2026-12-06T06:44:22Z",
+   "by": "GitHub Actions (coleta automática)"
+  }
+ },
+ "tesouro": {
+  "title": "Tesouro Direto (taxas do dia)",
+  "description": "Taxa de cada título do Tesouro Direto no último dia publicado pelo Tesouro Transparente.",
+  "file": "tesouro.json",
+  "updated": {
+   "at": "2026-12-06T06:44:22Z",
+   "by": "GitHub Actions (coleta automática)"
+  }
+ },
+ "tesouro_hist": {
+  "title": "Tesouro Direto (histórico)",
+  "description": "Um ano de taxas do IPCA+ e do Prefixado de referência.",
+  "file": "tesouro_hist.json",
+  "updated": {
+   "at": "2026-12-06T06:44:22Z",
+   "by": "GitHub Actions (coleta automática)"
+  }
+ },
+ "capm": {
+  "title": "Risco, Sharpe e CAPM (diário)",
+  "description": "Regressão dos retornos diários de cada ativo e da carteira contra o BOVA11, em excesso ao CDI, nos últimos dois anos; método do projeto Carteira vs BOVA11.",
+  "file": "capm.json",
+  "updated": {
+   "at": "2026-12-06T06:45:00Z",
+   "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
+  }
+ },
+ "diversificacao": {
+  "title": "Efeito da diversificação",
+  "description": "Volatilidade média ponderada das ações contra a volatilidade da carteira, e o risco não sistemático eliminado.",
+  "file": "diversificacao.json",
+  "updated": {
+   "at": "2026-12-06T06:45:00Z",
+   "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
+  }
+ },
+ "carteira_bova": {
+  "title": "Carteira contra BOVA11 (diário)",
+  "description": "R$ 100 aplicados há dois anos com os pesos de hoje, mantidos até hoje, contra BOVA11 e CDI.",
+  "file": "carteira_bova.json",
+  "updated": {
+   "at": "2026-12-06T06:45:00Z",
+   "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
+  }
  }
 }

@@ -13,7 +13,8 @@
   "encaixe": "Setor novo para você e proteção cambial que hoje só o SPXI11 dá.",
   "riscos": "Preço da celulose; clima (El Niño); dívida alta.",
   "fonte": "Guia do Investidor / InfoMoney / NeoFeed / Bloomberg Línea (preço de 26/11, HG Brasil; fechamentos de 27/11 a 1/12 não encontrados)",
-  "url": "https://guiadoinvestidor.com.br/mercado/suzb3-vale3-e-ggbr4-jpmorgan-aponta-3-acoes-para-ganhar-com-dolar-alto-apos-vitoria-de-lula/"
+  "url": "https://guiadoinvestidor.com.br/mercado/suzb3-vale3-e-ggbr4-jpmorgan-aponta-3-acoes-para-ganhar-com-dolar-alto-apos-vitoria-de-lula/",
+  "variacao_dia": 0.0071
  },
  {
   "ticker": "EMBJ3",
@@ -29,7 +30,8 @@
   "encaixe": "Diversifica para fora de commodities e bancos, com receita em dólar.",
   "riscos": "Já subiu muito; atrasos de fornecedores e de entregas.",
   "fonte": "InfoMoney / BPMoney / NeoFeed / BPMoney (preço de 2/12, +3,80%, BPMoney)",
-  "url": "https://www.infomoney.com.br/mercados/dolar-forte-apos-eleicao-coloca-exportadoras-no-radar-quais-sao-as-acoes-preferidas/"
+  "url": "https://www.infomoney.com.br/mercados/dolar-forte-apos-eleicao-coloca-exportadoras-no-radar-quais-sao-as-acoes-preferidas/",
+  "variacao_dia": -0.0006
  },
  {
   "ticker": "WEGE3",
@@ -45,7 +47,8 @@
   "encaixe": "Empresa de alta qualidade fora dos setores que você já tem, com receita em dólar.",
   "riscos": "Costuma negociar caro (múltiplos altos); depende do ciclo de investimento industrial.",
   "fonte": "Guia do Investidor / InfoMoney / NeoFeed / BPMoney (preço de 1/12, Investidor10)",
-  "url": "https://guiadoinvestidor.com.br/mercado/embj3-wege3-e-tupy3-jpmorgan-escolhe-exportadoras-apos-disparada-do-dolar/"
+  "url": "https://guiadoinvestidor.com.br/mercado/embj3-wege3-e-tupy3-jpmorgan-escolhe-exportadoras-apos-disparada-do-dolar/",
+  "variacao_dia": 0.0131
  },
  {
   "ticker": "PETR4",
@@ -61,7 +64,8 @@
   "encaixe": "Setor de energia e dividendos altos; balanço em 10/11.",
   "riscos": "Interferência do governo nos preços e investimentos, risco maior com a reeleição; o petróleo caiu 8% em 2/11.",
   "fonte": "Guia do Investidor / Money Times / BPMoney / El Fondo (preço de 4/12, +0,94%, Money Times)",
-  "url": "https://guiadoinvestidor.com.br/mercado/petrobras-petr4-vira-oportunidade-apos-queda-jp-morgan-reforca-compra-e-eleva-preco-alvo/"
+  "url": "https://guiadoinvestidor.com.br/mercado/petrobras-petr4-vira-oportunidade-apos-queda-jp-morgan-reforca-compra-e-eleva-preco-alvo/",
+  "variacao_dia": 0.0094
  },
  {
   "ticker": "BBDC4",
@@ -77,6 +81,7 @@
   "encaixe": "Alternativa ao BBAS3 dentro de bancos, mas não diversifica: bancos já são 33% da carteira.",
   "riscos": "Provisões altas e créditos fiscais grandes (Goldman); mesmo risco regulatório dos bancos.",
   "fonte": "Seu Dinheiro / InfoMoney / NeoFeed / BPMoney (preço de 1/12, Investidor10)",
-  "url": "https://www.seudinheiro.com/2026/empresas/jp-morgan-manda-vender-acao-do-banco-do-brasil-bbas3-apos-rali-eleitoral-e-elege-outro-bancao-para-comprar-agora-miql/"
+  "url": "https://www.seudinheiro.com/2026/empresas/jp-morgan-manda-vender-acao-do-banco-do-brasil-bbas3-apos-rali-eleitoral-e-elege-outro-bancao-para-comprar-agora-miql/",
+  "variacao_dia": -0.0144
  }
 ]

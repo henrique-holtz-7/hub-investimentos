@@ -57,13 +57,13 @@
  {
   "grupo": "Brasil",
   "indicador": "Tesouro IPCA+",
-  "valor": 0.0746,
+  "valor": 0.0767,
   "formato": "pct_real",
   "variacao": null,
-  "data": "2026-12-03",
-  "nota": "IPCA+ 2032 na abertura de 3/12; prefixado 2029 a 13,75%; à tarde os juros subiram",
-  "fonte": "InvestNews",
-  "url": "https://investnews.com.br/investimentos/tesouro-direto-taxas-rendimento-hoje-prefixados-sobem-03122026/"
+  "data": "2026-12-04",
+  "nota": "IPCA+ 2032, taxa da manhã",
+  "fonte": "Tesouro Transparente",
+  "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
  },
  {
   "grupo": "Expectativas (Focus)",

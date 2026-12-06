@@ -1,0 +1,114 @@
+[
+ {
+  "ativo": "VALE3",
+  "nome": "Vale",
+  "grupo": "Carteira",
+  "simbolo": "VALE3.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "SPXI11",
+  "nome": "It Now S&P 500",
+  "grupo": "Carteira",
+  "simbolo": "SPXI11.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "ITUB4",
+  "nome": "Itaú Unibanco",
+  "grupo": "Carteira",
+  "simbolo": "ITUB4.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "BBAS3",
+  "nome": "Banco do Brasil",
+  "grupo": "Carteira",
+  "simbolo": "BBAS3.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "GGBR4",
+  "nome": "Gerdau",
+  "grupo": "Carteira",
+  "simbolo": "GGBR4.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "SUZB3",
+  "nome": "Suzano",
+  "grupo": "Radar",
+  "simbolo": "SUZB3.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "EMBJ3",
+  "nome": "Embraer",
+  "grupo": "Radar",
+  "simbolo": "EMBJ3.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "WEGE3",
+  "nome": "WEG",
+  "grupo": "Radar",
+  "simbolo": "WEGE3.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "PETR4",
+  "nome": "Petrobras",
+  "grupo": "Radar",
+  "simbolo": "PETR4.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "BBDC4",
+  "nome": "Bradesco",
+  "grupo": "Radar",
+  "simbolo": "BBDC4.SA",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "IBOV",
+  "nome": "Ibovespa",
+  "grupo": "Mercado",
+  "simbolo": "^BVSP",
+  "ultimo": "2026-12-04",
+  "n": 498
+ },
+ {
+  "ativo": "BOVA11",
+  "nome": "BOVA11 (ETF do Ibovespa)",
+  "grupo": "Mercado",
+  "simbolo": "BOVA11.SA",
+  "ultimo": "2026-12-04",
+  "n": 497
+ },
+ {
+  "ativo": "SPX",
+  "nome": "S&P 500",
+  "grupo": "Mercado",
+  "simbolo": "^GSPC",
+  "ultimo": "2026-12-04",
+  "n": 501
+ },
+ {
+  "ativo": "USDBRL",
+  "nome": "Dólar comercial",
+  "grupo": "Mercado",
+  "simbolo": "BRL=X",
+  "ultimo": "2026-12-04",
+  "n": 518
+ }
+]
