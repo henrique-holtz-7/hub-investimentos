@@ -115,6 +115,7 @@
       writeLS(userParams);
       render();
     },
+    refresh() { render(); },
     setLink(name) { try { history.replaceState(null, '', '#' + name); } catch (e) { location.hash = name; } },
     meta: (id) => meta[id] || null,
     datasets: () => meta,

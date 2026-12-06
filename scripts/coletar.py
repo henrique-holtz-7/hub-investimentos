@@ -272,9 +272,8 @@ def coletar_noticias() -> None:
             continue
         texto = x["titulo"] + " " + x["resumo"]
         ativos = ativos_citados(texto)
-        if cat == "Meus ativos" and not ativos:
-            cat = ""  # busca do ativo que não fala do ativo: vale só se tiver outro tema
-        categoria = "Meus ativos" if ativos else (cat or tema(texto, ""))
+        # a categoria vem do texto, não da busca: sem ativo nem tema conhecido, a notícia fica de fora
+        categoria = "Meus ativos" if ativos else tema(texto, "")
         if not categoria:
             continue  # feed geral sem tema que interesse
         k = chave(x["titulo"])

@@ -9,13 +9,38 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d97757'/%3E%3Cpath d='M7 22l6-7 5 4 7-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#06080b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="stylesheet" href="assets/theme.css">
+<script>try{var t=localStorage.getItem("hub-tema");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script src="assets/d3.min.js"></script>
 <script src="assets/runtime.js"></script>
 </head>
 <body>
 <main class="hub-shell">
+<div class="t-top">
+  <div class="t-bar">
+    <span class="t-logo" aria-hidden="true">HUB</span>
+    <form class="t-cmd" role="search" autocomplete="off">
+      <label class="t-sr" for="t-cmd-in">Comando</label>
+      <span class="t-prompt" aria-hidden="true">&gt;</span>
+      <input id="t-cmd-in" list="t-cmd-list" placeholder="Ativo ou comando (VALE3, IBOV, NEWS, CURVA, HELP)" spellcheck="false" autocapitalize="characters" enterkeyhint="go">
+      <datalist id="t-cmd-list"></datalist>
+      <kbd class="t-kbd" aria-hidden="true">/</kbd>
+    </form>
+    <span class="t-clock" id="t-clock">—</span>
+    <button type="button" class="t-theme" id="t-theme" aria-label="Alternar tema claro e escuro">◐</button>
+  </div>
+  <div class="t-tape" aria-label="Cotações"><div class="t-tape-in" id="t-tape"></div></div>
+  <div class="t-help" id="t-help" hidden>
+    <b>Comandos</b>: digite um ticker (VALE3, PETR4, IBOV, BOVA11, SPX, USDBRL) para abrir o ativo · CARTEIRA · NEWS · CURVA / TESOURO · FOCUS · RISCO / MARKOWITZ / CAPM · PLAN · TOOLS · BANCOS / RADAR · INFLEX · ESTUDOS · GLOSS · HOME.
+    <b>Atalhos</b>: <kbd>/</kbd> abre o comando, <kbd>Esc</kbd> fecha, <kbd>1</kbd>–<kbd>9</kbd> e <kbd>0</kbd> trocam de aba, <kbd>←</kbd> <kbd>→</kbd> trocam o ativo na aba Ativo.
+  </div>
+</div>
 <style>
   .cw { display: flex; flex-direction: column; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); }
   .cw-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
@@ -178,6 +203,7 @@
   <nav class="cw-tabs" role="tablist" aria-label="Páginas do hub">
     <button type="button" role="tab" data-tab="inicio" aria-selected="true">Início</button>
     <button type="button" role="tab" data-tab="carteira" aria-selected="false">Carteira</button>
+    <button type="button" role="tab" data-tab="ativo" aria-selected="false">Ativo</button>
     <button type="button" role="tab" data-tab="mercado" aria-selected="false">Mercado</button>
     <button type="button" role="tab" data-tab="inflexoes" aria-selected="false">Inflexões e valuation</button>
     <button type="button" role="tab" data-tab="estudos" aria-selected="false">Estudos</button>
@@ -404,6 +430,55 @@
   </section>
   </div>
 
+  <div class="cw-page" id="ativo" role="tabpanel" hidden>
+    <section class="cw-card t-quote" aria-label="Cotação do ativo">
+      <div class="t-pick" data-draw="t-pick" data-source="posicoes radar">—</div>
+      <div class="t-quote-head" data-draw="t-quote" data-source="posicoes">—</div>
+      <div class="t-stats" data-draw="t-stats" data-source="posicoes">—</div>
+    </section>
+
+    <section class="cw-card">
+      <div class="t-chart-head">
+        <h2>Gráfico</h2>
+        <div class="cw-chips t-range" role="group" aria-label="Período">
+          <button type="button" data-range="21" aria-pressed="false">1M</button>
+          <button type="button" data-range="63" aria-pressed="false">3M</button>
+          <button type="button" data-range="126" aria-pressed="true">6M</button>
+          <button type="button" data-range="252" aria-pressed="false">1A</button>
+          <button type="button" data-range="9999" aria-pressed="false">2A</button>
+        </div>
+      </div>
+      <p class="cw-note">Candles diários do Yahoo Finance, com médias móveis de 20, 50 e 200 pregões e volume. Passe o mouse para ver cada dia.</p>
+      <div class="cw-chart t-candles" data-draw="t-candles" data-source="posicoes">—</div>
+      <div class="cw-legend"><span style="--sw: var(--chart-1)">MM20</span><span style="--sw: var(--chart-2)">MM50</span><span style="--sw: var(--chart-4)">MM200</span></div>
+    </section>
+
+    <section class="cw-grid">
+      <div class="cw-card">
+        <h2>Sua posição</h2>
+        <div data-draw="t-posicao" data-source="carteira">—</div>
+      </div>
+      <div class="cw-card">
+        <h2>Indicadores</h2>
+        <div data-draw="t-fund" data-source="fundamentos">—</div>
+      </div>
+    </section>
+    <section class="cw-grid">
+      <div class="cw-card">
+        <h2>O que dizem os bancos</h2>
+        <div data-draw="t-bancos" data-source="visao_bancos radar">—</div>
+      </div>
+      <div class="cw-card">
+        <h2>Proventos</h2>
+        <div data-draw="t-prov" data-source="proventos_historico proventos">—</div>
+      </div>
+    </section>
+    <section class="cw-card">
+      <h2>Notícias do ativo</h2>
+      <div class="cw-list" data-draw="t-news" data-source="noticias">—</div>
+    </section>
+  </div>
+
   <div class="cw-page" id="mercado" role="tabpanel" hidden>
     <section class="cw-card cw-resumo" id="resumo-do-dia">
       <div class="cw-item-m">Resumo de <span data-draw="resumo-data" data-source="resumo_mercado" data-field="data">—</span></div>
@@ -430,6 +505,20 @@
         <button type="button" data-cat="Commodities" aria-pressed="false">Commodities</button>
       </div>
       <div class="cw-list dash-skeleton" data-draw="noticias" data-source="noticias">—</div>
+    </section>
+
+    <section class="cw-grid">
+      <div class="cw-card">
+        <h2>Curva do Tesouro Direto</h2>
+        <p class="cw-note">Taxa de compra de cada título por prazo, no último dia publicado pelo Tesouro. IPCA+ paga a taxa acima da inflação; o Prefixado, a taxa total.</p>
+        <div class="cw-chart t-curva" data-draw="t-curva" data-source="tesouro">—</div>
+        <div class="cw-legend"><span style="--sw: var(--chart-1)">Tesouro IPCA+ (real)</span><span style="--sw: var(--chart-2)">Tesouro Prefixado (nominal)</span></div>
+      </div>
+      <div class="cw-card">
+        <h2>Taxas no último ano</h2>
+        <p class="cw-note">Os dois títulos de referência dia a dia. Taxa subindo deixa o título mais barato e é o que costuma acontecer quando o risco fiscal preocupa.</p>
+        <div class="cw-chart t-tes-hist" data-draw="t-tes-hist" data-source="tesouro_hist">—</div>
+      </div>
     </section>
 
     <section class="cw-card" id="agenda">
@@ -824,7 +913,7 @@
     <section class="cw-grid">
       <div class="cw-card" id="fronteira-eficiente">
         <h2>Fronteira eficiente</h2>
-        <p class="cw-note">Cada ponto é risco × retorno anual. A linha é a melhor combinação possível dos seus 5 ativos para cada nível de risco, sem venda a descoberto. Passe o mouse para ver os pesos.</p>
+        <p class="cw-note">Cada ponto é risco × retorno anual. A linha é a melhor combinação possível dos seus 5 ativos para cada nível de risco, sem venda a descoberto e com cada ativo entre 5% e 35% (limites do projeto Carteira vs BOVA11). Passe o mouse para ver os pesos.</p>
         <div class="cw-chart dash-skeleton" data-draw="fronteira" data-source="otimizacao estatisticas resumo_risco">—</div>
         <div class="cw-legend">
           <span style="--sw: var(--cw-c0)">Minha carteira</span>
@@ -913,6 +1002,27 @@
     </section>
 
     <p class="cw-caveat">Como ler: retornos mensais ajustados por proventos (Mais Retorno). O SPXI11 foi aproximado pelo S&amp;P 500 Total Return em dólar convertido pela variação do dólar. Markowitz supõe que o passado se repete; os pesos ótimos mudam bastante com pequenas mudanças nos dados e servem como direção para os próximos aportes, não como ordem de compra e venda.</p>
+    <section class="cw-card t-proj" id="projeto-bova">
+      <div class="cw-item-m">Do projeto Carteira vs BOVA11 · Raphael Franco, Vinicius Verilo e Henrique Holtz</div>
+      <h2>Sua carteira contra o BOVA11, dia a dia</h2>
+      <p class="cw-note">Mesmo método do projeto: retornos diários dos últimos dois anos, pesos de hoje comprados no início e mantidos, CDI como taxa livre de risco e regressão de cada ativo contra o BOVA11 (CAPM). Aqui o CDI é o diário do Banco Central e o ano tem 252 pregões.</p>
+      <p class="cw-sim-sum" data-draw="t-div" data-source="diversificacao">—</p>
+      <div class="cw-chart t-bova" data-draw="t-bova" data-source="carteira_bova">—</div>
+      <div class="cw-legend"><span style="--sw: var(--chart-1)">Minha carteira</span><span style="--sw: var(--chart-2)">BOVA11</span><span style="--sw: var(--chart-3)">CDI</span></div>
+      <div class="cw-table-wrap cw-sub">
+        <table>
+          <thead>
+            <tr>
+              <th class="cw-left">Ativo</th><th>Peso</th><th>Retorno a.a.</th><th class="cw-hide">Volat.</th><th>Sharpe</th>
+              <th>Beta</th><th>Alfa a.a.</th><th class="cw-hide">p-valor</th><th class="cw-hide">R²</th><th class="cw-hide">CAPM</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t-capm" data-source="capm"></tbody>
+        </table>
+      </div>
+      <p class="cw-caveat" data-draw="t-capm-nota" data-source="capm">—</p>
+    </section>
+
   </div>
 
   <div class="cw-page" id="planejamento" role="tabpanel" hidden>
@@ -1659,7 +1769,7 @@
   };
   document.querySelectorAll('.cw-tabs [data-tab]').forEach((b) => b.addEventListener('click', () => openTab(b.getAttribute('data-tab'), true)));
   const startTab = location.hash.slice(1);
-  if (['carteira', 'mercado', 'inflexoes', 'estudos', 'markowitz', 'planejamento', 'ferramentas', 'bancos', 'glossario'].includes(startTab)) openTab(startTab, false);
+  if (['carteira', 'ativo', 'mercado', 'inflexoes', 'estudos', 'markowitz', 'planejamento', 'ferramentas', 'bancos', 'glossario'].includes(startTab)) openTab(startTab, false);
 })();
 </script>
 
@@ -3427,5 +3537,6 @@ dash.calc('bandas', {
 </footer>
 </main>
 <script src="assets/footer.js"></script>
+<script src="assets/terminal.js"></script>
 </body>
 </html>
