@@ -15,7 +15,7 @@
   "valor": 248.5366,
   "formato": "bi",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
  },
@@ -25,7 +25,7 @@
   "valor": 70.3615,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
  },
@@ -35,7 +35,7 @@
   "valor": 1.2761,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
  },
@@ -64,7 +64,7 @@
   "indicador": "Dividend yield 12m",
   "formato": "pct",
   "valor": 0.0961,
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
@@ -125,7 +125,7 @@
   "valor": 449.8089,
   "formato": "bi",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
  },
@@ -135,7 +135,7 @@
   "valor": 9.6478,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
  },
@@ -145,7 +145,7 @@
   "valor": 1.9619,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
  },
@@ -155,7 +155,7 @@
   "valor": 0.2095,
   "formato": "pct",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
  },
@@ -174,7 +174,7 @@
   "indicador": "Dividend yield 12m",
   "formato": "pct",
   "valor": 0.076,
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
@@ -195,7 +195,7 @@
   "valor": 87.5178,
   "formato": "bi",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
  },
@@ -205,7 +205,7 @@
   "valor": 7.943,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
  },
@@ -215,7 +215,7 @@
   "valor": 0.4805,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
  },
@@ -244,7 +244,7 @@
   "indicador": "Dividend yield 12m",
   "formato": "pct",
   "valor": 0.035,
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
@@ -265,7 +265,7 @@
   "valor": 50.3687,
   "formato": "bi",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
  },
@@ -275,7 +275,7 @@
   "valor": 18.4748,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
  },
@@ -285,7 +285,7 @@
   "valor": 0.9217,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
  },
@@ -295,7 +295,7 @@
   "valor": 0.0502,
   "formato": "pct",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
  },
@@ -305,7 +305,7 @@
   "valor": 0.1581,
   "formato": "pct",
   "nota": "Últimos 12 meses (Yahoo Finance)",
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
  },
@@ -314,7 +314,7 @@
   "indicador": "Dividend yield 12m",
   "formato": "pct",
   "valor": 0.0331,
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
