@@ -2,9 +2,9 @@
  {
   "ativo": "VALE3",
   "indicador": "Cotação",
-  "valor": 57.67,
+  "valor": 58.31,
   "formato": "brl",
-  "nota": "Fechamento de 07/12 (-1,25%)",
+  "nota": "Fechamento de 07/12 (-0,15%)",
   "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/VALE3.SA"
@@ -12,7 +12,7 @@
  {
   "ativo": "VALE3",
   "indicador": "Valor de mercado",
-  "valor": 245.4299,
+  "valor": 248.1536,
   "formato": "bi",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -22,7 +22,7 @@
  {
   "ativo": "VALE3",
   "indicador": "P/L",
-  "valor": 69.4819,
+  "valor": 70.253,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -32,7 +32,7 @@
  {
   "ativo": "VALE3",
   "indicador": "P/VP",
-  "valor": 1.2602,
+  "valor": 1.2742,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -63,7 +63,7 @@
   "ativo": "VALE3",
   "indicador": "Dividend yield 12m",
   "formato": "pct",
-  "valor": 0.0973,
+  "valor": 0.0963,
   "data": "2026-12-07",
   "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
   "fonte": "Yahoo Finance",
@@ -112,9 +112,9 @@
  {
   "ativo": "ITUB4",
   "indicador": "Cotação",
-  "valor": 40.45,
+  "valor": 39.79,
   "formato": "brl",
-  "nota": "Fechamento de 07/12 (-0,88%)",
+  "nota": "Fechamento de 07/12 (-2,50%)",
   "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/ITUB4.SA"
@@ -122,7 +122,7 @@
  {
   "ativo": "ITUB4",
   "indicador": "Valor de mercado",
-  "valor": 445.8409,
+  "valor": 438.5664,
   "formato": "bi",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -132,7 +132,7 @@
  {
   "ativo": "ITUB4",
   "indicador": "P/L",
-  "valor": 9.5626,
+  "valor": 9.4066,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -142,7 +142,7 @@
  {
   "ativo": "ITUB4",
   "indicador": "P/VP",
-  "valor": 1.9446,
+  "valor": 1.9129,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -173,7 +173,7 @@
   "ativo": "ITUB4",
   "indicador": "Dividend yield 12m",
   "formato": "pct",
-  "valor": 0.0767,
+  "valor": 0.078,
   "data": "2026-12-07",
   "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
   "fonte": "Yahoo Finance",
@@ -182,9 +182,9 @@
  {
   "ativo": "BBAS3",
   "indicador": "Cotação",
-  "valor": 15.48,
+  "valor": 15.04,
   "formato": "brl",
-  "nota": "Fechamento de 07/12 (+0,98%)",
+  "nota": "Fechamento de 07/12 (-1,89%)",
   "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BBAS3.SA"
@@ -192,7 +192,7 @@
  {
   "ativo": "BBAS3",
   "indicador": "Valor de mercado",
-  "valor": 88.3741,
+  "valor": 85.8622,
   "formato": "bi",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -202,7 +202,7 @@
  {
   "ativo": "BBAS3",
   "indicador": "P/L",
-  "valor": 8.0207,
+  "valor": 7.7927,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -212,7 +212,7 @@
  {
   "ativo": "BBAS3",
   "indicador": "P/VP",
-  "valor": 0.4852,
+  "valor": 0.4714,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -243,7 +243,7 @@
   "ativo": "BBAS3",
   "indicador": "Dividend yield 12m",
   "formato": "pct",
-  "valor": 0.0347,
+  "valor": 0.0357,
   "data": "2026-12-07",
   "nota": "Soma dos proventos com data-ex nos últimos 12 meses sobre o preço de hoje",
   "fonte": "Yahoo Finance",
@@ -252,9 +252,9 @@
  {
   "ativo": "GGBR4",
   "indicador": "Cotação",
-  "valor": 25.38,
+  "valor": 25.36,
   "formato": "brl",
-  "nota": "Fechamento de 07/12 (-1,17%)",
+  "nota": "Fechamento de 07/12 (-1,25%)",
   "data": "2026-12-07",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GGBR4.SA"
@@ -262,7 +262,7 @@
  {
   "ativo": "GGBR4",
   "indicador": "Valor de mercado",
-  "valor": 49.7802,
+  "valor": 49.741,
   "formato": "bi",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -272,7 +272,7 @@
  {
   "ativo": "GGBR4",
   "indicador": "P/L",
-  "valor": 18.259,
+  "valor": 18.2446,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
@@ -282,7 +282,7 @@
  {
   "ativo": "GGBR4",
   "indicador": "P/VP",
-  "valor": 0.911,
+  "valor": 0.9102,
   "formato": "x",
   "nota": "Últimos 12 meses (Yahoo Finance)",
   "data": "2026-12-07",
