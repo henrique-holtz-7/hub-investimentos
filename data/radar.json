@@ -5,7 +5,7 @@
   "setor": "Papel e celulose",
   "bancos": "JPMorgan: overweight, alvo R$ 65,50 (dez/2027), preferida do setor · Morgan Stanley: overweight, voltou à carteira após a eleição · Citi: compra · Morgan Stanley: entre as preferidas mesmo rebaixando o Brasil para underweight (16/11) · Bradesco BBI: reduziu o peso na carteira LatAm após a alta (26/11)",
   "consenso": "compra",
-  "preco_ref": 52.23,
+  "preco_ref": 51.95,
   "data_preco": "2026-12-08",
   "alvo": 65.5,
   "alvo_banco": "JPMorgan",
@@ -14,7 +14,7 @@
   "riscos": "Preço da celulose; clima (El Niño); dívida alta.",
   "fonte": "Guia do Investidor / InfoMoney / NeoFeed / Bloomberg Línea (preço de 26/11, HG Brasil; fechamentos de 27/11 a 1/12 não encontrados)",
   "url": "https://guiadoinvestidor.com.br/mercado/suzb3-vale3-e-ggbr4-jpmorgan-aponta-3-acoes-para-ganhar-com-dolar-alto-apos-vitoria-de-lula/",
-  "variacao_dia": -0.0021
+  "variacao_dia": -0.0075
  },
  {
   "ticker": "EMBJ3",
@@ -22,7 +22,7 @@
   "setor": "Aviação e defesa",
   "bancos": "Morgan Stanley: overweight · JPMorgan: entre as exportadoras preferidas após a eleição · Bradesco BBI: principal escolha em transportes · JPMorgan: compra, alvo do ADR US$ 104 após o 3º tri · Morgan Stanley: entre as preferidas mesmo rebaixando o Brasil para underweight (16/11) · Citi: na carteira recomendada (17/11) · Citi: pode ficar para trás no curto prazo com o real mais forte (27/11) · Bradesco BBI: reduziu o peso na carteira LatAm (26/11)",
   "consenso": "compra",
-  "preco_ref": 110.68,
+  "preco_ref": 112.12,
   "data_preco": "2026-12-08",
   "alvo": null,
   "alvo_banco": "",
@@ -31,7 +31,7 @@
   "riscos": "Já subiu muito; atrasos de fornecedores e de entregas.",
   "fonte": "InfoMoney / BPMoney / NeoFeed / BPMoney (preço de 2/12, +3,80%, BPMoney)",
   "url": "https://www.infomoney.com.br/mercados/dolar-forte-apos-eleicao-coloca-exportadoras-no-radar-quais-sao-as-acoes-preferidas/",
-  "variacao_dia": 0.0048
+  "variacao_dia": 0.0179
  },
  {
   "ticker": "WEGE3",
@@ -39,7 +39,7 @@
   "setor": "Bens de capital",
   "bancos": "JPMorgan: entre as exportadoras preferidas após a eleição · Morgan Stanley: na carteira · XP: 'hedge cambial natural' · Citi: na carteira recomendada (17/11) · Citi: pode ficar para trás no curto prazo com o real mais forte (27/11)",
   "consenso": "compra",
-  "preco_ref": 49.32,
+  "preco_ref": 49.23,
   "data_preco": "2026-12-08",
   "alvo": null,
   "alvo_banco": "",
@@ -48,7 +48,7 @@
   "riscos": "Costuma negociar caro (múltiplos altos); depende do ciclo de investimento industrial.",
   "fonte": "Guia do Investidor / InfoMoney / NeoFeed / BPMoney (preço de 1/12, Investidor10)",
   "url": "https://guiadoinvestidor.com.br/mercado/embj3-wege3-e-tupy3-jpmorgan-escolhe-exportadoras-apos-disparada-do-dolar/",
-  "variacao_dia": 0.0045
+  "variacao_dia": 0.0026
  },
  {
   "ticker": "PETR4",
@@ -56,7 +56,7 @@
   "setor": "Petróleo",
   "bancos": "Morgan Stanley: maior peso da carteira Brasil (11,5%) · JPMorgan: compra, ADR US$ 24, dividend yield até 9% (abr/2026) · Citi: neutro, alvo cortado de R$ 56 para R$ 48 (17/11), vê capex maior limitando dividendos · Goldman: compra mantida, alvo R$ 56,80 (12/11), vê dividend yield de até 20% em 2027 · Morgan Stanley: entre as preferidas mesmo rebaixando o Brasil para underweight (16/11) · JPMorgan: rebaixou para neutra, alvo da PN cortado de R$ 56,50 para R$ 50 (ADR de US$ 22 para US$ 17); vê risco-retorno menos atraente com capex maior e menos espaço para dividendos (30/11)",
   "consenso": "compra",
-  "preco_ref": 40.61,
+  "preco_ref": 40.59,
   "data_preco": "2026-12-08",
   "alvo": 56.8,
   "alvo_banco": "Goldman Sachs",
@@ -65,7 +65,7 @@
   "riscos": "Interferência do governo nos preços e investimentos, risco maior com a reeleição; o petróleo caiu 8% em 2/11.",
   "fonte": "Guia do Investidor / Money Times / BPMoney / El Fondo (preço de 4/12, +0,94%, Money Times)",
   "url": "https://guiadoinvestidor.com.br/mercado/petrobras-petr4-vira-oportunidade-apos-queda-jp-morgan-reforca-compra-e-eleva-preco-alvo/",
-  "variacao_dia": -0.0372
+  "variacao_dia": -0.0377
  },
  {
   "ticker": "BBDC4",
@@ -73,7 +73,7 @@
   "setor": "Bancos",
   "bancos": "JPMorgan: elevou para overweight, alvo R$ 26 (6/10) · Goldman: neutra, alvo R$ 22 (9/10) · Morgan Stanley: overweight mantido, alvo do ADR cortado de US$ 5,50 para US$ 4,75 (3/11) · Citi: rebaixou para neutra, alvo de R$ 21 para R$ 16 (27/10) · Citi: principal beneficiado entre os grandes bancos com Trabuco na Fazenda, pelo desconto e pela sensibilidade aos juros (27/11)",
   "consenso": "misto",
-  "preco_ref": 14.16,
+  "preco_ref": 14.0,
   "data_preco": "2026-12-08",
   "alvo": 26,
   "alvo_banco": "JPMorgan",
@@ -82,6 +82,6 @@
   "riscos": "Provisões altas e créditos fiscais grandes (Goldman); mesmo risco regulatório dos bancos.",
   "fonte": "Seu Dinheiro / InfoMoney / NeoFeed / BPMoney (preço de 1/12, Investidor10)",
   "url": "https://www.seudinheiro.com/2026/empresas/jp-morgan-manda-vender-acao-do-banco-do-brasil-bbas3-apos-rali-eleitoral-e-elege-outro-bancao-para-comprar-agora-miql/",
-  "variacao_dia": 0.0078
+  "variacao_dia": -0.0036
  }
 ]

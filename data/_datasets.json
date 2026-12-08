@@ -59,7 +59,7 @@
   "title": "Indicadores das empresas",
   "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
   "updated": {
-   "at": "2026-12-08T16:40:55Z",
+   "at": "2026-12-08T22:34:06Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "file": "fundamentos.json"
@@ -68,7 +68,7 @@
   "title": "Histórico do patrimônio",
   "description": "Patrimônio e valor aplicado a cada atualização, a partir da compra em 26/10/2026.",
   "updated": {
-   "at": "2026-12-08T16:40:52Z",
+   "at": "2026-12-08T22:34:03Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "schedule": "Todo dia útil depois do fechamento, pela tarefa agendada",
@@ -88,7 +88,7 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2026-12-08T16:40:52Z",
+   "at": "2026-12-08T22:34:03Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -99,7 +99,7 @@
   "title": "Índices desde a compra",
   "description": "Ibovespa, S&P 500 e CDI no início (26/10/2026) e na cotação mais recente encontrada, buscados em notícias de mercado; a coluna fonte diz de onde veio cada número.",
   "updated": {
-   "at": "2026-12-08T16:40:52Z",
+   "at": "2026-12-08T22:34:03Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "indices.json"
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-08T16:40:55Z",
+   "at": "2026-12-08T22:34:06Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -128,7 +128,7 @@
   "title": "Otimização de Markowitz",
   "description": "Fronteira eficiente e carteiras de mínima variância, máximo Sharpe (CDI como taxa livre de risco) e mais retorno com o risco de hoje, com cada ativo entre 5% e 35% (limites do projeto Carteira vs BOVA11), recalculadas em Python (scipy) sobre os retornos mensais.",
   "updated": {
-   "at": "2026-12-08T16:41:40Z",
+   "at": "2026-12-08T22:34:51Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   },
   "file": "otimizacao.json"
@@ -146,7 +146,7 @@
   "title": "Posições na XP",
   "description": "Ações e ETF da carteira na XP (quantidade, preço médio, preço atual), conferidos com o extrato da B3. Preços pelo fechamento de 4/12 (BBAS3 de 3/12).",
   "updated": {
-   "at": "2026-12-08T16:40:52Z",
+   "at": "2026-12-08T22:34:03Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "posicoes.json"
@@ -182,7 +182,7 @@
   "title": "Radar de oportunidades",
   "description": "Ações fora da carteira que bancos globais passaram a preferir após a eleição (Suzano, Embraer, WEG, Petrobras, Bradesco), com tese, encaixe na carteira, riscos e fontes, resumidos por Claude de notícias.",
   "updated": {
-   "at": "2026-12-08T16:40:52Z",
+   "at": "2026-12-08T22:34:03Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "radar.json"
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-08T16:40:55Z",
+   "at": "2026-12-08T22:34:06Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -293,7 +293,7 @@
   "description": "Regressão dos retornos diários de cada ativo e da carteira contra o BOVA11, em excesso ao CDI, nos últimos dois anos; método do projeto Carteira vs BOVA11.",
   "file": "capm.json",
   "updated": {
-   "at": "2026-12-08T16:41:40Z",
+   "at": "2026-12-08T22:34:51Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   }
  },
@@ -302,7 +302,7 @@
   "description": "Volatilidade média ponderada das ações contra a volatilidade da carteira, e o risco não sistemático eliminado.",
   "file": "diversificacao.json",
   "updated": {
-   "at": "2026-12-08T16:41:40Z",
+   "at": "2026-12-08T22:34:51Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   }
  },
@@ -311,7 +311,7 @@
   "description": "R$ 100 aplicados há dois anos com os pesos de hoje, mantidos até hoje, contra BOVA11 e CDI.",
   "file": "carteira_bova.json",
   "updated": {
-   "at": "2026-12-08T16:41:40Z",
+   "at": "2026-12-08T22:34:51Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   }
  },
@@ -320,7 +320,7 @@
   "description": "Ações do Ibovespa com setor e peso da carteira teórica da B3 e a variação do dia (Yahoo Finance).",
   "file": "mapa_ibov.json",
   "updated": {
-   "at": "2026-12-08T16:40:55Z",
+   "at": "2026-12-08T22:34:06Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -329,7 +329,7 @@
   "description": "Rentabilidade de cada mês desde a primeira compra, por cota (aportes não contam como ganho), contra CDI e Ibovespa.",
   "file": "extrato_mensal.json",
   "updated": {
-   "at": "2026-12-08T16:41:40Z",
+   "at": "2026-12-08T22:34:51Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   }
  },
