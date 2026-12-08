@@ -315,6 +315,13 @@
   "pagamento": null
  },
  {
+  "ativo": "PETR4",
+  "tipo": "Provento",
+  "valor_bruto_acao": 1.210359,
+  "data_com": "2026-12-07",
+  "pagamento": null
+ },
+ {
   "ativo": "VALE3",
   "tipo": "Dividendo",
   "valor_bruto_acao": 1.244102,

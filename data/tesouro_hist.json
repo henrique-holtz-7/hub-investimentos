@@ -1050,9 +1050,9 @@
   "taxa": 0.0767
  },
  {
-  "titulo": "Tesouro Prefixado 2029",
-  "data": "2025-12-01",
-  "taxa": 0.1293
+  "titulo": "Tesouro IPCA+ 2032",
+  "data": "2026-12-07",
+  "taxa": 0.0765
  },
  {
   "titulo": "Tesouro Prefixado 2029",
@@ -2303,5 +2303,10 @@
   "titulo": "Tesouro Prefixado 2029",
   "data": "2026-12-04",
   "taxa": 0.1415
+ },
+ {
+  "titulo": "Tesouro Prefixado 2029",
+  "data": "2026-12-07",
+  "taxa": 0.1407
  }
 ]
