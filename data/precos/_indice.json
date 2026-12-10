@@ -4,7 +4,7 @@
   "nome": "Vale",
   "grupo": "Carteira",
   "simbolo": "VALE3.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -12,7 +12,7 @@
   "nome": "It Now S&P 500",
   "grupo": "Carteira",
   "simbolo": "SPXI11.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -20,7 +20,7 @@
   "nome": "Itaú Unibanco",
   "grupo": "Carteira",
   "simbolo": "ITUB4.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -28,7 +28,7 @@
   "nome": "Banco do Brasil",
   "grupo": "Carteira",
   "simbolo": "BBAS3.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -36,7 +36,7 @@
   "nome": "Gerdau",
   "grupo": "Carteira",
   "simbolo": "GGBR4.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -44,7 +44,7 @@
   "nome": "Suzano",
   "grupo": "Radar",
   "simbolo": "SUZB3.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -52,7 +52,7 @@
   "nome": "Embraer",
   "grupo": "Radar",
   "simbolo": "EMBJ3.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -60,7 +60,7 @@
   "nome": "WEG",
   "grupo": "Radar",
   "simbolo": "WEGE3.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -68,7 +68,7 @@
   "nome": "Petrobras",
   "grupo": "Radar",
   "simbolo": "PETR4.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -76,7 +76,7 @@
   "nome": "Bradesco",
   "grupo": "Radar",
   "simbolo": "BBDC4.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -84,7 +84,7 @@
   "nome": "Ambev",
   "grupo": "Acompanhando",
   "simbolo": "ABEV3.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -92,7 +92,7 @@
   "nome": "Equatorial",
   "grupo": "Acompanhando",
   "simbolo": "EQTL3.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -100,7 +100,7 @@
   "nome": "Itaúsa",
   "grupo": "Acompanhando",
   "simbolo": "ITSA4.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -108,7 +108,7 @@
   "nome": "Taesa",
   "grupo": "Acompanhando",
   "simbolo": "TAEE11.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -116,7 +116,7 @@
   "nome": "iShares S&P 500 (IVVB11)",
   "grupo": "Acompanhando",
   "simbolo": "IVVB11.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 497
  },
  {
@@ -124,7 +124,7 @@
   "nome": "Ibovespa",
   "grupo": "Mercado",
   "simbolo": "^BVSP",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 498
  },
  {
@@ -132,7 +132,7 @@
   "nome": "BOVA11 (ETF do Ibovespa)",
   "grupo": "Mercado",
   "simbolo": "BOVA11.SA",
-  "ultimo": "2026-12-09",
+  "ultimo": "2026-12-10",
   "n": 497
  },
  {
@@ -140,8 +140,8 @@
   "nome": "S&P 500",
   "grupo": "Mercado",
   "simbolo": "^GSPC",
-  "ultimo": "2026-12-09",
-  "n": 501
+  "ultimo": "2026-12-10",
+  "n": 502
  },
  {
   "ativo": "USDBRL",

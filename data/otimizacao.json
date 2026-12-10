@@ -174,12 +174,12 @@
  {
   "carteira": "Mesmo risco, mais retorno",
   "tipo": "otima",
-  "retorno": 0.166476,
-  "volatilidade": 0.140652,
+  "retorno": 0.16636,
+  "volatilidade": 0.140168,
   "VALE3": 0.05,
-  "SPXI11": 0.326,
+  "SPXI11": 0.3289,
   "ITUB4": 0.35,
-  "BBAS3": 0.0928,
-  "GGBR4": 0.1811
+  "BBAS3": 0.0921,
+  "GGBR4": 0.179
  }
 ]
