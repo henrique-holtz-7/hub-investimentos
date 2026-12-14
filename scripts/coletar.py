@@ -402,6 +402,23 @@ def tema(texto: str, padrao: str) -> str:
     return padrao
 
 
+def limpar_resumo(txt: str) -> str:
+    """Tira restos de HTML (atributos, links) que alguns feeds deixam na descrição."""
+    t = txt or ""
+    if re.search(r'=\s*"|/>|data-[a-z-]+=', t):
+        t = re.split(r'/?>', t)[-1] if ">" in t else ""
+    t = re.sub(r"https?://\S+", "", t)
+    t = re.sub(r"\s+", " ", t).strip(" \"'")
+    return t if len(t) >= 20 else ""
+
+
+def parecidas(a: str, b: str) -> bool:
+    """Duas manchetes que contam a mesma coisa com palavras quase iguais."""
+    import difflib
+    a, b = sem_acento(a), sem_acento(b)
+    return difflib.SequenceMatcher(None, a, b).ratio() >= 0.78
+
+
 def chave(titulo: str) -> str:
     return re.sub(r"[^a-z0-9]", "", sem_acento(titulo))[:70]
 
@@ -435,7 +452,7 @@ def coletar_noticias() -> None:
         k = chave(x["titulo"])
         if k in novas:
             continue
-        resumo = x["resumo"]
+        resumo = limpar_resumo(x["resumo"])
         if not resumo or sem_acento(resumo).startswith(sem_acento(x["titulo"])[:40]):
             resumo = ""
         novas[k] = {
@@ -461,6 +478,8 @@ def coletar_noticias() -> None:
     escolhidas = []
     for n in auto:
         if por_cat.get(n["categoria"], 0) >= 12:
+            continue
+        if any(parecidas(n["titulo"], e["titulo"]) for e in escolhidas + manuais[:60]):
             continue
         por_cat[n["categoria"]] = por_cat.get(n["categoria"], 0) + 1
         escolhidas.append(n)

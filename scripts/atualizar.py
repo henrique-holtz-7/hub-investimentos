@@ -126,6 +126,7 @@ sym_radar = {r["ticker"]: r["ticker"] + ".SA" for r in radar}
 MERCADO = {
     "Ibovespa": "^BVSP", "S&P 500": "^GSPC", "Dólar": "BRL=X", "VIX": "^VIX",
     "Treasury 10 anos": "^TNX", "Petróleo Brent": "BZ=F", "Ouro": "GC=F", "Cobre": "HG=F",
+    "Minério de ferro": "TIO=F",
 }
 precos = historico(sorted(set(sym_pos.values()) | set(sym_radar.values()) | set(MERCADO.values())))
 data_pregao: dt.date | None = None
@@ -214,9 +215,8 @@ def atualizar_indicadores() -> None:
             ult = sgs(432, agora.date() - dt.timedelta(days=60))
             if ult:
                 d, v = ult[-1]
-                if abs(v / 100 - float(row.get("valor") or 0)) > 1e-9:
-                    row.update(valor=round(v / 100, 4), data=d.isoformat(), nota="Meta Selic", fonte="Banco Central (SGS 432)",
-                               url="https://www.bcb.gov.br/controleinflacao/taxaselic")
+                row.update(valor=round(v / 100, 4), data=d.isoformat(), nota="Meta definida pelo Copom", fonte="Banco Central (SGS 432)",
+                           url="https://www.bcb.gov.br/controleinflacao/taxaselic")
     gravar("indicadores", ind)
 
 
