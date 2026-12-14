@@ -1,5 +1,57 @@
 [
  {
+  "categoria": "Global",
+  "data": "2026-12-14",
+  "titulo": "IPOs nos EUA batem recorde de US$ 258 bilhões, e Wall Street mira a OpenAI",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "VEJA",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNlctWERFYTF2RDdGaWo2QUdvdHFmRTJfa1RKaFplb2M0Z3FCODhOQW1HaVkwal9yY29yblFsYXdfOEJXUmlRQVNXdldRbWxzZDNOQUhiX1hvbFBMaU8zZVhFMDdSVENQY2x4bkNiUGdnTWcyY1JGcHlTeVB2SlFjY0F4V29wLWVMMXNYSVd5V0ZRTDEtRGpxVzBrSnZkT3VabGh6YUd1VGNVMGNf?oc=5",
+  "auto": true,
+  "hora": "15:24"
+ },
+ {
+  "categoria": "Meus ativos",
+  "data": "2026-12-14",
+  "titulo": "Vale tomba mais de 3% e perde R$ 10 bilhões em valor de mercado só hoje",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "VALE3",
+  "relevancia": "alta",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM3RBbTg3S2llZnRvODJjMmJWcElHNTM3VjNPZFRkODEzTWRQem01ZTlTS1VWbEFpdEN0dmluclNtczBNMWEwUy1hMVVNYXhLUWQza3ZhVERzWmJKVVBDajNCWHQ1UGpQTF9kaEwxUG83WDhSSHJueXNOb20ySUZOTy0zS0FDdnBDR1BNTG5rNkx2ZVNtUTVqZDZTNWdhbXlsT19DU3dVTUVKVko1VTNXeHdzOGRzZEhfbmJISlo3THhCQUYwZUU00gHMAUFVX3lxTFBKVWVDZ3FDaXJrYTFEWEZ4NW01ZFhoWnZKMXEydVVCd0xNa3ZwSWZndTJzSko2UWFjWGFPT2c3N0pnZmVfVk1TS3ZEaVF4T3NsZV9zaVBLQUZhLTRPcENSM2pjdW5Ram5iOTlLRVdLRURSQ3NJai1qV0tTNk5zWWRpTXNyZlI0NDRXTFkwaEgzX29fYWd0SUVhSGJveGJKWWVhX2w1VEIxQXJQekR6QWZqemF1TkY1c3VOYmxRYTdUMHljN3JYZFQ4d3VJaQ?oc=5",
+  "auto": true,
+  "hora": "15:05"
+ },
+ {
+  "categoria": "Commodities",
+  "data": "2026-12-14",
+  "titulo": "Duas ações brasileiras que podem ganhar com estabilização da Venezuela, segundo o BBI",
+  "resumo": "Após viagem a Caracas, Bradesco BBI vê potencial de recuperação econômica liderada pelo petróleo e aponta oportunidades para empresas brasileiras como WEG e Eneva The post Duas ações brasileiras que podem ganhar com estabilização da Venezuela, segundo o BBI appeared first on Info",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/mercados/duas-acoes-brasileiras-que-podem-ganhar-com-estabilizacao-da-venezuela-segundo-o-bbi/",
+  "auto": true,
+  "hora": "14:34"
+ },
+ {
+  "categoria": "Meus ativos",
+  "data": "2026-12-14",
+  "titulo": "Tempo real: Ibovespa cai 1% e perde os 164 mil pontos com Vale (VALE3) e piora de NY; dólar sobe",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "VALE3",
+  "relevancia": "alta",
+  "fonte": "Money Times",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGYnp4cl9jNHZWUW13a0ZSRlNad3lVWDZ2MGZybXJiZEthekZ3Ym1mTkMtVElpbUVDeDYtX3VydlVjMkJsWWdsNEphbW1ZV0dwcUtjYzQwOVN0N3V3aVZLRGVhTFBhWHVtVVdNdg?oc=5",
+  "auto": true,
+  "hora": "14:03"
+ },
+ {
   "categoria": "M&A",
   "data": "2026-12-14",
   "titulo": "Cade aprova fusão dos negócios de couro da JBS e da Viva",
@@ -26,6 +78,19 @@
   "hora": "13:51"
  },
  {
+  "categoria": "Meus ativos",
+  "data": "2026-12-14",
+  "titulo": "Ibovespa começa a semana sob pressão e dólar vai a R$ 5,78; Vale cai mais de 3% com tombo do minério",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "VALE3",
+  "relevancia": "alta",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTnA2NHYwQ1kydmtzc3Z1d081Wkt0UldyVjZoSXRQOVpSb2FTWnU1YzByTTRiaGZHY2FCcG1yOWNLRU9UamFCLTVRSW5TQ0xwQ1NoSEtRQWJQV3NteFRDNXkxR20yYU8wSHFfNk1BeVRnclo2ZS1ESFZQdjV4bmdlcDBMTXY4dGJyd0tRSWkzOGpVSXhIYlF2bnM0UGd4Z3IzZ3ZqWXFRYnk3OGEtRm55cHpUSy1oOWNLeWZyTkdnaE5aREtkbnFnQkFocV9CSmRTa2I2NXRGa3HSAd4BQVVfeXFMTUNWTUVKZHhsSjI2Z1RodjNJMzNyUTVVVG9NRlA4VWpLeXNWSXRMWV9FRkNNWi1VMzRQRG96QWVSRjg4cVN0dmJtdU9pelNRN2dob2t2dkZqbnBoLTFQcUdVYVBfQ3ZySUNYQWgyX1llbkhSWjhDU1JWbnducnlweGtfaXgwMjVLQ1pGNUJjVVhIT2NlM1VSbEF1akZTUDdWVXNnSVRtb2pELUk0WFlYOFVvT3Fzc09DbUxiSzZuSXFVX3FnNkJ2b1FzVUprMVYxOFBBTEN2bEcyd3prSXFR?oc=5",
+  "auto": true,
+  "hora": "13:49"
+ },
+ {
   "categoria": "Macro Brasil",
   "data": "2026-12-14",
   "titulo": "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
@@ -42,7 +107,7 @@
   "categoria": "Global",
   "data": "2026-12-14",
   "titulo": "Índices Nasdaq e S&P sobem com empresas de tecnologia liderando os ganhos",
-  "resumo": "A Tesla subia mais de 4% e a Amazon",
+  "resumo": "A Tesla subia mais de 4% e a Amazon avançava perto de 1%, impulsionando o setor de bens de consumo discricionário The post Índices Nasdaq e S&P sobem com empresas de tecnologia liderando os ganhos appeared first on InfoMoney .",
   "impacto": "",
   "ativos": "",
   "relevancia": "media",
@@ -76,19 +141,6 @@
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
   "auto": true,
   "hora": "12:05"
- },
- {
-  "categoria": "Meus ativos",
-  "data": "2026-12-14",
-  "titulo": "Ibovespa começa a semana sob pressão e dólar vai a R$ 5,76; Vale cai mais de 2% com tombo do minério",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "VALE3",
-  "relevancia": "alta",
-  "fonte": "Estadão",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTnA2NHYwQ1kydmtzc3Z1d081Wkt0UldyVjZoSXRQOVpSb2FTWnU1YzByTTRiaGZHY2FCcG1yOWNLRU9UamFCLTVRSW5TQ0xwQ1NoSEtRQWJQV3NteFRDNXkxR20yYU8wSHFfNk1BeVRnclo2ZS1ESFZQdjV4bmdlcDBMTXY4dGJyd0tRSWkzOGpVSXhIYlF2bnM0UGd4Z3IzZ3ZqWXFRYnk3OGEtRm55cHpUSy1oOWNLeWZyTkdnaE5aREtkbnFnQkFocV9CSmRTa2I2NXRGa3HSAd4BQVVfeXFMTUNWTUVKZHhsSjI2Z1RodjNJMzNyUTVVVG9NRlA4VWpLeXNWSXRMWV9FRkNNWi1VMzRQRG96QWVSRjg4cVN0dmJtdU9pelNRN2dob2t2dkZqbnBoLTFQcUdVYVBfQ3ZySUNYQWgyX1llbkhSWjhDU1JWbnducnlweGtfaXgwMjVLQ1pGNUJjVVhIT2NlM1VSbEF1akZTUDdWVXNnSVRtb2pELUk0WFlYOFVvT3Fzc09DbUxiSzZuSXFVX3FnNkJ2b1FzVUprMVYxOFBBTEN2bEcyd3prSXFR?oc=5",
-  "auto": true,
-  "hora": "12:04"
  },
  {
   "categoria": "Meus ativos",
@@ -258,6 +310,19 @@
   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbjVlY3pXelR5RV92WlhOZFRVaGFXX2xFQW12UTFUcVR3TVRlbjlSTU42OXY1UXdqQVJCMUN3Q0hCTUFKX1JfbklIUzhSRDVUVGJKSXdZX2Z0V0FEZEdCYXp3YTdWaWN1MUV2bDczby1TbnRUNDIzR3hRSkJwVVlCVFpITVdHNlZJT2gzQng4ZVZXQlFEX0NwVDdUVG1qdVpJVE1nakZ0dlQwcDFqUV9JN3NjS0FzeHB5Y0hrZjNTUzNkcEhVT2ZabTZDbEFsX09jbGRYRVR3dw?oc=5",
   "auto": true,
   "hora": "10:33"
+ },
+ {
+  "categoria": "M&A",
+  "data": "2026-12-14",
+  "titulo": "HGLG11 marca data de fusão bilionária com o LVBI11",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Suno - Investimentos Inteligentes",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR01Fc21pdm51WDFUeHJzOWh4ZjJBd25XbTdOSm8yNVZtSDNnS21Xd3F5UkdRVzd6eWJvZW0xaS1PWFd0dlRHX1hlbFN5ampXQnE1bGgzR2Fydlh1Tk0zSFZxczBIcWUtUTh4R1V0NDZGRndFR3NXYWE1RUNWWWFneWdvONIBiAFBVV95cUxPWlJXbXVTdEl4ZTZpVUlzMHdZdk04V2p6SUpMaGhWaUdCdzVPUXpLalR5Yko3SUYtekpham1hMFdLQVpqaThBSTlGNkxWa0VDdlh1QnJ2UVk4eE1rbkNsSEVTM2djU1RDYUxrT0VVdFhCVDE4QkZhVGpiQVdGZlk1WVozb1dFRF9x?oc=5",
+  "auto": true,
+  "hora": "10:30"
  },
  {
   "categoria": "Macro Brasil",
@@ -468,19 +533,6 @@
   "hora": "08:39"
  },
  {
-  "categoria": "Macro Brasil",
-  "data": "2026-12-14",
-  "titulo": "Cúpula do G20 e ata do Copom em destaque na semana",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "XP Investimentos",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGRvMkpKOEtWY2tXZWQ3aGNyYWFuNzhCcmpUbFpHV3ppVk9Da3FlRzhQQXJGc3phMXUyUkZ1MnBBeWpWaEZBTnRmWVp3RUNYN0g2dGw0VHlXZjVlNEdxSWVkR2RyWGhRY3N2dW1wMzBTTnpPRDcyOGE3Q0M1RDMxcG5NMkFJZGZYWkQwWE9rUmluZnVKb1drdQ?oc=5",
-  "auto": true,
-  "hora": "08:38"
- },
- {
   "categoria": "Juros, bonds e crédito",
   "data": "2026-12-14",
   "titulo": "GPA (PCAR3) dá novo passo para virar o jogo com emissão de R$ 2,63 bilhões em debêntures; entenda",
@@ -490,6 +542,19 @@
   "relevancia": "media",
   "fonte": "Money Times",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0VwNWZVX2NUd253MFBKSzNVN0FRMEZlZklVYWo4S1ZFXzBiN3hqNHh2NWlGMDlIcWJ1RVJ5RXA3MVJsWjdMUFdhOFRVUFoxazN4Q1dvU2RrcGRySXJDdGZmMUJyMFdVUERyVU5FTkFnWXBfVk5JSDBZdXFLMV9rLWJEV3RaWF9WUFpWcGI0dXgxTHR0Mi04NzJPaFNyUjJzams3cWxlWm8yLUxrdHNid2kyYjBkeEM3S3FSX3dUc2IxZUJaWEtz?oc=5",
+  "auto": true,
+  "hora": "08:39"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2026-12-14",
+  "titulo": "Cúpula do G20 e ata do Copom em destaque na semana",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "XP Investimentos",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGRvMkpKOEtWY2tXZWQ3aGNyYWFuNzhCcmpUbFpHV3ppVk9Da3FlRzhQQXJGc3phMXUyUkZ1MnBBeWpWaEZBTnRmWVp3RUNYN0g2dGw0VHlXZjVlNEdxSWVkR2RyWGhRY3N2dW1wMzBTTnpPRDcyOGE3Q0M1RDMxcG5NMkFJZGZYWkQwWE9rUmluZnVKb1drdQ?oc=5",
   "auto": true,
   "hora": "08:38"
  },
@@ -559,19 +624,6 @@
   "hora": "08:01"
  },
  {
-  "categoria": "Global",
-  "data": "2026-12-14",
-  "titulo": "Wall Street e Bolsas globais sobem com alívio das ações de tecnologia",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "UOL Economia",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXNXME1VRWJ1XzFQOXB1NzBVRWNSYk51QnQzdUhaaGpGanNLR2VhMkxfY3piNi1oeE56OXhmdDBMekVMdF84RmVBaVR6RGtfa2dfOUpTd0xaYndWWUQ4YnBJc3lBSVdValM0OVBfSVRBaGI5QWcwNS16cHZxYlBMRXR5bHNsdXRhUTdfNldDZVFDZTF1aGJxVER0ajhkQ0VQVjBTSlg1RFZrYUpj?oc=5",
-  "auto": true,
-  "hora": "07:12"
- },
- {
   "categoria": "Meus ativos",
   "data": "2026-12-14",
   "titulo": "Gerdau (GGBR3), Vivo (VIVT3), Bradsaúde (SAUD3) e mais sete empresas pagam dividendos nesta semana",
@@ -635,19 +687,6 @@
   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNlUxelJ6dl95bkczYXR0VmtnemdaUzJWcHA2Q2FHUVdzSDZEY2ZuR2RqYnFFaHR1NTk2X3VFbExITGp6d3o4WVdLRDgxSm8xNngyQzgybWE5OXVOQjNqOVhQSUhTOERKNEEwTzl0U2NjbmQ2ODdYaVhqZEY1QWczM3dOeWprMVZiWE95R0FVeXNjck00UVJ3cjFNSTFSbzg1Qng0NDgxVzlKT2tDc2Y2Qi00QlJjMVkwUTd5aDJLSk1tSDg1WTBhcnI5Y21Nc0RpYUtGR2RoSktjalBKa01EM2M3eUxYMlhCZTlFczFocGN5dFh5ZmxEYUhKMA?oc=5",
   "auto": true,
   "hora": "13:01"
- },
- {
-  "categoria": "Meus ativos",
-  "data": "2026-12-13",
-  "titulo": "Estratégia busca ‘turbinar’ dividendos de Petrobras (PETR4), Vale (VALE3), Itaú (ITUB4) e mais; conheça",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "VALE3,ITUB4",
-  "relevancia": "alta",
-  "fonte": "Money Times",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGQyWllpUHhQYk01RFZja2VXYmdxVFBWVk1UZDEySzJLVllHSDZwLWlDb2ozNlZqMG55dEFmZVREUUUwd0t4ZnotVzV2d0E2dHhBZjg3TV95VzB2d2dLaWRITGQ0NnpBWVdVNGpvdTd1WDM5Z2Q1UEh2cjFIR1VYc0d6UnZvUWxuZ1BmeGZyeEFMSEROV011R0NDdXNtRFpQUkk1d2hVTE81Z3U2MDMtVElJcExNNEhnMm1BSnZJallFWWNZN3pLNWFkUDVhQQ?oc=5",
-  "auto": true,
-  "hora": "10:00"
  },
  {
   "categoria": "Commodities",
@@ -791,19 +830,6 @@
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbk9mVkN5SDg3T21scXdxYkhaUkZMSHJaUUE1LVVjZ29KZ2FRZ2ZSRFFlWFNjUlJnV0NtRGlNWlhSWkVCR3l3TzFLRUVpSlJBQUhwZTRza3cyX3ZxcjUtN3FtaFVwRHFNbDJqSkxiNHFvVTVMc1VDRWJycnkyZkFIcVlHYmhDY1N0S29qU0RnWUJGYkVDMHNGNmd3WHpXeHdBR00xOXBYUFdKQ1NrT282ZkFQWXVTMFNnbi1seFhPNzA5ZXpocnhwR0pXSE5wa1JfWldBYURza0ZuQXRHWEtweEZ4YTZuYUV4Y2NmOVAyNNIB_gFBVV95cUxQNnpGVjViTE8tRW9wYVRXY2lyRHJudzF6UzI3aXBrdUNvdWpHX0pNTmp4aEZXTWd0VWlGdkpOcFdnVGtVNVhzelpnWGVHNDYxTnhGc3NYVGlaLU52c3J5U1pPZVhxMm1lWThrbkRfemVVZmZweGF4T092ZDJ4NWU0X1ptbW8wTWF4ek1NZjM0ZlVlR0RrNlBzWVJZdXo3a05CaHp1Q2JndHcwYWJpMUYxQWh6UGRuRzZpTTRTV2ZCMWxNWTUzM3h3VFdBMTlQS1NBbzdWU2YzQzFGOXdnUVBIdXBoVUw2LW1XMHJqYVltU2VDTml5cXRTV3JHUTlZUQ?oc=5",
   "auto": true,
   "hora": "10:27"
- },
- {
-  "categoria": "Commodities",
-  "data": "2026-12-11",
-  "titulo": "Preço do petróleo registra queda após mudança de governo em Israel",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "UOL Notícias",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT0NjMjlZUFdQYmZyXzZWOXI4ZGl5bGZQOHBZeVZabDV3UzMzZG1ta3ZrS0ZzMVlNc2FyNUNHRkdFWlVVTWw4bHgxWEpGWlpJTWFoaEdBaW9aYmRBTkRna0ZKZVVfc3ozQV9Pcm02YVAxLXc2RHB2bTR4VWdaTXF6V2hRSUFJeFRPeGhrR1pTN1ZYSDZjRnZXWnpZRVBfek9ybDBSVEhJNUxsRFN5VXRkR2w0Z2xOSk9tMHdZZ2dNS00teWthdEpQXzBR?oc=5",
-  "auto": true,
-  "hora": "09:09"
  },
  {
   "categoria": "M&A",
