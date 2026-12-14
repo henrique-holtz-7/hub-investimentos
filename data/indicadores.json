@@ -60,7 +60,7 @@
   "valor": 0.0765,
   "formato": "pct_real",
   "variacao": null,
-  "data": "2026-12-10",
+  "data": "2026-12-11",
   "nota": "IPCA+ 2032, taxa da manhã",
   "fonte": "Tesouro Transparente",
   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
@@ -68,11 +68,11 @@
  {
   "grupo": "Expectativas (Focus)",
   "indicador": "IPCA 2026",
-  "valor": 0.0518,
+  "valor": 0.052,
   "formato": "pct",
   "variacao": null,
-  "data": "2026-12-04",
-  "nota": "Semana anterior: 5,17%",
+  "data": "2026-12-11",
+  "nota": "Semana anterior: 5,18%",
   "fonte": "Banco Central (Focus)",
   "url": "https://www.bcb.gov.br/publicacoes/focus"
  },
@@ -82,8 +82,8 @@
   "valor": 0.0532,
   "formato": "pct",
   "variacao": null,
-  "data": "2026-12-04",
-  "nota": "Semana anterior: 5,19%",
+  "data": "2026-12-11",
+  "nota": "Semana anterior: 5,32%",
   "fonte": "Banco Central (Focus)",
   "url": "https://www.bcb.gov.br/publicacoes/focus"
  },
@@ -93,7 +93,7 @@
   "valor": 0.1375,
   "formato": "pct",
   "variacao": null,
-  "data": "2026-12-04",
+  "data": "2026-12-09",
   "nota": "Semana anterior: 13,75%",
   "fonte": "Banco Central (Focus)",
   "url": "https://www.bcb.gov.br/publicacoes/focus"
@@ -104,7 +104,7 @@
   "valor": 5.6,
   "formato": "brl",
   "variacao": null,
-  "data": "2026-12-04",
+  "data": "2026-12-11",
   "nota": "Semana anterior: R$ 5,60",
   "fonte": "Banco Central (Focus)",
   "url": "https://www.bcb.gov.br/publicacoes/focus"
@@ -115,7 +115,7 @@
   "valor": 0.017,
   "formato": "pct",
   "variacao": null,
-  "data": "2026-12-04",
+  "data": "2026-12-11",
   "nota": "Semana anterior: 1,70%",
   "fonte": "Banco Central (Focus)",
   "url": "https://www.bcb.gov.br/publicacoes/focus"

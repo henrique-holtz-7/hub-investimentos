@@ -22,7 +22,7 @@
   "setor": "Aviação e defesa",
   "bancos": "Morgan Stanley: overweight · JPMorgan: entre as exportadoras preferidas após a eleição · Bradesco BBI: principal escolha em transportes · JPMorgan: compra, alvo do ADR US$ 104 após o 3º tri · Morgan Stanley: entre as preferidas mesmo rebaixando o Brasil para underweight (16/11) · Citi: na carteira recomendada (17/11) · Citi: pode ficar para trás no curto prazo com o real mais forte (27/11) · Bradesco BBI: reduziu o peso na carteira LatAm (26/11)",
   "consenso": "compra",
-  "preco_ref": 112.2,
+  "preco_ref": 113.01,
   "data_preco": "2026-12-11",
   "alvo": null,
   "alvo_banco": "",
@@ -31,7 +31,7 @@
   "riscos": "Já subiu muito; atrasos de fornecedores e de entregas.",
   "fonte": "InfoMoney / BPMoney / NeoFeed / BPMoney (preço de 2/12, +3,80%, BPMoney)",
   "url": "https://www.infomoney.com.br/mercados/dolar-forte-apos-eleicao-coloca-exportadoras-no-radar-quais-sao-as-acoes-preferidas/",
-  "variacao_dia": 0.009
+  "variacao_dia": 0.0163
  },
  {
   "ticker": "WEGE3",

@@ -322,6 +322,13 @@
   "pagamento": null
  },
  {
+  "ativo": "SUZB3",
+  "tipo": "Provento",
+  "valor_bruto_acao": 0.894083,
+  "data_com": "2026-12-11",
+  "pagamento": null
+ },
+ {
   "ativo": "VALE3",
   "tipo": "Dividendo",
   "valor_bruto_acao": 1.244102,

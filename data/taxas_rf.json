@@ -19,15 +19,15 @@
   "titulo": "Tesouro IPCA+ 2032",
   "taxa": 0.0765,
   "base": "ao ano + IPCA",
-  "data": "2026-12-10",
+  "data": "2026-12-11",
   "nota": "Taxa da manhã no Tesouro Direto",
   "fonte": "Tesouro Transparente"
  },
  {
   "titulo": "Tesouro Prefixado 2029",
-  "taxa": 0.1398,
+  "taxa": 0.1395,
   "base": "ao ano",
-  "data": "2026-12-10",
+  "data": "2026-12-11",
   "nota": "Taxa da manhã no Tesouro Direto",
   "fonte": "Tesouro Transparente"
  }
