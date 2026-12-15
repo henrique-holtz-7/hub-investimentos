@@ -3,7 +3,7 @@
   "titulo": "Selic",
   "taxa": 0.1375,
   "base": "ao ano",
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "nota": "Meta definida pelo Copom",
   "fonte": "Banco Central (SGS 432)"
  },
@@ -11,15 +11,15 @@
   "titulo": "CDI",
   "taxa": 0.1365,
   "base": "ao ano",
-  "data": "2026-12-11",
+  "data": "2026-12-14",
   "nota": "CDI anualizado (base 252)",
   "fonte": "Banco Central (SGS 4389)"
  },
  {
   "titulo": "Tesouro IPCA+ 2032",
-  "taxa": 0.0765,
+  "taxa": 0.0766,
   "base": "ao ano + IPCA",
-  "data": "2026-12-11",
+  "data": "2026-12-14",
   "nota": "Taxa da manhã no Tesouro Direto",
   "fonte": "Tesouro Transparente"
  },
@@ -27,7 +27,7 @@
   "titulo": "Tesouro Prefixado 2029",
   "taxa": 0.1395,
   "base": "ao ano",
-  "data": "2026-12-11",
+  "data": "2026-12-14",
   "nota": "Taxa da manhã no Tesouro Direto",
   "fonte": "Tesouro Transparente"
  }
