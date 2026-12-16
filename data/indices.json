@@ -5,10 +5,10 @@
   "inicio": "2026-10-26",
   "valor_inicio": 176608.23,
   "referencia": "2026-12-16",
-  "valor_referencia": 162965.39,
+  "valor_referencia": 163610.0,
   "taxa_anual": null,
   "dias_uteis": null,
-  "fonte": "Fechamento de 26/10/2026: 176.608,23 pts; 16/12: 162.965,39 pts (+0,31% no dia), Yahoo Finance"
+  "fonte": "Fechamento de 26/10/2026: 176.608,23 pts; 16/12: 163.610,00 pts (+0,70% no dia), Yahoo Finance"
  },
  {
   "indicador": "S&P 500 (US$)",
@@ -16,10 +16,10 @@
   "inicio": "2026-10-26",
   "valor_inicio": 7676.77,
   "referencia": "2026-12-16",
-  "valor_referencia": 6897.89,
+  "valor_referencia": 6974.08,
   "taxa_anual": null,
   "dias_uteis": null,
-  "fonte": "Fechamento de 26/10/2026: 7.676,77; 16/12: 6.897,89 (+0,06% no dia), Yahoo Finance"
+  "fonte": "Fechamento de 26/10/2026: 7.676,77; 16/12: 6.974,08 (+1,17% no dia), Yahoo Finance"
  },
  {
   "indicador": "CDI",
