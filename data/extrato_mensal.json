@@ -23,13 +23,13 @@
  },
  {
   "mes": "2026-12",
-  "carteira": -0.074135,
-  "cdi": 0.005601,
-  "ibov": -0.082973,
-  "patrimonio": 201.07,
+  "carteira": -0.072478,
+  "cdi": 0.006112,
+  "ibov": -0.086251,
+  "patrimonio": 201.43,
   "aportes": 0.0,
-  "dias": 11,
-  "ate": "2026-12-15",
+  "dias": 12,
+  "ate": "2026-12-16",
   "parcial": true
  }
 ]
