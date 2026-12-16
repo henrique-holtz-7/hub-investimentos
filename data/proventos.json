@@ -1,15 +1,5 @@
 [
  {
-  "ativo": "GGBR4",
-  "tipo": "Dividendo 3T26",
-  "valor_bruto_acao": 0.34,
-  "valor_liquido_acao": 0.34,
-  "data_com": "2026-11-10",
-  "pagamento": "2026-12-15",
-  "situacao": "Garantido",
-  "fonte": "Dados de Mercado (R$ 0,34 confirmado; 3T26, divulgado em 26/10)"
- },
- {
   "ativo": "ITUB4",
   "tipo": "JCP mensal",
   "valor_bruto_acao": 0.018182,

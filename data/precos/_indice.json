@@ -124,8 +124,8 @@
   "nome": "Ibovespa",
   "grupo": "Mercado",
   "simbolo": "^BVSP",
-  "ultimo": "2026-12-15",
-  "n": 497
+  "ultimo": "2026-12-14",
+  "n": 496
  },
  {
   "ativo": "BOVA11",
@@ -140,15 +140,15 @@
   "nome": "S&P 500",
   "grupo": "Mercado",
   "simbolo": "^GSPC",
-  "ultimo": "2026-12-15",
-  "n": 501
+  "ultimo": "2026-12-14",
+  "n": 500
  },
  {
   "ativo": "USDBRL",
   "nome": "Dólar comercial",
   "grupo": "Mercado",
   "simbolo": "BRL=X",
-  "ultimo": "2026-12-15",
-  "n": 517
+  "ultimo": "2026-12-16",
+  "n": 518
  }
 ]

@@ -2,10 +2,10 @@
  {
   "grupo": "Brasil",
   "indicador": "Ibovespa",
-  "valor": 162465.66,
+  "valor": 163550.0,
   "formato": "pts",
-  "variacao": -0.0066,
-  "data": "2026-12-15",
+  "variacao": -0.0098,
+  "data": "2026-12-14",
   "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/%5EBVSP"
@@ -13,11 +13,11 @@
  {
   "grupo": "Brasil",
   "indicador": "Dólar",
-  "valor": 5.78,
+  "valor": 5.788,
   "formato": "brl",
-  "variacao": 0.0063,
-  "data": "2026-12-15",
-  "nota": "Fechamento",
+  "variacao": 0.0032,
+  "data": "2026-12-16",
+  "nota": "Parcial às 08:24",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BRL%3DX"
  },
@@ -27,7 +27,7 @@
   "valor": 0.1375,
   "formato": "pct",
   "variacao": null,
-  "data": "2026-12-15",
+  "data": "2026-12-16",
   "nota": "Meta definida pelo Copom",
   "fonte": "Banco Central (SGS 432)",
   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
@@ -57,10 +57,10 @@
  {
   "grupo": "Brasil",
   "indicador": "Tesouro IPCA+",
-  "valor": 0.0766,
+  "valor": 0.0767,
   "formato": "pct_real",
   "variacao": null,
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "nota": "IPCA+ 2032, taxa da manhã",
   "fonte": "Tesouro Transparente",
   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
@@ -123,10 +123,10 @@
  {
   "grupo": "Global",
   "indicador": "S&P 500",
-  "valor": 6893.46,
+  "valor": 6984.58,
   "formato": "pts",
-  "variacao": -0.013,
-  "data": "2026-12-15",
+  "variacao": -0.0115,
+  "data": "2026-12-14",
   "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -134,10 +134,10 @@
  {
   "grupo": "Global",
   "indicador": "Treasury 10 anos",
-  "valor": 0.04839,
+  "valor": 0.04859,
   "formato": "pct",
   "variacao": null,
-  "data": "2026-12-15",
+  "data": "2026-12-14",
   "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -145,21 +145,21 @@
  {
   "grupo": "Global",
   "indicador": "VIX",
-  "valor": 25.4,
+  "valor": 24.59,
   "formato": "num",
-  "variacao": 0.0321,
-  "data": "2026-12-15",
-  "nota": "Fechamento",
+  "variacao": -0.0008,
+  "data": "2026-12-16",
+  "nota": "Parcial às 08:24",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/%5EVIX"
  },
  {
   "grupo": "Commodities",
   "indicador": "Minério de ferro",
-  "valor": 89.71,
+  "valor": 89.83,
   "formato": "usd_t",
-  "variacao": -0.0075,
-  "data": "2026-12-14",
+  "variacao": 0.0013,
+  "data": "2026-12-15",
   "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/TIO%3DF"
@@ -167,33 +167,33 @@
  {
   "grupo": "Commodities",
   "indicador": "Cobre",
-  "valor": 5.3125,
+  "valor": 5.3105,
   "formato": "usd_lb",
-  "variacao": 0.0148,
-  "data": "2026-12-15",
-  "nota": "Fechamento",
+  "variacao": 0.0128,
+  "data": "2026-12-16",
+  "nota": "Parcial às 08:24",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/HG%3DF"
  },
  {
   "grupo": "Commodities",
   "indicador": "Petróleo Brent",
-  "valor": 81.9,
+  "valor": 82.79,
   "formato": "num",
-  "variacao": -0.034,
-  "data": "2026-12-15",
-  "nota": "Fechamento",
+  "variacao": -0.0046,
+  "data": "2026-12-16",
+  "nota": "Parcial às 08:24",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BZ%3DF"
  },
  {
   "grupo": "Commodities",
   "indicador": "Ouro",
-  "valor": 3724.9,
+  "valor": 3670.7,
   "formato": "num",
-  "variacao": 0.0096,
-  "data": "2026-12-15",
-  "nota": "Fechamento",
+  "variacao": -0.018,
+  "data": "2026-12-16",
+  "nota": "Parcial às 08:24",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GC%3DF"
  }

@@ -3,7 +3,7 @@
   "titulo": "Selic",
   "taxa": 0.1375,
   "base": "ao ano",
-  "data": "2026-12-15",
+  "data": "2026-12-16",
   "nota": "Meta definida pelo Copom",
   "fonte": "Banco Central (SGS 432)"
  },
@@ -17,17 +17,17 @@
  },
  {
   "titulo": "Tesouro IPCA+ 2032",
-  "taxa": 0.0766,
+  "taxa": 0.0767,
   "base": "ao ano + IPCA",
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "nota": "Taxa da manhã no Tesouro Direto",
   "fonte": "Tesouro Transparente"
  },
  {
   "titulo": "Tesouro Prefixado 2029",
-  "taxa": 0.1395,
+  "taxa": 0.1386,
   "base": "ao ano",
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "nota": "Taxa da manhã no Tesouro Direto",
   "fonte": "Tesouro Transparente"
  }
