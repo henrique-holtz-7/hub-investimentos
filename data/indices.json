@@ -4,32 +4,32 @@
   "tipo": "indice",
   "inicio": "2026-10-26",
   "valor_inicio": 176608.23,
-  "referencia": "2026-12-17",
-  "valor_referencia": 165026.0,
+  "referencia": "2026-12-18",
+  "valor_referencia": 164644.33,
   "taxa_anual": null,
   "dias_uteis": null,
-  "fonte": "Fechamento de 26/10/2026: 176.608,23 pts; 17/12: 165.026,00 pts (+0,87% no dia), Yahoo Finance"
+  "fonte": "Fechamento de 26/10/2026: 176.608,23 pts; 18/12: 164.644,33 pts (-0,23% no dia), Yahoo Finance"
  },
  {
   "indicador": "S&P 500 (US$)",
   "tipo": "indice",
   "inicio": "2026-10-26",
   "valor_inicio": 7676.77,
-  "referencia": "2026-12-17",
-  "valor_referencia": 7196.6,
+  "referencia": "2026-12-18",
+  "valor_referencia": 7289.11,
   "taxa_anual": null,
   "dias_uteis": null,
-  "fonte": "Fechamento de 26/10/2026: 7.676,77; 17/12: 7.196,60 (+3,19% no dia), Yahoo Finance"
+  "fonte": "Fechamento de 26/10/2026: 7.676,77; 18/12: 7.289,11 (+1,29% no dia), Yahoo Finance"
  },
  {
   "indicador": "CDI",
   "tipo": "taxa",
   "inicio": "2026-10-26",
   "valor_inicio": null,
-  "referencia": "2026-12-16",
+  "referencia": "2026-12-17",
   "valor_referencia": null,
   "taxa_anual": 0.1365,
-  "dias_uteis": 35,
-  "fonte": "CDI diário do Banco Central (SGS 12): 35 dias úteis de 27/10 a 16/12, acumulado +1,79%"
+  "dias_uteis": 36,
+  "fonte": "CDI diário do Banco Central (SGS 12): 36 dias úteis de 27/10 a 17/12, acumulado +1,84%"
  }
 ]
