@@ -59,7 +59,7 @@
   "title": "Indicadores das empresas",
   "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
   "updated": {
-   "at": "2026-12-17T22:12:07Z",
+   "at": "2026-12-18T11:16:12Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "file": "fundamentos.json"
@@ -88,7 +88,7 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2026-12-17T22:12:03Z",
+   "at": "2026-12-18T11:16:08Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -99,7 +99,7 @@
   "title": "Índices desde a compra",
   "description": "Ibovespa, S&P 500 e CDI no início (26/10/2026) e na cotação mais recente encontrada, buscados em notícias de mercado; a coluna fonte diz de onde veio cada número.",
   "updated": {
-   "at": "2026-12-17T22:12:03Z",
+   "at": "2026-12-18T11:16:08Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "indices.json"
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-17T22:12:07Z",
+   "at": "2026-12-18T11:16:12Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-17T22:12:07Z",
+   "at": "2026-12-18T11:16:12Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -266,7 +266,7 @@
   "description": "Taxa do CDI de cada dia útil nos últimos dois anos (Banco Central, SGS 12).",
   "file": "cdi_diario.json",
   "updated": {
-   "at": "2026-12-17T16:17:36Z",
+   "at": "2026-12-18T11:16:12Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -320,7 +320,7 @@
   "description": "Ações do Ibovespa com setor e peso da carteira teórica da B3 e a variação do dia (Yahoo Finance).",
   "file": "mapa_ibov.json",
   "updated": {
-   "at": "2026-12-17T22:12:07Z",
+   "at": "2026-12-18T11:16:12Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -329,7 +329,7 @@
   "description": "Rentabilidade de cada mês desde a primeira compra, por cota (aportes não contam como ganho), contra CDI e Ibovespa.",
   "file": "extrato_mensal.json",
   "updated": {
-   "at": "2026-12-17T22:12:42Z",
+   "at": "2026-12-18T11:16:37Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   }
  },
