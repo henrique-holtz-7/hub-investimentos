@@ -1,11 +1,11 @@
 [
  {
-  "vol_media_ponderada": 0.264389,
-  "vol_carteira": 0.157167,
-  "vol_bova": 0.2135,
-  "variancia_ponderada": 0.074597,
-  "variancia_carteira": 0.024701,
-  "rns": 0.049895,
+  "vol_media_ponderada": 0.264557,
+  "vol_carteira": 0.157284,
+  "vol_bova": 0.213499,
+  "variancia_ponderada": 0.07467,
+  "variancia_carteira": 0.024738,
+  "rns": 0.049932,
   "correlacao_media": 0.18,
   "inicio": "2024-12-18",
   "fim": "2026-12-18"

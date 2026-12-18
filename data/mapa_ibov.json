@@ -4,9 +4,9 @@
   "nome": "Itauunibanco",
   "setor": "Financeiro",
   "peso": 0.08917,
-  "preco": 38.25,
-  "var": -0.0016,
-  "var5": -0.0086,
+  "preco": 38.39,
+  "var": 0.0021,
+  "var5": -0.0049,
   "data": "2026-12-18"
  },
  {
@@ -14,9 +14,9 @@
   "nome": "Vale",
   "setor": "Materiais básicos",
   "peso": 0.0886,
-  "preco": 54.61,
-  "var": -0.0089,
-  "var5": -0.0474,
+  "preco": 55.02,
+  "var": -0.0015,
+  "var5": -0.0403,
   "data": "2026-12-18"
  },
  {
@@ -24,9 +24,9 @@
   "nome": "Petrobras",
   "setor": "Petróleo e gás",
   "peso": 0.07711,
-  "preco": 40.52,
-  "var": 0.0107,
-  "var5": -0.0217,
+  "preco": 40.69,
+  "var": 0.015,
+  "var5": -0.0176,
   "data": "2026-12-18"
  },
  {
@@ -34,9 +34,9 @@
   "nome": "Axia Energia",
   "setor": "Utilidade pública",
   "peso": 0.04869,
-  "preco": 48.91,
-  "var": -0.0018,
-  "var5": 0.0525,
+  "preco": 48.42,
+  "var": -0.0118,
+  "var5": 0.042,
   "data": "2026-12-18"
  },
  {
@@ -44,9 +44,9 @@
   "nome": "Petrobras",
   "setor": "Petróleo e gás",
   "peso": 0.048029999999999996,
-  "preco": 45.64,
-  "var": 0.0117,
-  "var5": -0.0273,
+  "preco": 45.86,
+  "var": 0.0166,
+  "var5": -0.0226,
   "data": "2026-12-18"
  },
  {
@@ -54,9 +54,9 @@
   "nome": "Sabesp",
   "setor": "Utilidade pública",
   "peso": 0.04273,
-  "preco": 27.55,
-  "var": -0.009,
-  "var5": -0.0004,
+  "preco": 27.67,
+  "var": -0.0047,
+  "var5": 0.004,
   "data": "2026-12-18"
  },
  {
@@ -64,9 +64,9 @@
   "nome": "Embraer",
   "setor": "Bens industriais",
   "peso": 0.03444,
-  "preco": 110.7,
-  "var": -0.0021,
-  "var5": -0.0045,
+  "preco": 111.65,
+  "var": 0.0065,
+  "var5": 0.004,
   "data": "2026-12-18"
  },
  {
@@ -74,9 +74,9 @@
   "nome": "Itausa",
   "setor": "Financeiro",
   "peso": 0.03304,
-  "preco": 12.67,
-  "var": 0.0,
-  "var5": -0.0047,
+  "preco": 12.68,
+  "var": 0.0008,
+  "var5": -0.0039,
   "data": "2026-12-18"
  },
  {
@@ -84,9 +84,9 @@
   "nome": "B3",
   "setor": "Financeiro",
   "peso": 0.03279,
-  "preco": 15.14,
-  "var": 0.004,
-  "var5": 0.0127,
+  "preco": 15.23,
+  "var": 0.0099,
+  "var5": 0.0187,
   "data": "2026-12-18"
  },
  {
@@ -94,9 +94,9 @@
   "nome": "Bradesco",
   "setor": "Financeiro",
   "peso": 0.03136,
-  "preco": 14.12,
-  "var": 0.0014,
-  "var5": 0.0232,
+  "preco": 14.2,
+  "var": 0.0071,
+  "var5": 0.029,
   "data": "2026-12-18"
  },
  {
@@ -104,9 +104,9 @@
   "nome": "Weg",
   "setor": "Bens industriais",
   "peso": 0.02993,
-  "preco": 47.41,
-  "var": 0.0087,
-  "var5": -0.0025,
+  "preco": 47.31,
+  "var": 0.0066,
+  "var5": -0.0046,
   "data": "2026-12-18"
  },
  {
@@ -114,9 +114,9 @@
   "nome": "Btgp Banco",
   "setor": "Financeiro",
   "peso": 0.028290000000000003,
-  "preco": 54.13,
-  "var": -0.0031,
-  "var5": -0.0006,
+  "preco": 54.15,
+  "var": -0.0028,
+  "var5": -0.0002,
   "data": "2026-12-18"
  },
  {
@@ -124,9 +124,9 @@
   "nome": "Ambev S/A",
   "setor": "Consumo não cíclico",
   "peso": 0.02637,
-  "preco": 14.89,
-  "var": -0.0287,
-  "var5": -0.0449,
+  "preco": 14.88,
+  "var": -0.0294,
+  "var5": -0.0455,
   "data": "2026-12-18"
  },
  {
@@ -134,9 +134,9 @@
   "nome": "Eneva",
   "setor": "Utilidade pública",
   "peso": 0.022629999999999997,
-  "preco": 26.89,
-  "var": -0.007,
-  "var5": -0.0186,
+  "preco": 26.86,
+  "var": -0.0081,
+  "var5": -0.0197,
   "data": "2026-12-18"
  },
  {
@@ -144,9 +144,9 @@
   "nome": "Copel",
   "setor": "Utilidade pública",
   "peso": 0.01936,
-  "preco": 14.86,
-  "var": -0.006,
-  "var5": 0.002,
+  "preco": 14.88,
+  "var": -0.0047,
+  "var5": 0.0034,
   "data": "2026-12-18"
  },
  {
@@ -154,9 +154,9 @@
   "nome": "Equatorial",
   "setor": "Utilidade pública",
   "peso": 0.01913,
-  "preco": 34.82,
-  "var": -0.0114,
-  "var5": 0.0066,
+  "preco": 34.9,
+  "var": -0.0091,
+  "var5": 0.009,
   "data": "2026-12-18"
  },
  {
@@ -164,9 +164,9 @@
   "nome": "Brasil",
   "setor": "Financeiro",
   "peso": 0.018799999999999997,
-  "preco": 14.96,
-  "var": -0.0138,
-  "var5": -0.0423,
+  "preco": 15.13,
+  "var": -0.0026,
+  "var5": -0.0314,
   "data": "2026-12-18"
  },
  {
@@ -174,9 +174,9 @@
   "nome": "Prio",
   "setor": "Petróleo e gás",
   "peso": 0.01845,
-  "preco": 55.8,
-  "var": -0.0062,
-  "var5": -0.0526,
+  "preco": 55.35,
+  "var": -0.0142,
+  "var5": -0.0603,
   "data": "2026-12-18"
  },
  {
@@ -184,9 +184,9 @@
   "nome": "Vibra",
   "setor": "Petróleo e gás",
   "peso": 0.01719,
-  "preco": 32.39,
-  "var": -0.0185,
-  "var5": -0.0061,
+  "preco": 31.93,
+  "var": -0.0324,
+  "var5": -0.0203,
   "data": "2026-12-18"
  },
  {
@@ -194,9 +194,9 @@
   "nome": "Rede D Or",
   "setor": "Saúde",
   "peso": 0.01614,
-  "preco": 35.89,
-  "var": -0.0055,
-  "var5": -0.0031,
+  "preco": 36.15,
+  "var": 0.0017,
+  "var5": 0.0042,
   "data": "2026-12-18"
  },
  {
@@ -204,9 +204,9 @@
   "nome": "Ultrapar",
   "setor": "Petróleo e gás",
   "peso": 0.01496,
-  "preco": 31.95,
-  "var": -0.0056,
-  "var5": 0.0303,
+  "preco": 31.55,
+  "var": -0.0181,
+  "var5": 0.0174,
   "data": "2026-12-18"
  },
  {
@@ -214,9 +214,9 @@
   "nome": "Gerdau",
   "setor": "Materiais básicos",
   "peso": 0.01303,
-  "preco": 23.94,
-  "var": -0.0033,
-  "var5": -0.028,
+  "preco": 24.31,
+  "var": 0.0121,
+  "var5": -0.013,
   "data": "2026-12-18"
  },
  {
@@ -224,9 +224,9 @@
   "nome": "Suzano S.A.",
   "setor": "Materiais básicos",
   "peso": 0.01238,
-  "preco": 47.53,
-  "var": 0.0184,
-  "var5": -0.0558,
+  "preco": 47.5,
+  "var": 0.0178,
+  "var5": -0.0564,
   "data": "2026-12-18"
  },
  {
@@ -234,9 +234,9 @@
   "nome": "Localiza",
   "setor": "Diversos",
   "peso": 0.01217,
-  "preco": 28.49,
-  "var": -0.0028,
-  "var5": 0.049,
+  "preco": 28.52,
+  "var": -0.0018,
+  "var5": 0.0501,
   "data": "2026-12-18"
  },
  {
@@ -244,9 +244,9 @@
   "nome": "Telef Brasil",
   "setor": "Telecomunicações",
   "peso": 0.01087,
-  "preco": 35.26,
-  "var": 0.0,
-  "var5": 0.0161,
+  "preco": 35.3,
+  "var": 0.0011,
+  "var5": 0.0173,
   "data": "2026-12-18"
  },
  {
@@ -254,9 +254,9 @@
   "nome": "Copasa",
   "setor": "Utilidade pública",
   "peso": 0.01027,
-  "preco": 60.52,
-  "var": -0.0256,
-  "var5": -0.0046,
+  "preco": 59.05,
+  "var": -0.0493,
+  "var5": -0.0288,
   "data": "2026-12-18"
  },
  {
@@ -264,9 +264,9 @@
   "nome": "Rumo S.A.",
   "setor": "Bens industriais",
   "peso": 0.00958,
-  "preco": 15.52,
-  "var": -0.0058,
-  "var5": 0.0124,
+  "preco": 15.84,
+  "var": 0.0147,
+  "var5": 0.0333,
   "data": "2026-12-18"
  },
  {
@@ -274,9 +274,9 @@
   "nome": "Bbseguridade",
   "setor": "Financeiro",
   "peso": 0.00955,
-  "preco": 35.75,
-  "var": 0.0059,
-  "var5": 0.0168,
+  "preco": 35.85,
+  "var": 0.0087,
+  "var5": 0.0196,
   "data": "2026-12-18"
  },
  {
@@ -284,9 +284,9 @@
   "nome": "Raiadrogasil",
   "setor": "Saúde",
   "peso": 0.00947,
-  "preco": 16.31,
-  "var": -0.0133,
-  "var5": 0.0316,
+  "preco": 15.98,
+  "var": -0.0333,
+  "var5": 0.0108,
   "data": "2026-12-18"
  },
  {
@@ -294,9 +294,9 @@
   "nome": "Cemig",
   "setor": "Utilidade pública",
   "peso": 0.00893,
-  "preco": 11.19,
-  "var": -0.0036,
-  "var5": 0.0275,
+  "preco": 11.22,
+  "var": -0.0009,
+  "var5": 0.0303,
   "data": "2026-12-18"
  },
  {
@@ -304,9 +304,9 @@
   "nome": "Bradesco",
   "setor": "Financeiro",
   "peso": 0.00821,
-  "preco": 12.88,
-  "var": 0.0023,
-  "var5": 0.0222,
+  "preco": 12.91,
+  "var": 0.0047,
+  "var5": 0.0246,
   "data": "2026-12-18"
  },
  {
@@ -314,9 +314,9 @@
   "nome": "Energisa",
   "setor": "Utilidade pública",
   "peso": 0.007890000000000001,
-  "preco": 50.19,
-  "var": -0.0063,
-  "var5": 0.0237,
+  "preco": 50.13,
+  "var": -0.0075,
+  "var5": 0.0224,
   "data": "2026-12-18"
  },
  {
@@ -324,9 +324,9 @@
   "nome": "Tim",
   "setor": "Telecomunicações",
   "peso": 0.00728,
-  "preco": 21.52,
-  "var": 0.0019,
-  "var5": -0.0051,
+  "preco": 21.46,
+  "var": -0.0009,
+  "var5": -0.0079,
   "data": "2026-12-18"
  },
  {
@@ -334,9 +334,9 @@
   "nome": "Totvs",
   "setor": "Tecnologia",
   "peso": 0.00714,
-  "preco": 31.69,
-  "var": -0.0019,
-  "var5": 0.0216,
+  "preco": 31.56,
+  "var": -0.006,
+  "var5": 0.0174,
   "data": "2026-12-18"
  },
  {
@@ -344,9 +344,9 @@
   "nome": "Motiva Sa",
   "setor": "Bens industriais",
   "peso": 0.006840000000000001,
-  "preco": 15.67,
-  "var": 0.0006,
-  "var5": -0.0151,
+  "preco": 15.7,
+  "var": 0.0026,
+  "var5": -0.0132,
   "data": "2026-12-18"
  },
  {
@@ -354,9 +354,9 @@
   "nome": "Assai",
   "setor": "Consumo não cíclico",
   "peso": 0.00631,
-  "preco": 10.66,
-  "var": -0.012,
-  "var5": 0.08,
+  "preco": 10.99,
+  "var": 0.0185,
+  "var5": 0.1135,
   "data": "2026-12-18"
  },
  {
@@ -364,9 +364,9 @@
   "nome": "Marfrig",
   "setor": "Consumo não cíclico",
   "peso": 0.00601,
-  "preco": 18.7,
-  "var": -0.0016,
-  "var5": 0.0453,
+  "preco": 18.92,
+  "var": 0.0101,
+  "var5": 0.0576,
   "data": "2026-12-18"
  },
  {
@@ -374,9 +374,9 @@
   "nome": "Allos",
   "setor": "Financeiro",
   "peso": 0.00567,
-  "preco": 27.0,
-  "var": -0.0059,
-  "var5": 0.0052,
+  "preco": 27.17,
+  "var": 0.0004,
+  "var5": 0.0115,
   "data": "2026-12-18"
  },
  {
@@ -384,9 +384,9 @@
   "nome": "Isa Energia",
   "setor": "Utilidade pública",
   "peso": 0.00525,
-  "preco": 25.94,
-  "var": -0.0084,
-  "var5": 0.0066,
+  "preco": 25.92,
+  "var": -0.0092,
+  "var5": 0.0058,
   "data": "2026-12-18"
  },
  {
@@ -394,9 +394,9 @@
   "nome": "Engie Brasil",
   "setor": "Utilidade pública",
   "peso": 0.00501,
-  "preco": 25.74,
-  "var": -0.0096,
-  "var5": 0.0235,
+  "preco": 25.94,
+  "var": -0.0019,
+  "var5": 0.0314,
   "data": "2026-12-18"
  },
  {
@@ -404,9 +404,9 @@
   "nome": "Smart Fit",
   "setor": "Consumo cíclico",
   "peso": 0.00494,
-  "preco": 19.16,
-  "var": -0.0199,
-  "var5": -0.0031,
+  "preco": 19.1,
+  "var": -0.023,
+  "var5": -0.0062,
   "data": "2026-12-18"
  },
  {
@@ -414,9 +414,9 @@
   "nome": "Caixa Seguri",
   "setor": "Financeiro",
   "peso": 0.0049,
-  "preco": 18.76,
-  "var": 0.0027,
-  "var5": 0.0086,
+  "preco": 18.65,
+  "var": -0.0032,
+  "var5": 0.0027,
   "data": "2026-12-18"
  },
  {
@@ -424,9 +424,9 @@
   "nome": "Klabin S/A",
   "setor": "Materiais básicos",
   "peso": 0.00475,
-  "preco": 13.61,
-  "var": -0.0159,
-  "var5": -0.0388,
+  "preco": 13.73,
+  "var": -0.0072,
+  "var5": -0.0304,
   "data": "2026-12-18"
  },
  {
@@ -434,9 +434,9 @@
   "nome": "Fleury",
   "setor": "Saúde",
   "peso": 0.00419,
-  "preco": 21.78,
-  "var": 0.0083,
-  "var5": 0.0259,
+  "preco": 21.83,
+  "var": 0.0106,
+  "var5": 0.0283,
   "data": "2026-12-18"
  },
  {
@@ -444,9 +444,9 @@
   "nome": "Santander Br",
   "setor": "Financeiro",
   "peso": 0.0040100000000000005,
-  "preco": 25.99,
-  "var": 0.0054,
-  "var5": -0.0388,
+  "preco": 26.03,
+  "var": 0.007,
+  "var5": -0.0374,
   "data": "2026-12-18"
  },
  {
@@ -454,9 +454,9 @@
   "nome": "Multiplan",
   "setor": "Financeiro",
   "peso": 0.00392,
-  "preco": 27.61,
-  "var": -0.0118,
-  "var5": -0.0025,
+  "preco": 27.62,
+  "var": -0.0115,
+  "var5": -0.0022,
   "data": "2026-12-18"
  },
  {
@@ -464,9 +464,9 @@
   "nome": "Gerdau Met",
   "setor": "Materiais básicos",
   "peso": 0.00391,
-  "preco": 10.77,
-  "var": -0.0065,
-  "var5": -0.0358,
+  "preco": 10.94,
+  "var": 0.0092,
+  "var5": -0.0206,
   "data": "2026-12-18"
  },
  {
@@ -474,9 +474,9 @@
   "nome": "Lojas Renner",
   "setor": "Consumo cíclico",
   "peso": 0.0037199999999999998,
-  "preco": 9.01,
-  "var": 0.0297,
-  "var5": 0.0392,
+  "preco": 8.95,
+  "var": 0.0229,
+  "var5": 0.0323,
   "data": "2026-12-18"
  },
  {
@@ -484,9 +484,9 @@
   "nome": "Taesa",
   "setor": "Utilidade pública",
   "peso": 0.0037099999999999998,
-  "preco": 38.61,
-  "var": -0.0092,
-  "var5": 0.0029,
+  "preco": 38.35,
+  "var": -0.0159,
+  "var5": -0.0039,
   "data": "2026-12-18"
  },
  {
@@ -494,9 +494,9 @@
   "nome": "Cpfl Energia",
   "setor": "Utilidade pública",
   "peso": 0.0034799999999999996,
-  "preco": 42.19,
-  "var": -0.0082,
-  "var5": 0.0213,
+  "preco": 42.03,
+  "var": -0.012,
+  "var5": 0.0174,
   "data": "2026-12-18"
  },
  {
@@ -504,9 +504,9 @@
   "nome": "Csnmineracao",
   "setor": "Materiais básicos",
   "peso": 0.0034300000000000003,
-  "preco": 5.04,
-  "var": 0.006,
-  "var5": 0.0456,
+  "preco": 4.9,
+  "var": -0.022,
+  "var5": 0.0166,
   "data": "2026-12-18"
  },
  {
@@ -514,9 +514,9 @@
   "nome": "Porto Seguro",
   "setor": "Financeiro",
   "peso": 0.00318,
-  "preco": 40.39,
-  "var": -0.0091,
-  "var5": -0.0199,
+  "preco": 39.94,
+  "var": -0.0201,
+  "var5": -0.0308,
   "data": "2026-12-18"
  },
  {
@@ -524,9 +524,9 @@
   "nome": "Cosan",
   "setor": "Petróleo e gás",
   "peso": 0.00313,
-  "preco": 3.1,
-  "var": -0.0159,
-  "var5": -0.0159,
+  "preco": 3.21,
+  "var": 0.019,
+  "var5": 0.019,
   "data": "2026-12-18"
  },
  {
@@ -534,9 +534,9 @@
   "nome": "Hypera",
   "setor": "Saúde",
   "peso": 0.00294,
-  "preco": 22.65,
-  "var": -0.0053,
-  "var5": 0.008,
+  "preco": 22.73,
+  "var": -0.0018,
+  "var5": 0.0116,
   "data": "2026-12-18"
  },
  {
@@ -544,9 +544,9 @@
   "nome": "Cyrela Realt",
   "setor": "Consumo cíclico",
   "peso": 0.00229,
-  "preco": 20.12,
-  "var": -0.0195,
-  "var5": 0.0162,
+  "preco": 19.94,
+  "var": -0.0283,
+  "var5": 0.0071,
   "data": "2026-12-18"
  },
  {
@@ -554,9 +554,9 @@
   "nome": "Iguatemi S.A",
   "setor": "Financeiro",
   "peso": 0.00218,
-  "preco": 22.61,
-  "var": -0.0053,
-  "var5": 0.0022,
+  "preco": 22.74,
+  "var": 0.0004,
+  "var5": 0.008,
   "data": "2026-12-18"
  },
  {
@@ -564,9 +564,9 @@
   "nome": "Cury S/A",
   "setor": "Consumo cíclico",
   "peso": 0.00189,
-  "preco": 26.38,
-  "var": -0.0222,
-  "var5": 0.0865,
+  "preco": 26.52,
+  "var": -0.017,
+  "var5": 0.0923,
   "data": "2026-12-18"
  },
  {
@@ -574,9 +574,9 @@
   "nome": "Bradespar",
   "setor": "Materiais básicos",
   "peso": 0.00164,
-  "preco": 14.81,
-  "var": -0.01,
-  "var5": -0.0633,
+  "preco": 14.93,
+  "var": -0.002,
+  "var5": -0.0557,
   "data": "2026-12-18"
  },
  {
@@ -584,9 +584,9 @@
   "nome": "Auren",
   "setor": "Utilidade pública",
   "peso": 0.00164,
-  "preco": 11.78,
-  "var": -0.0051,
-  "var5": 0.0182,
+  "preco": 11.88,
+  "var": 0.0034,
+  "var5": 0.0268,
   "data": "2026-12-18"
  },
  {
@@ -594,9 +594,9 @@
   "nome": "Magaz Luiza",
   "setor": "Consumo cíclico",
   "peso": 0.00149,
-  "preco": 9.08,
-  "var": 0.0318,
-  "var5": 0.0682,
+  "preco": 8.95,
+  "var": 0.017,
+  "var5": 0.0529,
   "data": "2026-12-18"
  },
  {
@@ -604,9 +604,9 @@
   "nome": "Natura",
   "setor": "Consumo não cíclico",
   "peso": 0.00148,
-  "preco": 4.11,
-  "var": 0.0123,
-  "var5": -0.0375,
+  "preco": 4.23,
+  "var": 0.0419,
+  "var5": -0.0094,
   "data": "2026-12-18"
  },
  {
@@ -614,9 +614,9 @@
   "nome": "Cogna On",
   "setor": "Diversos",
   "peso": 0.00148,
-  "preco": 1.76,
-  "var": -0.0056,
-  "var5": 0.0292,
+  "preco": 1.74,
+  "var": -0.0169,
+  "var5": 0.0175,
   "data": "2026-12-18"
  },
  {
@@ -624,9 +624,9 @@
   "nome": "Direcional",
   "setor": "Consumo cíclico",
   "peso": 0.00136,
-  "preco": 9.49,
-  "var": -0.0094,
-  "var5": 0.0921,
+  "preco": 9.34,
+  "var": -0.0251,
+  "var5": 0.0748,
   "data": "2026-12-18"
  },
  {
@@ -634,9 +634,9 @@
   "nome": "Brava",
   "setor": "Petróleo e gás",
   "peso": 0.00127,
-  "preco": 10.45,
-  "var": -0.0057,
-  "var5": -0.0653,
+  "preco": 10.5,
+  "var": -0.001,
+  "var5": -0.0608,
   "data": "2026-12-18"
  },
  {
@@ -644,9 +644,9 @@
   "nome": "Yduqs Part",
   "setor": "Diversos",
   "peso": 0.0011,
-  "preco": 9.72,
-  "var": -0.1058,
-  "var5": -0.0182,
+  "preco": 9.81,
+  "var": -0.0975,
+  "var5": -0.0091,
   "data": "2026-12-18"
  },
  {
@@ -654,9 +654,9 @@
   "nome": "Usiminas",
   "setor": "Materiais básicos",
   "peso": 0.00104,
-  "preco": 4.5,
-  "var": -0.026,
-  "var5": -0.011,
+  "preco": 4.49,
+  "var": -0.0281,
+  "var5": -0.0132,
   "data": "2026-12-18"
  },
  {
@@ -674,9 +674,9 @@
   "nome": "Tenda",
   "setor": "Consumo cíclico",
   "peso": 0.0008799999999999999,
-  "preco": 16.13,
-  "var": -0.0545,
-  "var5": 0.1086,
+  "preco": 15.8,
+  "var": -0.0739,
+  "var5": 0.0859,
   "data": "2026-12-18"
  },
  {
@@ -684,9 +684,9 @@
   "nome": "Sid Nacional",
   "setor": "Materiais básicos",
   "peso": 0.0008500000000000001,
-  "preco": 2.66,
-  "var": -0.0075,
-  "var5": -0.0796,
+  "preco": 2.77,
+  "var": 0.0336,
+  "var5": -0.0415,
   "data": "2026-12-18"
  },
  {
@@ -694,9 +694,9 @@
   "nome": "Mrv",
   "setor": "Consumo cíclico",
   "peso": 0.00084,
-  "preco": 4.81,
-  "var": -0.0605,
-  "var5": -0.0678,
+  "preco": 4.77,
+  "var": -0.0684,
+  "var5": -0.0756,
   "data": "2026-12-18"
  },
  {
@@ -704,9 +704,9 @@
   "nome": "Azzas 2154",
   "setor": "Consumo cíclico",
   "peso": 0.00079,
-  "preco": 14.06,
-  "var": 0.0122,
-  "var5": 0.0315,
+  "preco": 13.9,
+  "var": 0.0007,
+  "var5": 0.0198,
   "data": "2026-12-18"
  },
  {
@@ -714,9 +714,9 @@
   "nome": "Vivara S.A.",
   "setor": "Consumo cíclico",
   "peso": 0.00078,
-  "preco": 14.26,
-  "var": -0.0131,
-  "var5": 0.0021,
+  "preco": 14.29,
+  "var": -0.0111,
+  "var5": 0.0042,
   "data": "2026-12-18"
  },
  {
@@ -724,9 +724,9 @@
   "nome": "Minerva",
   "setor": "Consumo não cíclico",
   "peso": 0.0007599999999999999,
-  "preco": 3.92,
-  "var": 0.0051,
-  "var5": 0.0509,
+  "preco": 3.91,
+  "var": 0.0026,
+  "var5": 0.0483,
   "data": "2026-12-18"
  },
  {
@@ -734,9 +734,9 @@
   "nome": "Cea Modas",
   "setor": "Consumo cíclico",
   "peso": 0.0006900000000000001,
-  "preco": 8.14,
-  "var": 0.0571,
-  "var5": 0.1151,
+  "preco": 7.84,
+  "var": 0.0182,
+  "var5": 0.074,
   "data": "2026-12-18"
  },
  {
@@ -744,9 +744,9 @@
   "nome": "Hapvida",
   "setor": "Saúde",
   "peso": 0.0006900000000000001,
-  "preco": 5.59,
-  "var": -0.0193,
-  "var5": -0.1581,
+  "preco": 5.63,
+  "var": -0.0123,
+  "var5": -0.1521,
   "data": "2026-12-18"
  },
  {
@@ -754,9 +754,9 @@
   "nome": "Vamos",
   "setor": "Diversos",
   "peso": 0.00061,
-  "preco": 2.68,
-  "var": 0.0037,
-  "var5": -0.0183,
+  "preco": 2.66,
+  "var": -0.0037,
+  "var5": -0.0256,
   "data": "2026-12-18"
  }
 ]
