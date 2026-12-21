@@ -12,8 +12,8 @@
   "nome": "It Now S&P 500",
   "grupo": "Carteira",
   "simbolo": "SPXI11.SA",
-  "ultimo": "2026-12-18",
-  "n": 498
+  "ultimo": "2026-12-17",
+  "n": 497
  },
  {
   "ativo": "ITUB4",
@@ -116,8 +116,8 @@
   "nome": "iShares S&P 500 (IVVB11)",
   "grupo": "Acompanhando",
   "simbolo": "IVVB11.SA",
-  "ultimo": "2026-12-18",
-  "n": 497
+  "ultimo": "2026-12-17",
+  "n": 496
  },
  {
   "ativo": "IBOV",
@@ -132,8 +132,8 @@
   "nome": "BOVA11 (ETF do Ibovespa)",
   "grupo": "Mercado",
   "simbolo": "BOVA11.SA",
-  "ultimo": "2026-12-18",
-  "n": 497
+  "ultimo": "2026-12-17",
+  "n": 496
  },
  {
   "ativo": "SPX",
@@ -148,7 +148,7 @@
   "nome": "Dólar comercial",
   "grupo": "Mercado",
   "simbolo": "BRL=X",
-  "ultimo": "2026-12-18",
-  "n": 518
+  "ultimo": "2026-12-21",
+  "n": 516
  }
 ]

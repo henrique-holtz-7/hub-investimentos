@@ -376,5 +376,12 @@
   "valor_bruto_acao": 0.107212,
   "data_com": "2026-09-18",
   "pagamento": null
+ },
+ {
+  "ativo": "WEGE3",
+  "tipo": "Provento",
+  "valor_bruto_acao": 0.087576,
+  "data_com": "2026-12-18",
+  "pagamento": null
  }
 ]
