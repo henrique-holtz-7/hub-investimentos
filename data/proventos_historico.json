@@ -140,6 +140,13 @@
   "pagamento": null
  },
  {
+  "ativo": "EMBJ3",
+  "tipo": "Provento",
+  "valor_bruto_acao": 0.148911,
+  "data_com": "2026-12-21",
+  "pagamento": null
+ },
+ {
   "ativo": "GGBR4",
   "tipo": "Dividendo",
   "valor_bruto_acao": 0.28,
@@ -319,6 +326,13 @@
   "tipo": "Provento",
   "valor_bruto_acao": 1.210359,
   "data_com": "2026-12-07",
+  "pagamento": null
+ },
+ {
+  "ativo": "PETR4",
+  "tipo": "Provento",
+  "valor_bruto_acao": 1.187328,
+  "data_com": "2026-12-21",
   "pagamento": null
  },
  {
