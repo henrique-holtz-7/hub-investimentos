@@ -1,16 +1,263 @@
 [
  {
+  "categoria": "Global",
+  "data": "2026-12-22",
+  "titulo": "Ibovespa fecha em queda contaminado por Wall Street",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Forbes Brasil",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOenhPdnF2a0NtWUlpVTVMbWZOVEJIVW1CQzBvRE00T01PZk1TUS1SY3VWeUtjNFlDRFJKUXVFcm5vN1UxMFpBdnlfUE5BVE96RWYwcXAteTkxMkFRbnpVWEJveWFKdm00RzZxT3FoR2RNOHZGaGlTem9FRXJJam5IVE9ybXItSklRYWN3aWtxNll3Zw?oc=5",
+  "auto": true,
+  "hora": "18:58"
+ },
+ {
+  "categoria": "Global",
+  "data": "2026-12-22",
+  "titulo": "Nasdaq cai 1% e Wall Street encerra sequência de quatro altas com pressão em chips",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "BPMoney",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnBuTC1pLVR5S3pGTENwMlduNkdLVVZ0N3Q0Rlh3NDVROVRoOENBMnkwUEtKY0wwTzZ5Yllxb244RlBYWVpxaXdtN3Y4U1hHQ25KVXBId2F3azBESkloYWJycG5XbnFYeTM0TGs0MUZZVVdmXy05VUdIRG1zcGZuSGFSdmhXNjRxYUt2T3lQTncxUUVEVnNVdGFlSTc3VnJVeUZSQg?oc=5",
+  "auto": true,
+  "hora": "18:50"
+ },
+ {
   "categoria": "Commodities",
   "data": "2026-12-22",
-  "titulo": "Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera",
-  "resumo": "Além do recuo do minério de ferro, a queda da maioria dos futuros de ações em Nova York recomenda cautela, enquanto o mercado doméstico segue atento às incertezas fiscais The post Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera appeared first ",
+  "titulo": "Petróleo fecha em alta devido a novos ataques no Oriente Médio",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "UOL Notícias",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMDJpUkNHXzZobVZ4dGtWX1k0LWZqVTZESVZMbGpEdmVDQnhRSWhtRWtKOGdLOU9nS2hRY2tSTGQ3NVdoRkNzbFY0YkdKUjlnQ2pGTk1ub0dSVXRsZGxrUWFyLTE0c2ozQzU5TDFHaWZzVXdrTjFBN2xtZld3RGkzTnZFU2t3UDUzQnE4dGlUT0NfZ19fWHJpM3MxczgyV0RGQ05sekY3Smlpc2FZN3B2al9ENjBOcVdpam1PSl9vMTdfZVRY?oc=5",
+  "auto": true,
+  "hora": "18:50"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2026-12-22",
+  "titulo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Money Times",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR2RjSmJQUXFybE1TNDJtVkJTTFlyZXNyX2w4STZXOEZwNWxnZUN6ODRCbnc4dmszdUtfcFkwYVdYT1oxT3l0aWo0NWpXOTBXM09NakJDUXE1MUF5VUF2WVlsaw?oc=5",
+  "auto": true,
+  "hora": "18:33"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2026-12-22",
+  "titulo": "BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
+  "resumo": "A cooperação busca fortalecer a atuação das duas instituições, respeitadas suas respectivas competências legais e regulatórias\", disse o BC The post BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos appeared first on InfoMoney .",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/",
+  "auto": true,
+  "hora": "18:30"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2026-12-22",
+  "titulo": "Ibovespa fecha com baixa, após quatro sessões de altas; dólar fica negativo",
+  "resumo": "Índices nos EUA terminam em baixa, após lei sobre exportações de chips de IA The post Ibovespa fecha com baixa, após quatro sessões de altas; dólar fica negativo appeared first on InfoMoney .",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
+  "auto": true,
+  "hora": "18:24"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2026-12-22",
+  "titulo": "Com nova preocupação fiscal, Tesouro fecha com prefixado a 13,81% e IPCA+ 2040 em 7,20%",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTjA0ZjUxYmU1OHhTRVpSOUpJd2xyQmlZUDgxeFhDRndTWjN5bFpJTTlVV0V1dTEtdkhiVDlpRVc2ZlpUZUFraGpRRTktOGI4T2xZMkpnb2xSQXNYaGdVYk9VNnNqMmtzSVdxY0pDNVpYdDRBaHJGMC1fSEM2UVFURWJBZVlMNFREWnVHeFR0eFZmUlYxdXR2cUZtcTRaOW9EQzgxQmoyZ21fZHRJSGo4V3N0X3hFTE9qUXVvbzQ3SThKTWtobHNhcExPR25RNmM0TnF0MWN0SlpqaU04dWZj0gHkAUFVX3lxTE9oM3pfOHRzSS1kbFZQcHpSbGh4LXJrS1BudTFpV2JGUHVrcl9wdnNIUHh5Q3pRVnBJeElCcDdyT2Vzcm41dF9KXy1ObDg1SFJKRHBLRzdlX2VBaFFUTHFSVXpTMTkyaDYycHJnSmtVVl8tbGpFN2p0U3A4c1hjNjFueFZjOHEwOXpPQU8wOS1hTDVhdUJNcGtPRWtQakxuQkp4bEdQRjFmUXFLTV81VDlqc2hwVkdYbHY4Qy1fUE56U0FIeGlQSFpsbTNDSTJKNFRHNE1jTHhvYzlTeGRTQ0tvQ1o4Nw?oc=5",
+  "auto": true,
+  "hora": "18:23"
+ },
+ {
+  "categoria": "Commodities",
+  "data": "2026-12-22",
+  "titulo": "Ibovespa cai 0,86%: os fatores que fizeram o índice cair após forte ânimo da véspera",
+  "resumo": "Além do recuo do minério de ferro, a queda da maioria dos mercados em Nova York recomenda cautela, enquanto o mercado doméstico segue atento às incertezas fiscais The post Ibovespa cai 0,86%: os fatores que fizeram o índice cair após forte ânimo da véspera appeared first on InfoM",
   "impacto": "",
   "ativos": "",
   "relevancia": "media",
   "fonte": "InfoMoney",
   "url": "https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/",
   "auto": true,
-  "hora": "13:20"
+  "hora": "18:19"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2026-12-22",
+  "titulo": "Dólar fecha estável, a R$ 5,65, com exterior e inflação nos EUA e no Brasil em foco",
+  "resumo": "Agentes aguardam dados de inflação dos Estados Unidos e do IPCA-15, que serão divulgados na quarta-feira The post Dólar fecha estável, a R$ 5,65, com exterior e inflação nos EUA e no Brasil em foco appeared first on InfoMoney .",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "InfoMoney",
+  "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/",
+  "auto": true,
+  "hora": "17:54"
+ },
+ {
+  "categoria": "Global",
+  "data": "2026-12-22",
+  "titulo": "Críticas a ‘Vingadores: Doutor Destino’ devem prejudicar Marvel, diz analista de Wall Street",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGxBTlFsT2I3RmoxYnNNQ1lSb2o5NmxoYTdmalByN0kxSHNHVHFGdm1ZZ1FuNVNubUpYQ1Fnd21kV0taLXo1Tzk5WlVUZmRkVU9EUVdfNm5wTENVclBSdlBYOTk2bV9kZW5RMWZacUdOZG0zU1dvTDdNcDNwME1MSzIxV21IMDFldkZYLXNkaUEzbzNHM3BOOElzQnd3NDFYUWRlSFNvbmY1TWswUnRMLVRuWXdFeWFtSmQtYm1IVVhPWk1uRnFwLXFWdFViRU9QeGRrODVXVU0?oc=5",
+  "auto": true,
+  "hora": "17:30"
+ },
+ {
+  "categoria": "Juros, bonds e crédito",
+  "data": "2026-12-22",
+  "titulo": "Juros futuros têm queda firme com chance de Samuel Pessôa integrar equipe de Trabuco | Finanças",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Valor Econômico",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeC1ydmdTQWVrU1VvNHVOQ0FZTjdsWmpLZXlSalA3emJidjdzS1NocjVJUlFWb045clZ6aGVseHVyRTBLbWVwWVhWNzlXY1RCbnYtaVBkdWwySVRqbzBETnBfT0c1RXdMaWl3b1VEMk1PaHkzRHdYZUF6dTJXVHAtcDZpdEdERU45M1NoYWZJeGViTm50Q2N4bVJSM3JxMzA5cnNxV3NvVE1HbzI3S2xQY09NR0lQX3R4dXJpeW4wR0ZoTnNyV05Qd0tucDR4NHN1dEVxX0d1eEJuUQ?oc=5",
+  "auto": true,
+  "hora": "17:25"
+ },
+ {
+  "categoria": "Juros, bonds e crédito",
+  "data": "2026-12-22",
+  "titulo": "Magazine Luiza aprova prorrogação do vencimento de debêntures para 2030",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "UOL Economia",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbHF0WDhoMXBEZVZ6OTVXQzJWMGU5bWwtRFF3NWFBeVJKWTF3cDhTaVRkVUZaQmVCWDc5YkpyRjNTakdKdE5GbUNMbTNXUUlUdW9ybGItaWF0bTZuaEt5ZUoxYlRrSkVoZ1JYMXV0bmZFZ190MnQ3ZjVqUkJrSmt3eFNsc241NDF6VkJKSVh6OTZDX1B0MmZiRUdWWjh4ZnlOOTViel81bWhSSjZwbWtidHlBRkUyZGF0OXA3aDltOTdsSTg3anAzYzlWOWs?oc=5",
+  "auto": true,
+  "hora": "17:25"
+ },
+ {
+  "categoria": "Juros, bonds e crédito",
+  "data": "2026-12-22",
+  "titulo": "Magalu adia R$ 2 bi em debêntures para 2029 e 2030",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "SpaceMoney",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjZsTFRXVDhYOVU0VkRUN05oNTlaV053Z1VwbEl1dEtwWXlOejJMeHZ3SEZ1S1M2QnB4WGthUGJ1Yk85cHg2eTdrZnVjdkRFZ3ZuV205NWJ3QWthbm9Fc2I2WmFPUnJ0NURGd05sXzh0R3d6amZfS0FkT0JzQVA1M3J2VzhOMlJ0RjRFUi05bjRTdkVrSnhsUG9vRVJReFE?oc=5",
+  "auto": true,
+  "hora": "17:13"
+ },
+ {
+  "categoria": "Meus ativos",
+  "data": "2026-12-22",
+  "titulo": "E se a Selic cair antes do previsto em 2027? Veja as 3 ações que o Itaú BBA recomenda",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "ITUB4",
+  "relevancia": "alta",
+  "fonte": "Valor Investe",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVjc1aXZrQWVxV0EwMjBhNTFtZGh0MGdtcWRTYlhlNmI0RzJLMEpSeTBNajU1WEwxU1lqUDNzUGtScFJhdTJmOFoxSEs2UXZYdW1FVFJsRlYxUUwxb0NhZkN1dUZhR1d4RmVMT3d4RUpQdlNyeGRXaEJHWnBSMEg5VG1PeVpyZVcwc1ZqclFKNldTTkZCUmNzY2c0Tm5nc0ROSFpyWG00UExRZXkxenF3WjlhZWJXNUlFRHV6VnBMUDMyUlhmeHJXTTB3NHJTakF1Z0l0eTVOczN0NngzLVZYUldQOFNESkcyaFBLZjd3WDFuNW1kVlhZ0gGGAkFVX3lxTE8yaDlSNjlQRW5Ka0tmSmpoWlV5Um02b2JyZVBJN0RBZTVXRUZzUkVZUkJWbERBZndoS19VMnlSN1ZGakVfb2dTVWcxa2pfZ2pHcjBJRlo0MlA1aVdOMllkdXdiYnJ6V2QxRkhPLXoyQkg1YnR2dElDclRJT1lyT010WHlXZm1FQUFxc0RJejFBWUVaN0pNVFRPNkZ1MmlvcHlhUXFKOWRDN3B5MUVxQWJ4d1RUN1JlNjBhRGw4UGJ4VnYxM1lEUEFsYXRIbTFmTGUwcHVpcFNPVnFaM0V2LXZ3SDlVMVYwWFFKb2VMaGZpZ3QyYTFUNHhxZWZvSUw1d3hvcHJQSHc?oc=5",
+  "auto": true,
+  "hora": "16:13"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2026-12-22",
+  "titulo": "Risco fiscal e taxa Selic lideram preocupações dos gestores de FIIs para 2027",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeG1rRFJOeXZybkJlbE1EekhXS1FjVEJ2eVRfU21pQ2FwbmpsNFVsdkdRLTc2cy13a3lwNDRvOGRiWFc3d3NoSEVqakJoRmtva0haUmR1RzNIS0JWejVtQVp3VGxJajI2cmJCUXFVYUtlQU9iMmNhM2RaeHdRbWNwSnV3aW1CUnlRQnFsQks1c3pnOExWeTFvclJJaWEybHRHVXJ1RTVlUWtYR3lKeXE1clJiYzB2eVBhNmg3NTk1S1VIVFJnN0UtdG9KcF9PV2NPV3ZjV1kySERwZjR2?oc=5",
+  "auto": true,
+  "hora": "15:43"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2026-12-22",
+  "titulo": "Gestores de FIIs apontam risco fiscal e Selic como principais preocupações para 2027",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcVg2TWxXbVFBRjNoZlpucko3cmFMcEUzdzZFRUNOZGR5ZVA1M3o4cE5EQ0xVM3lXR0E0TlVKMW9sa3hYZXNhRmJQWThHRlJpTmxCdUN2M2RGOHZHMHVDRUxxSlR5andnOEEwUEpZWW4wUG90YW5NWUltMVFFU1BMUTd0SFNPR0JjRF9FR0NDY0NKREozTGdCLXdFb1ZlUFg0NE9Lam51akVHWi1qQVkzdDdjVmE5WjZ2eGpUVkFPZzl6UWFvZzljY1djT0h2OEZpRXfSAdcBQVVfeXFMUE9YNjViYW5paUpJLTN1RTU0ZDdUSlNxZW1ITGswR3Iwbng3UThKSklEdWZZTTFsTTlnVG1MdXdDVEkxcElNVmwwVkRTYVdoTDg4ZTdrTnBMdnVkQzZoVG5GRHpLWGFocUlEMUdFbzVaOG5VYS1BTDJDVDdMd1BOUC1PNFloWTRMVE0yZko0dkZTN243WnJlbUZ5aEZabWJoY1JQMVFFWExvcHNhenF4UXRCb2lrYzJySXBHWGtDNWFLLVEtd1lFSXRFZHZHQlN5d2FkdGltWm8?oc=5",
+  "auto": true,
+  "hora": "15:38"
+ },
+ {
+  "categoria": "Commodities",
+  "data": "2026-12-22",
+  "titulo": "China já tem mais poder sobre o preço do petróleo que a Opep, diz Bremmer",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "VEJA",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGNpRWZqYktMSkFTNTdJSUQtakxYNEVNcmRuQTVhUzFvRmxibFFNWHhoQnpPR3FqSC1ueGxLTkQxbGg2WnRrdUQ1TF9WTmdGeXZVYXk3WEhGOUw2cmZRb0U2b2FzSXhNLUxJYjdPbUMzZmQ5a0ZHV2F0enZwTE1NWFdzekF3TVBYSl93TjVjOGx4MGhPWkpoa0ZPMC1Xd2dkRGJpS1A5dURQQm1L?oc=5",
+  "auto": true,
+  "hora": "15:00"
+ },
+ {
+  "categoria": "Global",
+  "data": "2026-12-22",
+  "titulo": "Bolsas da Europa ignoram mau humor de Wall Street e fecham em alta",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Money Times",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BaFdfSThucmNQNmRtR29GZnROS0JiaEVwYkFKb3poYnhDcDFOMmJXdlpxUUNBbFZCZlh5ZVhWcFNaUUh3VF83YUdnMzRlS3NicUJYSUxSNmR5TVZNNktyNQ?oc=5",
+  "auto": true,
+  "hora": "14:29"
+ },
+ {
+  "categoria": "Juros, bonds e crédito",
+  "data": "2026-12-22",
+  "titulo": "Be8 fará emissão de debêntures para captar R$ 330 milhões",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Globo Rural",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZzBRbFJsNkJaS1NuV2cwODJyQ0FsOUx4SFdTMjhTT0ZjckJvUU04aVJvb1JkaGpVbWNQRE1aSmZDM25ZUFlKNUpxY201WmhmeFhfb3RGa3lON3Y4LVk3UnQ4M1hEX0taY2NaZ1RDWi1oSTVmSTVlMW84STdQS1N1d2FFNDliUFVST1F1NjFJbnhMaFZnSnRJLTJDOHhBRk16S2lRcGQ4ZkIteHBoaUhMeFRUUlRSc1XSAcYBQVVfeXFMTURmY1pFZ3dQdXBoSnVfSWNDbEExYTItcWxoU1lTNFpxVUdicGVfdjRMaXM4R2k0QmxzWFVzZEtGQ2F2T1NIdjZibjZDSHBsSVhoYVNUWEM0cHFIOHAtaXl0SmJCZUFWWGJQZnF4aEE5d2lnUEtycWxSTERoSEcxbDNiRWVUcmxrN1NnRUdoaERLaGltMGRLN09ETExHejZPVnVNMF9MZzVFNzAwUnBMdlp3QmNsZGx5OHhCOFpRQkNva1FmOFFn?oc=5",
+  "auto": true,
+  "hora": "14:09"
+ },
+ {
+  "categoria": "Global",
+  "data": "2026-12-22",
+  "titulo": "Wall Street recua com restrições a exportações de chips abalando setor de IA",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "InfoMoney",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDZhNnp4YTljdjA4U190Rjlkemx6Xy1ZZnYweXBobTlzZDFQTmxjUGVpV3pSTGVSTWM0QUc0dzNZMFJHVk9NVS1YUHltdTk3X21yUGNGT25nOGNVc0VDX1pnRVljbGJtdzliNFJCbDM4eV8xOTFZbzVtY3VDUnRoQU9vVXRRcG9tRTVwTmh2YXdpZlhxZ040ek1IaHNTQTc0b2xlRnkzQ1dFSHNpamlXYWJrcV9JUdIBuwFBVV95cUxPU2dkb0lnb1ZaOWRVc1B3YUFLSWpwU0ZybDhYZDZTdTkyNHlrQ2JnaFJXbTc4Njg3X21xcWNkOTRZcTRNcnZpbFlXNE0wcEE0N2VBZ201b3VGNnhsa2ZwdGpfb3dqSXZVUVp3MUJ6WFRCVDUzRk9tY0ZRdEw4UHllNjRUTUhTOVhCZUJjU1pCMkNQTU44VExITkQzVnBqbmRCVGp6ZnVRcWU0MDJ5VDZmMXFhQ2RzZkpBa3dj?oc=5",
+  "auto": true,
+  "hora": "13:35"
  },
  {
   "categoria": "Meus ativos",
@@ -130,6 +377,19 @@
   "hora": "11:35"
  },
  {
+  "categoria": "Juros, bonds e crédito",
+  "data": "2026-12-22",
+  "titulo": "Tesouro Direto hoje: títulos de longo prazo pagam mais em meio a nova preocupação fiscal",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMTJaRXdJOU9sSzlRU2pEWUlNdngwSElrMXlWeGw3WXh0MkF5eFhpemdnWHRUMkVwZ0F5SUY4azRTd0dJWno4VXA3OEVJZ256V1l4dkNlbGlkUTJ0ZDVMOEtRTm9tXzhudUFFTGJHbF9HaUpCVHFsUjBxODBLdjQ3R0NJVWtudGFpTDF1b1lTRVczYnVhZThmTjFaWUREbUtHM0VrbDlTaHNrR2xreUx4NnNOWVoydlpKLW1GdV9lZThrdkJvX3QxbnNFeUYzVm5mdGg1ZU5rVGNYd3JWWVRqRms0dDJUeVNYUWc?oc=5",
+  "auto": true,
+  "hora": "11:10"
+ },
+ {
   "categoria": "Meus ativos",
   "data": "2026-12-22",
   "titulo": "Ibovespa recua em dia de ajustes e pressão de Vale",
@@ -141,19 +401,6 @@
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEdnSEJyTk9aQl9VQ2NaUDFzQ1M0V283bjFXd0lCa1BVYXoyclR0dDJnZ21VQjdXN0phY1V1TTZEX0lzZ1E5d19RWnVmNGhmUDJ6bnJVTGNSVjByVURLbzI5YWl1TXV3bDdvdGFjZWcyRVZEdl9IdkRtaFVFNE5xVTRERlB0N29nUndzdlQ0ZjJmS2PSAZgBQVVfeXFMTjZ6a19vNmVSWmRaZElKSE0wMEx3ZFVXd3M5R2cwTV9qbG52V3R6UTYzVG9BODJfUFd4Y3dGOUJjYmpLTGZURkNEWXJBWnBTdHJkMzNXTFplT24tYTlQQjhPbGRTRUlkYXZ4NElnemkwUllzczhHaTEwbDJTdmEtd0ZnWXdOS0tMUklfNFhFT0s5Vm1mU3BQWkQ?oc=5",
   "auto": true,
   "hora": "11:09"
- },
- {
-  "categoria": "Juros, bonds e crédito",
-  "data": "2026-12-22",
-  "titulo": "Tesouro Direto hoje: títulos de longo prazo pagam mais em meio a nova preocupação fiscal",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Estadão",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTjA0ZjUxYmU1OHhTRVpSOUpJd2xyQmlZUDgxeFhDRndTWjN5bFpJTTlVV0V1dTEtdkhiVDlpRVc2ZlpUZUFraGpRRTktOGI4T2xZMkpnb2xSQXNYaGdVYk9VNnNqMmtzSVdxY0pDNVpYdDRBaHJGMC1fSEM2UVFURWJBZVlMNFREWnVHeFR0eFZmUlYxdXR2cUZtcTRaOW9EQzgxQmoyZ21fZHRJSGo4V3N0X3hFTE9qUXVvbzQ3SThKTWtobHNhcExPR25RNmM0TnF0MWN0SlpqaU04dWZj0gHkAUFVX3lxTE9oM3pfOHRzSS1kbFZQcHpSbGh4LXJrS1BudTFpV2JGUHVrcl9wdnNIUHh5Q3pRVnBJeElCcDdyT2Vzcm41dF9KXy1ObDg1SFJKRHBLRzdlX2VBaFFUTHFSVXpTMTkyaDYycHJnSmtVVl8tbGpFN2p0U3A4c1hjNjFueFZjOHEwOXpPQU8wOS1hTDVhdUJNcGtPRWtQakxuQkp4bEdQRjFmUXFLTV81VDlqc2hwVkdYbHY4Qy1fUE56U0FIeGlQSFpsbTNDSTJKNFRHNE1jTHhvYzlTeGRTQ0tvQ1o4Nw?oc=5",
-  "auto": true,
-  "hora": "11:04"
  },
  {
   "categoria": "Macro Brasil",
@@ -178,6 +425,19 @@
   "relevancia": "media",
   "fonte": "Metrópoles",
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1obDBEN0plbXN3QWFvb3JzOENSb29WRUhMemh1d3FRVE1MQjZYNnVoY0lZcHhScUk4aXF4MjZBY2ZXZGZZZHlJSEp2QXBnMDRBS25LVWJISzRUTjh2ZE9rSGdJNA?oc=5",
+  "auto": true,
+  "hora": "10:57"
+ },
+ {
+  "categoria": "Meus ativos",
+  "data": "2026-12-22",
+  "titulo": "Ibovespa hoje fecha em baixa de 0,86%, aos 165,9 mil pontos, com Vale e bancos sob pressão",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "VALE3",
+  "relevancia": "alta",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS3RBQVdjamN5UHE0RGhORTJxU0JvY2Vsa3E4VVliX19MYllmbXF5dERjWFIxV1llSkVPdWlTb0hjOEt5Nm1UZW9lQnRGQkhXc3pYU01TTGctX3Vkc243NmJRd0gxendFSS1kOFZfWXg5ZlIxeEhKcGxPVFlSNE9nSmRtQkExNjBEcEt2N2RYQmM5MFBVVi1nbFZZU1pzVVU4REpqYzNSVXBnVUhzSHB2TWtzWG1XMDV3V0xucDZJLW9MSGE2Tk9SV3dfOElwaXhaZl9xSGZscFM0QmNlVTlsZmU1TkdqQdIB6wFBVV95cUxOMEdfV2c1enUwNTB3d2hreGhwUDhfb2w1VF9fY3A1RWY4YWVOTUVNSTV5eWFCakVqeVB4aURtRzhCNUhBRGhXdnV3dU8tTEtyQnZuOE1YcG42N1FBTWpUdTY0N0lHYTBVRFdxbG5Wb1Jfb0RSY2dBUnFCYXV1MnVzRGRjOHpaRUpnbC00NGhyVHpITzF0LVRLMTVKQnJtOGp3bkJuLTdsSG9NbHNUenlZdE5zR0ZWRW9PYnNFbFFWMVF3TDVxWjdXWmlhWWpoOU02b3BSWWlxZTlkWVE4NnFGa0JYZU93VXNqYmNJ?oc=5",
   "auto": true,
   "hora": "10:57"
  },
@@ -221,19 +481,6 @@
   "hora": "10:11"
  },
  {
-  "categoria": "Macro Brasil",
-  "data": "2026-12-22",
-  "titulo": "Dólar hoje sobe a R$ 5,667 antes do IPCA-15 e do PCE",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "ISTOÉ DINHEIRO",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVelBWMFNzWXN5QkNybU1ySEJUdlNmcl9PaTNwektvd0JGZmRtUWtpb2cyN1JWQnk4amRlWFJMcGhfVk45RDQ3LTg0MWZFMnR1dVZBUm5fM2tCUGVoUEhpaTl0YjhwX0NGdjluWDM5dw?oc=5",
-  "auto": true,
-  "hora": "09:56"
- },
- {
   "categoria": "Meus ativos",
   "data": "2026-12-22",
   "titulo": "Day trade: Compre BTG Pactual (BPAC11) e venda Banco do Brasil (BBAS3) para ganhar até 1,4% hoje (22), segundo a Ágora",
@@ -245,19 +492,6 @@
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLVBTZDRNUy1kMERPMmNaMS1oUGZlOEk0UWNKNzBvR2g2b1k3MDVJZi1teGFRa1g5TEwwMGEyWFRINF9oenAzTG93VC1sXzJjMVFDd1dkZEEyeC14OHpGUUUxUDhNWjBhdDFXQUNEbU12bzFNZHJteXp5ZktpeWdHWHkyOWwwbzg5OXdycC0xNVVMRUp2UDB1aERFYVFTTVM0VHZPcjZuRHlkOFNETFhOeGxXSGU1UUZHaGFhbHdHWmxsV1VjSFYwMGkxajU1b3lKenZldzFB?oc=5",
   "auto": true,
   "hora": "09:47"
- },
- {
-  "categoria": "Macro Brasil",
-  "data": "2026-12-22",
-  "titulo": "Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Exame",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTExd01XOHFFUTEzMV9RbmlKYzZ2UzRTbndMVW9XQkI1cm1USzZvMkpyY2ZGdXpuWG5zYTliaEk5bVpNRGZTbmdlT1BNVlVFTnlNWWdSRWg2REtnWWNyZ0RpUWlweXBQQ0Vhd2c5RlNMSEhtUVl0ZnpYQWZiQjZEZHNSdEU5VS1zYVc5aWNaa3dvQVpIclpybnN4LVdocUhWSmxBcFJPV2JyeDdXZE02NFdQdXN1UXhaNnRpU1paWVJlc0JZMzlTVw?oc=5",
-  "auto": true,
-  "hora": "09:39"
  },
  {
   "categoria": "Global",
@@ -338,19 +572,6 @@
   "hora": "07:04"
  },
  {
-  "categoria": "Macro Brasil",
-  "data": "2026-12-22",
-  "titulo": "Economia brasileira não vai muito longe em 2027: veja as projeções para PIB, inflação, Selic e dólar no ano que vem",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Seu Dinheiro",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMjcwTmI5aWNsOTVKYk0ta0VRbWstWEVMNHVIWnU2U2RZTVdVZ1VPUHZwQXhWLTBCVldfbURPSXluMjJJVnBEWjVueWVpbmFoTHQwM0sya0JYWFVGMV9WQlRBSGNGSG5KcElUMGhMeFdaQ1JfMy1YY0tNYmViTGxMZE1jb1NUb2g2QnlRaW9vZ1RiX2kyUno0TVhmZU01bzRMeEhENzlHQzVhWTBlYTljUkFDbXFvZkpfd3NieGRsM2JzQ0Jjei1RN1RfR0lHc0lrV0VkVkFtd1VjSzNDUW9zREZMcUFraVVhTmdlTUVCcHZNdw?oc=5",
-  "auto": true,
-  "hora": "06:30"
- },
- {
   "categoria": "M&A",
   "data": "2026-12-22",
   "titulo": "SAP negocia aquisição da empresa de planejamento com IA Pigment",
@@ -364,17 +585,17 @@
   "hora": "05:20"
  },
  {
-  "categoria": "Global",
+  "categoria": "Juros, bonds e crédito",
   "data": "2026-12-22",
-  "titulo": "Dow Jones hoje: futuros do Nasdaq e do S&P 500 caem e sinalizam pausa em recuperação",
+  "titulo": "Debêntures isentas pagam até IPCA+8,4% após onda de resgates",
   "resumo": "",
   "impacto": "",
   "ativos": "",
   "relevancia": "media",
-  "fonte": "Estadão",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGE2ZkNZeEVnVTMza05iZXowV0JqLUxxZjVTalNqaGpiMmFzcTJNS1JKSGhQSHBvSUpTVFR6cGJGbWZzallzRUZKRVhOM25HdWc5M1l2ZW1paGV2bXRuaTBzT1JlV1JJY3J6dUpDWlljdTlPcmxOdlJzaWVGYjFmU3pBNDFBRmJvVFE5ZFNFTi1hOFhtTXJhT2JyajF2QVhEUTE1WTR5WkR0UEp3OFFCZWlVek9sQkRDdDI5RkViRWl1N2hESUZ1N2ZnWnNMR0Jac3dxRTY2VnVvVGJhQ0lzT2pRRQ?oc=5",
+  "fonte": "InfoMoney",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVkRqNG5pV2t4ZWhNSnlEVnlYNk1YVWxRWUtpZXVQQ2VFMjc5VEpEZVlFcjFGR2RMWk5lbkpRZVc1elVCb1p2MUZUSXVheVp6bjdHYmFsYTBSUXZFNGNOYWUzOElQenhpRjFzWmx0cHlNbVNrbHFzaWpFaFRvdU16VHVMeUZDdEdWYUJNUHl1dm81cEEyaUNTQUF2SFgtaV8yZmVR0gGoAUFVX3lxTFBtNU5yT2FLcW5OQ3NxNzJWZHhHUUZabkl1YlRXSjFJRFdMTmhUNmhSYUJLd3VHbTl1SW5uZ1RrLVdsenpBRml6bnZtSkpTVlBVbklIblV5WkxqUlBpUnpFd0tpYkFCSVd5bk03UnpBVmFReUVZZEk0OUVmMm85NW1UQ1RCbUVkejlvMmd0MU5Wd3RKOS0yc3g4aXo5R0lfN3d5UXhxbnFjdw?oc=5",
   "auto": true,
-  "hora": "05:02"
+  "hora": "05:00"
  },
  {
   "categoria": "Juros, bonds e crédito",
@@ -403,32 +624,6 @@
   "hora": "01:31"
  },
  {
-  "categoria": "Macro Brasil",
-  "data": "2026-12-21",
-  "titulo": "Ibovespa sobe 1,41% com otimismo no exterior; CSN dispara mais de 10%",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Suno - Investimentos Inteligentes",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjQ2VjBFZEFqaGhpakN6SVJhd2ZGVnJjaDljeEYxMjdMZHdTZ0ZSYUhjZDVNTHJnazdNSVBCeENqdWNCVk5jUGNVZWoyWEE5cWdNZng3aGNRNTgwZk1Kd1h0ZTl5YVh4RjU3YUpJQkh1QjdqMFdKS2F2cDVpM1NSYlBwWjZVNWpP0gGOAUFVX3lxTE1mcDhPOVFka0ZJd3h6VWFLRXJqRURXdEdSbVJqZXY4QVppek4wLVd0cEVVNVE5U25mMVRqbWtzdUVnS1A1NEtfQi1pekU3WU84SDU2NW0yMnBVdmFOZ3BpWmdOREZXem9NWkliQ2txallabXRIcHlrdG0zWUFjTktmaHVOdWZtcnV2M05JSHc?oc=5",
-  "auto": true,
-  "hora": "19:41"
- },
- {
-  "categoria": "Macro Brasil",
-  "data": "2026-12-21",
-  "titulo": "Juro de quase 14% e IPCA + 7,46% seguem na prateleira do Tesouro; veja as taxas de hoje",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Estadão",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNUpacUJndzZIUEZVWGNFaUJpN2ZvWDRiWHM1YWl2NzlMR3FCcFVpLTU0LXdtMkFNeFNBbi00N0xUS2cwZ3lLaGdhWmRkaUQ5Zks0V2owRERIUi1KZ3RLRlA0SzRHXzBabTNBRnpiU1pWelF4aHFFQ3NBUEd5bkpRRWdWTV9XREhJTU5jMDIxSzJHT2NaOFRmWnpvVVY0UGh6UUl6MnhNY25UbWFDMGhicTdsWU9Jczlsa1JJbkVJRTZCTEtWTGNvUjVkdTFIYjVrSzhUQmo1ONIB3AFBVV95cUxQY013ZTd1NVFQa003bzB5bnJiakYzOU90VDVybW1YRWRKUWxxX05INzVWVkl2WThLdzhxTmJaTE1GUTNIcUd4QjhGelplSGVtM3hiNy1wT2NwMzdYLTdDeGZvUzJrRnBfT3h4SHlMNzdTbDVMRVN2dkFFN05rSldQSUowLXNSQjdaeG5DbGpDZ3BaUHZDVHJYTTVfREZDSGlEbDR0UDUtelRSY2FBTi0xajN3UkFSOE8yeTMyalZlRnVjWnVIYjl6RTZsQXFJcTV4M0xLTjllaXhQX0Jf?oc=5",
-  "auto": true,
-  "hora": "19:07"
- },
- {
   "categoria": "Meus ativos",
   "data": "2026-12-21",
   "titulo": "IBOV sobe 1,41% com dobradinha lucrativa de Petrobras (PETR4) e Vale (VALE3)",
@@ -440,58 +635,6 @@
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTNBckxzNjBFVlVzZzVMdk1HSlBLbFRXSFNvSXVpOHhZZTJqM2VfZkFsOVV4ZXlSRUVzbUY3SnBLQVBLTjRPNHBFcDgwai1vRVppaUU0ckJzT0twcTJFOGVHaFRSU2xSMXZjakVkaW00M0FoTjhBdWUxS3dQUzR5OVdzYm5rV0gwRzZqVVB1Y0ZuUG9HTHJteXB5X2xCcVlEMUFsS0pvNW14MUpYSjdnUlJsS2NhSWvSAbwBQVVfeXFMUFJEQmhFQzNORTNJR09iZ0R5UXhhdm9IeHBJMThSWkFRaGt2X0R3WU9oVXkyTEttcXFOOS1hOVh3cmltUVczbmI4RkQwdTdYdllJblZOVklSQTQ1RjZndU53eDRuQWNxbVlzc09peUJMZkhVbFdmTEE4N0pCZlpsWDFSMWs3WVdLdHVqeGZUMVZ3bU5tM3ZwekJERWpFT1UySmxndGRKM3h1ZEVQclF1dUtHdFRBRlUxdU14RTE?oc=5",
   "auto": true,
   "hora": "19:06"
- },
- {
-  "categoria": "Macro Brasil",
-  "data": "2026-12-21",
-  "titulo": "CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira",
-  "resumo": "Segundo agência, empresa está em negociações com bancos para obter um adiantamento dos recursos provenientes da venda da cimenteira do grupo The post CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira appeared first on InfoMoney .",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "InfoMoney",
-  "url": "https://www.infomoney.com.br/mercados/csn-csna3-acoes-saltam-mais-de-10-e-lideram-alta-do-ibovespa-nesta-segunda-feira/",
-  "auto": true,
-  "hora": "18:56"
- },
- {
-  "categoria": "Macro Brasil",
-  "data": "2026-12-21",
-  "titulo": "Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores?",
-  "resumo": "Ibovespa foi influenciado principalmente pelo ambiente externo, com as bolsas subindo nos Estados Unidos, embora com liquidez reduzida na semana do Natal The post Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores? appeared first on InfoMoney .",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "InfoMoney",
-  "url": "https://www.infomoney.com.br/mercados/ibovespa-o-que-explica-inicio-positivo-da-semana-mais-curta-na-bolsa-brasileira/",
-  "auto": true,
-  "hora": "18:39"
- },
- {
-  "categoria": "Global",
-  "data": "2026-12-21",
-  "titulo": "Wall Street tem alta pelo 3º dia consecutivo com apoio do setor de tecnologia",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Money Times",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tWDQzZGEwVXZnTC13cFVTZEdUVnFScTVuT2l4cllWVjFrdElOMmhYN1RQRTVCMDN5QzhoM0VvR1JRVktkY3hEWk1hSEVUaldpUDdKcDNPcFFUU2JzNng1bXRKbXByWnc?oc=5",
-  "auto": true,
-  "hora": "18:03"
- },
- {
-  "categoria": "Global",
-  "data": "2026-12-21",
-  "titulo": "Wall Street fecha em alta pelo quarto dia seguido com impulso de Alphabet e Meta",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "UOL Economia",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVRRZ0xwcUY5cjBoZWFwaEUzLVVtcXh1bjlSa0wyU2lFelJFX2tLMXFYY0tYZlNRR2JuUnB2cFVwYWtqM3NpbTFlaUU0UW0xMXVkbDVrdnBPTHBLMjZQVHg2NFBxRUxPSzdFdThGN04tbTRfUnh6c29vck5YOGhUZ3lyc2I4UHpaZHF0SDdVRC1MNUFJMnJvV2llSk1JVnN0aGJycU5WNjZKRy1VRHhGYnVYcUVEWGhRaEFCWGRWdS1NbFI2Q2FQSkN2QlpQQWNULXVNbTNDQkJSTHk3?oc=5",
-  "auto": true,
-  "hora": "17:59"
  },
  {
   "categoria": "Juros, bonds e crédito",
@@ -507,17 +650,17 @@
   "hora": "17:53"
  },
  {
-  "categoria": "Global",
+  "categoria": "Commodities",
   "data": "2026-12-21",
-  "titulo": "Ouro recua pressionado pelo avanço nos juros dos Treasuries e dólar forte",
+  "titulo": "Petróleo sobe com ataques a petroleiros no Oriente Médio em foco",
   "resumo": "",
   "impacto": "",
   "ativos": "",
   "relevancia": "media",
   "fonte": "Valor Econômico",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0tuOXJKVV9scVQ5ZjNGeUQxRjdZVkQ3b21aRGV4VWJwTEFsUUlhai0yQTZOSE02NC0wdTdQODgwM19rNnVzVVBjUDZGTkVfZGkzV24yQ0FGVEN6YWYyc0FmS1U3cFZSSENDdWlXUmFGb0FtcjNVVTV2VzJJNmkwVVVXYjZMNEZtRTUyVXNvWDY2RVpNSUJweWREenFVa2JtRjI5Y1ZFQlpHNFZjOERfaFJqWl9NRXhldzNFbGhIS0s0OW1vSDY0VTdDc9IB2gFBVV95cUxPYjl5MS1mRl9NTk9QOVZ6SEhsX0FzcDFGYkQta0Q4Y1VlYU9wekRhQ1RObFFtcFVXR200LXVPZ3pwQjlFRnlJUE8xaFkzX1RCS0VpZ09Gbk5xTXBlUkZ5S1JqeUNucDJLMW5Yd3FrTUswVkdoOUUxWlYxc1VvNHd0cjJtTzFYZ3M1eGdkR1JqdVprMmtBQ0lMTUM2bElvTWlESGNDOXJUdkNnbjNfWHhiTlpEV2RmU1NNLWQ1UzdxQTJiMnZxUWl4M3Q2ZWFkSDlVT2Jzb04xZC1PZw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ0d5Zzg5ekMxdlZBeHl6OEJZUGxtRnBESWpQdXE5dm1sRHdwUnhUbTNTUjBqMjhoelNaUzZQaE5nWlQwNWE2TE9udTJpdDhha2R0NWZPUnpuUTRuc2M4Q3gxUXhkWW5XVVZQZUdHTlJDNnFWS2ZtSjR1X0tvMUZmOHdvaHNuVjhkRXRGUUNvWTVyUnVXeGF5dmxzM1o2RjJBcFo3UGhqdmRWZnhvRHRPOHluSXdWeEhFa1hncWVINNIBzgFBVV95cUxOT2Fnc0szX1gzVUJvUUNxZUxwQVNhMkhJU1dFX1pHaVNIekxPTWlCd0ZMY1dGQWxLZ2NndFpfSHdzaTFIdWpJZkcwdnRac29wTWEzT1h0U0F2RTdTZjRTRkUtVWMtSzlmZ0ZkRnloQ09jNjhwNU15REVEejFoekRjel8yb0NpQUc0RmdMNlU0b3VEN2xrQXFwcXY5N0NfTFVnWHBpRW9XSDhQcE0zbGNlUWE5V1AtWHlYd1h6bi1JWUF3aGRuZXpSTzZmdHU1QQ?oc=5",
   "auto": true,
-  "hora": "16:01"
+  "hora": "17:42"
  },
  {
   "categoria": "Juros, bonds e crédito",
@@ -559,32 +702,6 @@
   "hora": "13:45"
  },
  {
-  "categoria": "Meus ativos",
-  "data": "2026-12-21",
-  "titulo": "Ações do BB caem mais de 28% em 2026 em meio à pressão sobre gestão de Tarciana Medeiros",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "BBAS3",
-  "relevancia": "alta",
-  "fonte": "CNN Brasil",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ3VYWDVhSTlLU2RCazVPbmxvTHNmaEFVR242ZXIxeTQzaS1ObExFblA1elVxQ0Y5SnRCQ1A3YXpTem11QWlNV2NheEZINW9VNWpCRjdZN01uTmZDN244aHdudWtTOXdMamRUZ1llSVZzRFA2bGFsVkIzeC1RM21SdHdqOTRfczlGMXFDSDhCdWYxXy1vbnA5VmQwMlNjSm9NX2VyQVo1Q2Zzc2FqN21zV0lfUTlhdzVhZ19UeG9qRkl2WGo4STlIVDNPS0VjU2FCVWxKNlkzbDk?oc=5",
-  "auto": true,
-  "hora": "13:42"
- },
- {
-  "categoria": "Global",
-  "data": "2026-12-21",
-  "titulo": "Wall Street sobe pela quarta sessão consecutiva com ganhos de megacaps",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "CNN Brasil",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQWxab0lVZ0pucGFicnRxQ2ZSeE9UZ3JDU2Y4TTNLaHpZQ3psUmRhWEdkbTlNdEZIeEVsc2V3dVh5TnM0dzlVbUs3d0ZsUDkxdWlaWkVYSFp0cExITUc1eWF2N2dZSTd4aG9jZGUtbUNGSk1xT0xYWFkyQXctc3lGRUltRXc4bmFKanN0NG9qNlE5YnZUdDgxYXFR?oc=5",
-  "auto": true,
-  "hora": "13:12"
- },
- {
   "categoria": "Commodities",
   "data": "2026-12-21",
   "titulo": "PRIO (PRIO3): XP mantém compra e vê dividendos de US$ 2,3 bilhões em 2027",
@@ -611,71 +728,6 @@
   "hora": "12:54"
  },
  {
-  "categoria": "Juros, bonds e crédito",
-  "data": "2026-12-21",
-  "titulo": "Títulos de empresas brasileiras em dólar pagam o maior prêmio sobre debêntures desde 2023, diz estudo",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Money Times",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWDItWlVYTlZwRWpIQ1d2ZlBYcjcwd2RHOThOajc2Vkk4M183RmMyVkhlcnBQV0dUaHl5akcxWjY5Y3gxRHpFSXBuc1pZQzdMM19qa011ZnBUV0VrVFRkZk1xZ0IwNkt3QW80UVp0VUNjVVdfSjdnbmxFMEprb1FsWXAxR1pMR1hhRGFDVDZRUTkwMl8wN1hkMzRIcFRyNlNSTEthV2xFNUJkZ21RTEZWeDNINFB4N2RyY0xfZERPRWt1WXQzdEVQU0RIREVRbzRCUmc?oc=5",
-  "auto": true,
-  "hora": "12:01"
- },
- {
-  "categoria": "Meus ativos",
-  "data": "2026-12-21",
-  "titulo": "Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas",
-  "resumo": "Após reuniões com investidores, banco identifica pessimismo generalizado com o setor financeiro, mas vê oportunidades em BTG Pactual e XP; Bradesco, Banco do Brasil e Nubank inspiram cautela The post Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favor",
-  "impacto": "",
-  "ativos": "BBAS3",
-  "relevancia": "alta",
-  "fonte": "InfoMoney",
-  "url": "https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/",
-  "auto": true,
-  "hora": "12:00"
- },
- {
-  "categoria": "Juros, bonds e crédito",
-  "data": "2026-12-21",
-  "titulo": "Bonds ou debêntures: quais empresas brasileiras valem mais a pena em dólar e em real?",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Seu Dinheiro",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUFPZUNtYXRkSE1NX0w4eHVnOEV1WWVsazlOM0xTSHlaeV9kQ25xcTJNbmg4SDNxdXFMWnQwT3lSZ0ItUmh1dVJFTGd2MXVzeGhkemN3NnY3V1Z3Z0FWN0tSMVE2LWZSLWdPc2E4M0N1eUhmaGxCT2pPUVFNT0RQb2xtalQ1OVN6T01DSmlLX3VYNFp4eVJiS1JvVnU3V2NvaVF2eFNkb2hiaG9kbFhucW1UVDdUMDV1V2x5UkFxczNXNW5nWGN5am9uNW5sQQ?oc=5",
-  "auto": true,
-  "hora": "11:36"
- },
- {
-  "categoria": "Juros, bonds e crédito",
-  "data": "2026-12-21",
-  "titulo": "Tesouro Direto: taxas sobem com Focus e reforma tributária no radar",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "InfoMoney",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmszNVZLdi03SGlRSldTa0JQeURKaFZZRHlmV3FTdkllaTdFdkhBeDk0REEtaXJiei1MX0REUzFkZ3QxNm5wWl83TUF0Uy11d3RIYXczWk85UVlsU3FfY0hyXzJybFBlU01XMXR6djVtMVRoRkg2NGRyeGVPUXRHVzk2VTJiVkRzRzFBbjBuWW95cC1fa2N1Y0pmMmdnY3N6TUtIR2dzbU9xdlZoSjVr0gG0AUFVX3lxTFBmanlxUGN3MmxoclNiazN6S3VxV1lnVE5icDd6ZjlDbXdnaUNGNm1ldGp0VHBIMmotTzFYRmgwRVZ5c2V1VnF2MXAtekVNYm9KZjVYcVloQ3Z4Qm9lR0dXbEpUR0NwZGMxdTk5REFkblNfV3lxd3AtUm9Tc3dIM1IwOEk4NXBpdnc5YV9KNTY3UU1oaGg3Z29ZcVFSeDh6N0poN1BoTzNDeVAyYUJVSllDLVU5Ug?oc=5",
-  "auto": true,
-  "hora": "11:28"
- },
- {
-  "categoria": "Juros, bonds e crédito",
-  "data": "2026-12-21",
-  "titulo": "Tesouro Direto hoje: taxas têm leve correção em dia de liquidez reduzida; veja os rendimentos",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Estadão",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeUZtMmE3Q09jUEdsUWdlaUtPcW1NdFAwczYxNUpta3FRd0FqS1ItZEIyVDhBd0VneWkycW5OX19mYmFWOVhrOXU1SkIxYy1VRzZFU2NMMF95ajkwRTN3MEtlWnlnMEZoOFJCZU9rNWVIOWppOXIyb1I4ZDZiUUtiNVpPdTAzSkdUM2RjdkpRTG1qMTVwT210TXNTc1lFdGloYXd3VFJkZnBVT0gySXJ3YldVR1ZETVB1bktIU3JRTWxtR1dmN2QzWjNuNnRUOUlxWGpjYl8wc1g5S29nY2Uyb0JSYlprdVBTRXVGMGV3Zm1wdw?oc=5",
-  "auto": true,
-  "hora": "11:25"
- },
- {
   "categoria": "Commodities",
   "data": "2026-12-21",
   "titulo": "Do petróleo a US$ 102 ao bitcoin a US$ 41 mil: as viradas do mercado em 2026",
@@ -687,19 +739,6 @@
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jdTZfT2d6OFI1MFZleEFOUVpyS1JWS3M2TzlwTkhsUWE3N0F2WDFVMzUzbWVSbGlWTHU1cE5KYnBnRXB0czBkckt3OXNmYlNfVGpnc2VHZnB6QW9BSUNReDdIdWdQdGxlZVczZDhEenNtdw?oc=5",
   "auto": true,
   "hora": "11:22"
- },
- {
-  "categoria": "Juros, bonds e crédito",
-  "data": "2026-12-21",
-  "titulo": "Tesouro Direto hoje: taxas de prefixados e IPCA+ sobem; papel de 2037 vai a 14,10%",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "InvestNews",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHBhNllkOHZtOENJVmZFMjNzT3RGanVaVldTZ3JxempqN1RyaU45OThsOFBCUjRWcXhuZ2lqQy04dHZsMGhaX0xIcUl1cEZzSG5YZDJOdVI5NEFiNHhISDdXVFVxaXpLS3lTeEpKSjRRTWRTLWx0cmd4blZlb1ZCd3ZZLTM4VXZxSEk1MF9xckI5c2Zlc1RPUjBnZGdJLVJnUl9qVHpUU0M5UG_SAbABQVVfeXFMT1NScURPYm5Ia2x1ZnVBdldfZ2E5cWJzVTVoYjBFV2Uxcm4xRGpmT2tRWnBrOHYtZFVXSS1xaVNEUkh3MldNbFFRZGpTQlQtTVlaYjR0blFULWI2RmYyV2hvcldSMkZCM21YN0dFcmt5WXExLVZ2TVlvVXNfYWdEZnpIUFdQU0pMYUpHM0JmU3RpbTFiOEw0dTVUOEdCa3BfMy1ZeEZ6RmJGVjRNZ2xrd3M?oc=5",
-  "auto": true,
-  "hora": "09:59"
  },
  {
   "categoria": "Commodities",
@@ -804,44 +843,5 @@
   "url": "https://www.infomoney.com.br/mercados/por-que-o-ibovespa-avanca-mesmo-com-as-perspectivas-desanimadoras-economia-do-banco-central/",
   "auto": true,
   "hora": "18:45"
- },
- {
-  "categoria": "Commodities",
-  "data": "2026-12-17",
-  "titulo": "Petróleo fecha em alta, impulsionado por ataques a navios no Oriente Médio",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "UOL Notícias",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZExyX2VQYmNiQ0I3NFdJUkNacUw5dkxEdno5Rk1oQklEWlg3dlJyS2VhS1Zwak1XdWNNT0l3LUl3S1J6SnNEeEVLQllPUHNEbklhdExmSHllTEFnd0ozNEd4aDBUUDcyNVlqT2Z3SmptV2N1ckF0N3MwU3BzYkhNZU5ZbGc3bnVxM0lTRDJpeTFsTHpoXzhkZmZTZmxHUVZ2VGZZUkhHYkV5V0xBT0o3Qm9rWnhWdWpHeFBtQW56cWJVdmktLTNpQkNhaWxJX2JGUWVj?oc=5",
-  "auto": true,
-  "hora": "18:40"
- },
- {
-  "categoria": "Commodities",
-  "data": "2026-12-17",
-  "titulo": "Petróleo sobe 4% com tensões no Oriente Médio",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Valor Econômico",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUpyNVpybURzZUNsT3hwV2Y0bVVhTHdwekNXaTRIQ0tJSktva00zaktjc0xkUjhWMXM0b1BtbEs5SVpKLVFWNXpvc3pMQlNCU0x1eFVMYTVjcWdmMUlPanhTU1hkUWJYSlJmVXJTdzJ1a1gtWVRCdVVaaHZHSTlad2hUb0xON0FXd2NuQmotdzlHVTVLYThvel9zaXh3ZFpfV3pOdFpzQ3VoUjVNRVHSAbwBQVVfeXFMTnU4LUFpZW5jY2FqVzVJbjh5anBHYmFQRTVKZDg2bUVVQXVvcGk0dkstbnc2d2h1eVZRYlJoT052YXJfb2ZuUndaQmhhbW1hY3N3THgweTJnRUZKbEdPd09OaVZCRXNBZjJXSnA0UnV2dGF1RXRFaDRBd2k3RVNrZTRJX2hRTjVzb2VJQ1M1bG1tQkc4YU1iQlZSNDNkSEJIT1lxM25QQ3Zya3dpUmVkb3dvUFhrMzNhY2JBTE8?oc=5",
-  "auto": true,
-  "hora": "17:29"
- },
- {
-  "categoria": "Commodities",
-  "data": "2026-12-17",
-  "titulo": "Dow Jones hoje: futuros de NY sobem mesmo com avanço do petróleo e dos juros americanos",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Estadão",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSlhKcU5ESjhFdnc2Qm5TYXR0NHNDLVljZzZPWTAxcVhXTW9SM1oyeC0xS0JrZGNmMnRNaDloMmhGdE5TSkNTV2huTjdIR3dvb1ZvclFMcTU3cmxtRkpUT2x2Y2NUeUs4d2U5NkMyUGFSQkY0SjZiTEtjMHd0U1lZaWZsV3dRY1RSSGpETG5OeTNtcVJldzQ0Y1ZRX1JFd2wwZVJaU1dJS0oyLXZaYmh6azM3bTVPRG83SkN1aDNOQWNZMHlKYk90c0pObFdON0tpVjgw0gHYAUFVX3lxTFBxcm5jMHQ3aFlqdk03ZjQ1NXFxNThOVXU2RW9IVUJ5Q3lFaVViQi1za3NkajRldVdVUVMzbTF5TXpieXBkWTM0c1l1WTN4a1NpSjBYS3lGWjVHYVZVUjIyNnJkOFBtX3dxcEZiN3BsZFFaOHh6NnVtUGdQUklDX2t5cUlJWkVGXzZHa0FyWUNYcjhTOU9YUm5qWjkyRFp2VndVbkdPaGlVeGhvd2plUEF1cFVTVmYzcm9DRHhTZUZKcGo5YXlETy1tYmdnTXljb3hzdmkzYjJ6Zw?oc=5",
-  "auto": true,
-  "hora": "07:43"
  }
 ]
