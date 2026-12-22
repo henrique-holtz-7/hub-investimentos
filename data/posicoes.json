@@ -6,11 +6,11 @@
   "corretora": "XP",
   "quantidade": 1,
   "preco_medio": 62.87,
-  "preco_atual": 55.75,
-  "cotado_em": "2026-12-21T18:00:00-03:00",
+  "preco_atual": 54.58,
+  "cotado_em": "2026-12-22T13:26:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 21/12 (+1,33%), Yahoo Finance",
-  "variacao_dia": 0.0133
+  "fonte_cotacao": "Parcial às 13:26 de 22/12 (-2,10%), Yahoo Finance (cerca de 15 min de atraso)",
+  "variacao_dia": -0.021
  },
  {
   "ativo": "SPXI11",
@@ -19,11 +19,11 @@
   "corretora": "XP",
   "quantidade": 1,
   "preco_medio": 56.6,
-  "preco_atual": 56.03,
-  "cotado_em": "2026-12-17T18:00:00-03:00",
+  "preco_atual": 56.77,
+  "cotado_em": "2026-12-22T13:26:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 17/12 (+1,50%), Yahoo Finance",
-  "variacao_dia": 0.015
+  "fonte_cotacao": "Parcial às 13:26 de 22/12 (+1,32%), Yahoo Finance (cerca de 15 min de atraso)",
+  "variacao_dia": 0.0132
  },
  {
   "ativo": "ITUB4",
@@ -32,11 +32,11 @@
   "corretora": "XP",
   "quantidade": 1,
   "preco_medio": 41.49,
-  "preco_atual": 39.17,
-  "cotado_em": "2026-12-21T18:00:00-03:00",
+  "preco_atual": 38.76,
+  "cotado_em": "2026-12-22T13:26:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 21/12 (+2,03%), Yahoo Finance",
-  "variacao_dia": 0.0203
+  "fonte_cotacao": "Parcial às 13:26 de 22/12 (-1,05%), Yahoo Finance (cerca de 15 min de atraso)",
+  "variacao_dia": -0.0105
  },
  {
   "ativo": "BBAS3",
@@ -45,11 +45,11 @@
   "corretora": "XP",
   "quantidade": 2,
   "preco_medio": 16.88,
-  "preco_atual": 14.93,
-  "cotado_em": "2026-12-21T18:00:00-03:00",
+  "preco_atual": 14.53,
+  "cotado_em": "2026-12-22T13:26:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 21/12 (-1,32%), Yahoo Finance",
-  "variacao_dia": -0.0132
+  "fonte_cotacao": "Parcial às 13:26 de 22/12 (-2,68%), Yahoo Finance (cerca de 15 min de atraso)",
+  "variacao_dia": -0.0268
  },
  {
   "ativo": "GGBR4",
@@ -58,10 +58,10 @@
   "corretora": "XP",
   "quantidade": 1,
   "preco_medio": 23.94,
-  "preco_atual": 24.49,
-  "cotado_em": "2026-12-21T18:00:00-03:00",
+  "preco_atual": 24.24,
+  "cotado_em": "2026-12-22T13:26:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 21/12 (+0,74%), Yahoo Finance",
-  "variacao_dia": 0.0074
+  "fonte_cotacao": "Parcial às 13:26 de 22/12 (-1,02%), Yahoo Finance (cerca de 15 min de atraso)",
+  "variacao_dia": -0.0102
  }
 ]
