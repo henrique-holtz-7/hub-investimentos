@@ -13,7 +13,7 @@
   "grupo": "Carteira",
   "simbolo": "SPXI11.SA",
   "ultimo": "2026-12-22",
-  "n": 495
+  "n": 496
  },
  {
   "ativo": "ITUB4",
@@ -117,15 +117,15 @@
   "grupo": "Acompanhando",
   "simbolo": "IVVB11.SA",
   "ultimo": "2026-12-22",
-  "n": 494
+  "n": 495
  },
  {
   "ativo": "IBOV",
   "nome": "Ibovespa",
   "grupo": "Mercado",
   "simbolo": "^BVSP",
-  "ultimo": "2026-12-22",
-  "n": 497
+  "ultimo": "2026-12-21",
+  "n": 496
  },
  {
   "ativo": "BOVA11",
@@ -133,22 +133,22 @@
   "grupo": "Mercado",
   "simbolo": "BOVA11.SA",
   "ultimo": "2026-12-22",
-  "n": 494
+  "n": 495
  },
  {
   "ativo": "SPX",
   "nome": "S&P 500",
   "grupo": "Mercado",
   "simbolo": "^GSPC",
-  "ultimo": "2026-12-22",
-  "n": 501
+  "ultimo": "2026-12-21",
+  "n": 500
  },
  {
   "ativo": "USDBRL",
   "nome": "Dólar comercial",
   "grupo": "Mercado",
   "simbolo": "BRL=X",
-  "ultimo": "2026-12-22",
-  "n": 517
+  "ultimo": "2026-12-23",
+  "n": 518
  }
 ]

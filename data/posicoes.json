@@ -22,8 +22,8 @@
   "preco_atual": 56.85,
   "cotado_em": "2026-12-22T18:00:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 22/12 (+1,46%), Yahoo Finance",
-  "variacao_dia": 0.0146
+  "fonte_cotacao": "Fechamento de 22/12 (-0,76%), Yahoo Finance",
+  "variacao_dia": -0.0076
  },
  {
   "ativo": "ITUB4",
