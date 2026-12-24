@@ -125,7 +125,7 @@
   "grupo": "Mercado",
   "simbolo": "^BVSP",
   "ultimo": "2026-12-23",
-  "n": 497
+  "n": 498
  },
  {
   "ativo": "BOVA11",
@@ -133,7 +133,7 @@
   "grupo": "Mercado",
   "simbolo": "BOVA11.SA",
   "ultimo": "2026-12-23",
-  "n": 496
+  "n": 497
  },
  {
   "ativo": "SPX",
@@ -141,14 +141,14 @@
   "grupo": "Mercado",
   "simbolo": "^GSPC",
   "ultimo": "2026-12-23",
-  "n": 500
+  "n": 501
  },
  {
   "ativo": "USDBRL",
   "nome": "Dólar comercial",
   "grupo": "Mercado",
   "simbolo": "BRL=X",
-  "ultimo": "2026-12-23",
+  "ultimo": "2026-12-24",
   "n": 518
  }
 ]
