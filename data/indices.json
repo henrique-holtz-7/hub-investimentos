@@ -16,10 +16,10 @@
   "inicio": "2026-10-26",
   "valor_inicio": 7676.77,
   "referencia": "2026-12-24",
-  "valor_referencia": 7434.05,
+  "valor_referencia": 7430.93,
   "taxa_anual": null,
   "dias_uteis": null,
-  "fonte": "Fechamento de 26/10/2026: 7.676,77; 24/12: 7.434,05 (+0,75% no dia), Yahoo Finance"
+  "fonte": "Fechamento de 26/10/2026: 7.676,77; 24/12: 7.430,93 (+0,71% no dia), Yahoo Finance"
  },
  {
   "indicador": "CDI",
