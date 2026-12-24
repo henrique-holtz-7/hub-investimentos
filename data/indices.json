@@ -15,21 +15,21 @@
   "tipo": "indice",
   "inicio": "2026-10-26",
   "valor_inicio": 7676.77,
-  "referencia": "2026-12-23",
-  "valor_referencia": 7378.44,
+  "referencia": "2026-12-24",
+  "valor_referencia": 7434.05,
   "taxa_anual": null,
   "dias_uteis": null,
-  "fonte": "Fechamento de 26/10/2026: 7.676,77; 23/12: 7.378,44 (+0,82% no dia), Yahoo Finance"
+  "fonte": "Fechamento de 26/10/2026: 7.676,77; 24/12: 7.434,05 (+0,75% no dia), Yahoo Finance"
  },
  {
   "indicador": "CDI",
   "tipo": "taxa",
   "inicio": "2026-10-26",
   "valor_inicio": null,
-  "referencia": "2026-12-22",
+  "referencia": "2026-12-23",
   "valor_referencia": null,
   "taxa_anual": 0.1365,
-  "dias_uteis": 39,
-  "fonte": "CDI diário do Banco Central (SGS 12): 39 dias úteis de 27/10 a 22/12, acumulado +2,00%"
+  "dias_uteis": 40,
+  "fonte": "CDI diário do Banco Central (SGS 12): 40 dias úteis de 27/10 a 23/12, acumulado +2,05%"
  }
 ]
