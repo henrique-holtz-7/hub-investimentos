@@ -88,7 +88,7 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2026-12-25T11:17:31Z",
+   "at": "2026-12-25T16:18:36Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-25T11:17:34Z",
+   "at": "2026-12-25T16:18:40Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-25T11:17:34Z",
+   "at": "2026-12-25T16:18:40Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",

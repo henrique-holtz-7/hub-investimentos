@@ -13,11 +13,11 @@
  {
   "grupo": "Brasil",
   "indicador": "Dólar",
-  "valor": 5.642,
+  "valor": 5.6474,
   "formato": "brl",
-  "variacao": -0.0006,
+  "variacao": 0.0004,
   "data": "2026-12-25",
-  "nota": "Parcial às 08:17",
+  "nota": "Parcial às 13:18",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BRL%3DX"
  },
