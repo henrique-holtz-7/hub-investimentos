@@ -192,7 +192,9 @@ def primeiro(x: pd.DataFrame, mask) -> float | None:
 def ler_dre(x: pd.DataFrame) -> dict:
     cd, ds = x["CD_CONTA"], x["ds"]
     nivel2 = cd.str.count(r"\.") == 1
-    lucro = primeiro(x, ds.str.contains("atribuido a socios da empresa controladora|atribuido aos socios da empresa controladora|atribuido a socios da controladora", regex=True))
+    # alguns bancos repetem a linha da controladora zerada antes da verdadeira: vale a última que não é zero
+    dono = x.loc[(x["v"] != 0) & ds.str.contains("atribuido a socios da empresa controladora|atribuido aos socios da empresa controladora|atribuido a socios da controladora", regex=True), ["CD_CONTA", "v"]].dropna().sort_values("CD_CONTA", kind="stable")
+    lucro = float(dono["v"].iloc[-1]) if len(dono) else None
     total = primeiro(x, nivel2 & ds.str.contains(r"^lucro.*(?:consolidado|liquido).*periodo", regex=True))
     if total is None:
         total = primeiro(x, nivel2 & ds.str.contains(r"^(?:lucro|resultado).*do periodo", regex=True))
@@ -265,9 +267,6 @@ def montar(t: str, c: str, x: pd.DataFrame, recebidos: dict) -> dict | None:
     desc = r301.iloc[-1] if len(r301) else ""
     fin = bool(re.search("intermediacao|seguro|premio", desc))
     dre, dfc = {}, {}
-    if t == "BBAS3":
-        q = x[(x["dem"] == "DRE") & x["DT_REFER"].isin(["2025-12-31", "2026-09-30"]) & x["ds"].str.contains("lucro|controlad|resultado|particip")]
-        print(q[["tipo", "doc", "DT_INI_EXERC", "DT_FIM_EXERC", "CD_CONTA", "DS_CONTA", "v"]].to_string())
     for (ini, fim), g in x[x["dem"] == "DRE"].sort_values(["doc", "CD_CONTA"], kind="stable").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
         dre[(ini, fim)] = ler_dre(g[g["doc"] == g["doc"].iloc[0]])
     for (ini, fim), g in x[x["dem"] == "DFC"].sort_values(["doc", "CD_CONTA"], kind="stable").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
