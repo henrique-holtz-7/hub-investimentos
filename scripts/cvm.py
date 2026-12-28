@@ -168,6 +168,12 @@ def carregar(cnpjs: set[str]) -> tuple[pd.DataFrame, dict]:
     d.loc[d["ESCALA_MOEDA"].map(sem_acento) == "mil", "v"] *= 1000
     d["v"] /= 1e6
     d["ds"] = d["DS_CONTA"].map(sem_acento)
+    # há empresas que entregam o consolidado todo zerado: conta como inexistente
+    chave = ["CNPJ_CIA", "DT_REFER", "doc", "tipo"]
+    tem = d[d["dem"] == "DRE"].assign(a=lambda q: q["v"].abs()).groupby(chave)["a"].sum()
+    zerados = tem[tem == 0].index
+    if len(zerados):
+        d = d[~pd.MultiIndex.from_frame(d[chave]).isin(zerados)]
     # fica com a versão mais nova de cada documento
     mx = d.groupby(["CNPJ_CIA", "DT_REFER", "doc", "dem", "tipo"])["VERSAO"].transform("max")
     return d[d["VERSAO"] == mx], recebidos
@@ -259,14 +265,17 @@ def montar(t: str, c: str, x: pd.DataFrame, recebidos: dict) -> dict | None:
     desc = r301.iloc[-1] if len(r301) else ""
     fin = bool(re.search("intermediacao|seguro|premio", desc))
     dre, dfc = {}, {}
-    for (ini, fim), g in x[x["dem"] == "DRE"].sort_values("doc").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
+    if t == "BBAS3":
+        q = x[(x["dem"] == "DRE") & x["DT_REFER"].isin(["2025-12-31", "2026-09-30"]) & x["ds"].str.contains("lucro|controlad|resultado|particip")]
+        print(q[["tipo", "doc", "DT_INI_EXERC", "DT_FIM_EXERC", "CD_CONTA", "DS_CONTA", "v"]].to_string())
+    for (ini, fim), g in x[x["dem"] == "DRE"].sort_values(["doc", "CD_CONTA"], kind="stable").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
         dre[(ini, fim)] = ler_dre(g[g["doc"] == g["doc"].iloc[0]])
-    for (ini, fim), g in x[x["dem"] == "DFC"].sort_values("doc").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
+    for (ini, fim), g in x[x["dem"] == "DFC"].sort_values(["doc", "CD_CONTA"], kind="stable").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
         dfc[(ini, fim)] = ler_dfc(g[g["doc"] == g["doc"].iloc[0]])
     qd = trimestral(dre, ["receita", "bruto", "ebit", "lucro"])
     qf = trimestral(dfc, ["da", "fco", "capex"])
     bal = {}
-    for fim, g in x[x["dem"].isin(["BPA", "BPP"])].sort_values("doc").groupby("DT_FIM_EXERC"):
+    for fim, g in x[x["dem"].isin(["BPA", "BPP"])].sort_values(["doc", "CD_CONTA"], kind="stable").groupby("DT_FIM_EXERC"):
         g = g[g["doc"] == g["doc"].iloc[0]]
         bal[fim] = ler_balanco(g[g["dem"] == "BPA"], g[g["dem"] == "BPP"], fin)
     tri = []
