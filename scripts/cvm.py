@@ -312,7 +312,11 @@ def montar(t: str, c: str, x: pd.DataFrame, recebidos: dict) -> dict | None:
     ltm["acoes"] = acoes.get(c, (None, None))[1]
     ltm["fim"] = tri[-1]["fim"] if tri else None
     ltm["entregue"] = tri[-1]["entregue"] if tri else None
-    return {"ticker": t, "cnpj": c, "tipo": "financeira" if fin else "empresa", "trimestres": tri, "anos": anos[-5:], "ltm": ltm}
+    aviso = False
+    if anos:
+        q = [r["receita"] for r in tri if r["fim"][:4] == anos[-1]["fim"][:4]]
+        aviso = len(q) == 4 and None not in q and bool(anos[-1]["receita"]) and abs(sum(q) / anos[-1]["receita"] - 1) > 0.1
+    return {"ticker": t, "cnpj": c, "aviso": aviso, "tipo": "financeira" if fin else "empresa", "trimestres": tri, "anos": anos[-5:], "ltm": ltm}
 
 
 def balancos() -> None:

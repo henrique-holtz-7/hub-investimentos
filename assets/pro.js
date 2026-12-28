@@ -87,6 +87,7 @@
     const u = x.trimestres[x.trimestres.length - 1], lk = el('a', null, 'documento na CVM'); lk.href = u.link; lk.target = '_blank'; lk.rel = 'noopener';
     const pe = nota('Último balanço: ' + rotTri(u.fim) + ', entregue em ' + dataBR(u.entregue) + '. '); if (/^https?:/.test(u.link || '')) pe.append(lk, '.');
     if (!fin) pe.append(' Ebitda aqui é Ebit mais depreciação, sem os ajustes que a empresa faz no release.');
+    if (x.aviso) pe.append(' Atenção: os trimestres não somam o ano desta empresa, sinal de mudança de critério contábil. Confira os 12 meses no site de RI.');
     b.replaceChildren(row(btn('Trimestres', () => D.setParams({fa_p: null}), tri), btn('Anos', () => D.setParams({fa_p: 'ano'}), !tri)), g, t, pe);
   });
 
