@@ -12,32 +12,32 @@
  {
   "ativo": "VALE3",
   "indicador": "Valor de mercado",
-  "valor": 233.1733,
+  "valor": 234.408,
   "formato": "bi",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "VALE3",
   "indicador": "P/L",
-  "valor": 66.0121,
+  "valor": 107.13,
   "formato": "x",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "VALE3",
   "indicador": "P/VP",
-  "valor": 1.1973,
+  "valor": 1.2,
   "formato": "x",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/VALE3.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "VALE3",
@@ -122,42 +122,42 @@
  {
   "ativo": "ITUB4",
   "indicador": "Valor de mercado",
-  "valor": 430.7408,
+  "valor": 432.835,
   "formato": "bi",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "ITUB4",
   "indicador": "P/L",
-  "valor": 9.2388,
+  "valor": 9.06,
   "formato": "x",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "ITUB4",
   "indicador": "P/VP",
-  "valor": 1.8788,
+  "valor": 1.89,
   "formato": "x",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "ITUB4",
   "indicador": "ROE",
-  "valor": 0.2095,
+  "valor": 0.2083,
   "formato": "pct",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/ITUB4.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "ITUB4",
@@ -192,42 +192,42 @@
  {
   "ativo": "BBAS3",
   "indicador": "Valor de mercado",
-  "valor": 82.6652,
+  "valor": 82.665,
   "formato": "bi",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "BBAS3",
   "indicador": "P/L",
-  "valor": 7.5026,
+  "valor": 7.0,
   "formato": "x",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "BBAS3",
   "indicador": "P/VP",
-  "valor": 0.4538,
+  "valor": 0.44,
   "formato": "x",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "BBAS3",
   "indicador": "ROE",
-  "valor": 0.0978,
+  "valor": 0.0634,
   "formato": "pct",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/BBAS3.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "BBAS3",
@@ -262,42 +262,42 @@
  {
   "ativo": "GGBR4",
   "indicador": "Valor de mercado",
-  "valor": 48.5446,
+  "valor": 48.956,
   "formato": "bi",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "GGBR4",
   "indicador": "P/L",
-  "valor": 17.8058,
+  "valor": 18.05,
   "formato": "x",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "GGBR4",
   "indicador": "P/VP",
-  "valor": 0.8883,
+  "valor": 0.9,
   "formato": "x",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "GGBR4",
   "indicador": "ROE",
-  "valor": 0.0502,
+  "valor": 0.0496,
   "formato": "pct",
-  "nota": "Últimos 12 meses (Yahoo Finance)",
+  "nota": "12 meses até 2026-09-30",
   "data": "2026-12-28",
-  "fonte": "Yahoo Finance",
-  "url": "https://finance.yahoo.com/quote/GGBR4.SA/key-statistics"
+  "fonte": "CVM e Yahoo Finance",
+  "url": "https://dados.cvm.gov.br"
  },
  {
   "ativo": "GGBR4",

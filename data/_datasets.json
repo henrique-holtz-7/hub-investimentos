@@ -348,7 +348,7 @@
   "file": "fatos.json",
   "staleAfterHours": 96,
   "updated": {
-   "at": "2026-12-28T21:17:40Z",
+   "at": "2026-12-28T21:20:20Z",
    "by": "GitHub Actions (CVM)"
   }
  },
@@ -358,7 +358,7 @@
   "staleAfterHours": 96,
   "file": "universo.json",
   "updated": {
-   "at": "2026-12-28T21:17:49Z",
+   "at": "2026-12-28T21:20:35Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -368,7 +368,7 @@
   "staleAfterHours": 96,
   "file": "fatores.json",
   "updated": {
-   "at": "2026-12-28T21:17:49Z",
+   "at": "2026-12-28T21:20:35Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -378,7 +378,7 @@
   "staleAfterHours": 96,
   "file": "mundo.json",
   "updated": {
-   "at": "2026-12-28T21:17:49Z",
+   "at": "2026-12-28T21:20:35Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -388,7 +388,7 @@
   "staleAfterHours": 240,
   "file": "eco.json",
   "updated": {
-   "at": "2026-12-28T21:17:57Z",
+   "at": "2026-12-28T21:20:41Z",
    "by": "GitHub Actions (coleta automática)"
   }
  }
