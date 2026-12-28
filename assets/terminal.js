@@ -88,13 +88,14 @@
     $$('.cw-page').forEach((p) => { p.hidden = p.id !== pagina; });
     abas.forEach((b) => b.setAttribute('aria-selected', String(b.getAttribute('data-tab') === pagina)));
     if (s) $$('#' + pagina + ' > [data-sub]').forEach((x) => { x.hidden = x.getAttribute('data-sub') !== s; });
+    $('#ativo .t-stats').hidden = s !== 'GP'; // números do pregão só junto do gráfico
     mostrarTese();
     const nav = $('#p-subs'); nav.hidden = !s;
     if (s) nav.replaceChildren(...FUNCOES[pagina].map(([c, n]) => {
       const b = el('button', null, n); b.type = 'button'; b.dataset.fn = c; b.setAttribute('aria-pressed', String(c === s)); b.title = 'Comando: ' + (pagina === 'ativo' ? atual() + ' ' : '') + codigo(c);
       b.append(el('kbd', null, codigo(c))); b.addEventListener('click', () => abrir(c)); return b;
     }));
-    D.setLink(pagina + (pagina === 'ativo' ? '/' + atual() : '') + (s ? '/' + codigo(s) : ''));
+    D.setLink(pagina + (pagina === 'ativo' ? '/' + atual() : '') + (s ? '/' + codigo(s) : '/'));
   }
   // abrir('mercado'), abrir('NEWS'), abrir('mercado/NEWS') ou abrir('MAPA#move')
   function abrir(alvo) {
@@ -188,7 +189,7 @@
     const achar = (n) => ind.find((x) => x.indicador === n);
     const fmtInd = (x) => x.formato === 'pts' ? n0.format(x.valor) : x.formato === 'brl' ? n2.format(x.valor) : x.formato === 'pct' || x.formato === 'pct_real' ? nf(2).format(x.valor * 100) + '%' : nf(2).format(x.valor);
     [['Ibovespa', 'IBOV', 'IBOV'], ['Dólar', 'USD/BRL', 'USDBRL'], ['S&P 500', 'S&P 500', 'SPX'], ['VIX', 'VIX'], ['Treasury 10 anos', 'UST 10A'], ['DI janeiro 2029', 'DI29'], ['Tesouro IPCA+', 'IPCA+'], ['Selic', 'SELIC'], ['Petróleo Brent', 'BRENT'], ['Ouro', 'OURO'], ['Cobre', 'COBRE'], ['Minério de ferro', 'MINÉRIO']]
-      .forEach(([n, rot, tk]) => { const x = achar(n); if (x && x.valor !== null) add(rot, fmtInd(x), x.variacao, tk); });
+      .forEach(([n, rot, tk]) => { const x = achar(n); if (x && x.valor !== null && !(Date.now() - Date.parse(x.data) > 12 * 864e5 && !D.viagem)) add(rot, fmtInd(x), x.variacao, tk); });
     pos.forEach((p) => add(p.ativo, n2.format(p.preco_atual), p.variacao_dia, p.ativo));
     rad.forEach((r) => add(r.ticker, n2.format(r.preco_ref), r.variacao_dia, r.ticker));
     const chave = JSON.stringify(itens);
@@ -369,7 +370,14 @@
 
   const fmtFund = (r) => r.formato === 'brl' ? brl(r.valor) : r.formato === 'bi' ? 'R$ ' + nf(1).format(r.valor) + ' bi' : r.formato === 'x' ? nf(1).format(r.valor) + 'x' : r.formato === 'pct' ? nf(1).format(r.valor * 100) + '%' : n0.format(r.valor);
   D.draw('t-fund', (box) => {
-    const tk = atual(); const f = ok('fundamentos'); if (!f) return;
+    const tk = atual();
+    const u = (ok('universo') || []).find((x) => x.ticker === tk && x.tipo);
+    if (u) { // balanços da CVM com o preço mais novo: os mesmos números de Pares e Filtro
+      const x = (v) => (v === null || v === undefined ? '—' : nf(1).format(v) + 'x'), q = (v) => pct(v, 1, false);
+      box.replaceChildren(kv([['Valor de mercado', u.mcap ? 'R$ ' + nf(1).format(u.mcap / 1000) + ' bi' : '—'], ['P/L', u.prejuizo ? 'prejuízo' : x(u.pl)], ['P/VP', x(u.pvp)], ...(u.tipo === 'financeira' ? [] : [['EV/Ebitda', x(u.evebitda)], ['Margem Ebitda', q(u.mebitda)], ['Dívida líq. / Ebitda', x(u.dle)]]),
+        ['ROE', q(u.roe)], ['Margem líquida', q(u.mliq)], ['Dividend yield (DY)', q(u.dy)], ['Ramo', u.ramo]]), el('p', 'cw-note', 'Últimos 12 meses até ' + dataBR(u.ate) + ', com balanços da CVM.'));
+      return;
+    } const f = ok('fundamentos'); if (!f) return;
     const rows = f.filter((r) => r.ativo === tk && r.indicador !== 'Cotação');
     box.replaceChildren(rows.length ? kv(rows.map((r) => [r.indicador, fmtFund(r), null, (r.nota ? r.nota + ' · ' : '') + (r.fonte || '') + (r.data ? ', ' + dataBR(r.data) : '')])) : el('p', 't-empty', 'Sem indicadores guardados para este ativo.'));
   });

@@ -21,7 +21,7 @@
   // tabela simples: cols = [[título, fn(linha) -> texto|nó, classeFn]]
   function tabela(cols, rows, opt = {}) {
     const w = el('div', 'cw-table-wrap'), t = el('table', opt.cls || null), h = el('tr'), tb = el('tbody');
-    cols.forEach(([n, , , k]) => { const th = el('th', null, opt.ordenar && k ? null : n); if (opt.ordenar && k) { const b = el('button', null, n); b.type = 'button'; b.addEventListener('click', () => opt.ordenar(k)); th.append(b); if (opt.ord && opt.ord[0] === k) th.setAttribute('aria-sort', opt.ord[1] > 0 ? 'ascending' : 'descending'); } h.append(th); });
+    cols.forEach(([n, , c, k]) => { const th = el('th', null, opt.ordenar && k ? null : n); if (opt.ordenar && k) { const b = el('button', null, n); b.type = 'button'; b.addEventListener('click', () => opt.ordenar(k)); th.append(b); if (opt.ord && opt.ord[0] === k) th.setAttribute('aria-sort', opt.ord[1] > 0 ? 'ascending' : 'descending'); } if (c && c({}) === 'cw-left') th.className = 'cw-left'; h.append(th); });
     rows.forEach((r) => { const tr = el('tr', opt.linha ? opt.linha(r) : null); cols.forEach(([, f, c]) => { const v = f(r); const td = el('td', c ? c(r) : null); v instanceof Node ? td.append(v) : (td.textContent = v ?? '—'); tr.append(td); }); if (opt.abre && opt.abre(r)) { tr.classList.add('p-sel'); tr.addEventListener('click', () => opt.clique(r)); } tb.append(tr); });
     const th = el('thead'); th.append(h); t.append(th, tb); w.append(t); return w;
   }
@@ -123,7 +123,7 @@
     if (!l.receita || l.ebit === null || l.ebit === undefined || l.divida === null) return null;
     const an = x.anos.filter((a) => a.receita > 0), hist = an.length > 2 ? (an[an.length - 1].receita / an[0].receita) ** (1 / (an.length - 1)) - 1 : 0.05;
     const m3 = mediana(an.slice(-4).map((a) => (a.ebit ?? null) === null ? null : a.ebit / a.receita));
-    return {tk, u, l, fin, hist, padrao: {cresc: Math.round(lim(hist, 0.02, 0.12) * 200) / 2, mg: Math.round(lim(m3 ?? l.ebit / l.receita, 0.02, 0.6) * 200) / 2, inv: Math.round(lim((Math.abs(l.capex || 0) - (l.da || 0)) / l.receita, 0.005, 0.15) * 200) / 2, wacc: 14, g: 5}};
+    return {tk, u, l, fin, hist, padrao: {cresc: Math.round(lim(hist, 0.02, 0.12) * 200) / 2, mg: Math.round(lim(((m3 ?? l.ebit / l.receita) + l.ebit / l.receita) / 2, 0.02, 0.6) * 200) / 2, inv: Math.round(lim((Math.abs(l.capex || 0) - (l.da || 0)) / l.receita, 0.005, 0.15) * 200) / 2, wacc: 14, g: 5}};
   }
   function dcfPreco(B, v) {
     const {u, l} = B, porAcao = u.preco / u.mcap;
@@ -150,7 +150,7 @@
     const v = {...B.padrao, ...((P().dcf || {})[tk] || {})};
     const C = B.fin
       ? [['roe', 'ROE no longo prazo', 2, 40, 'Hoje: ' + p1(B.l.lucro / B.l.pl)], ['ke', 'Retorno que você exige', 8, 25, 'Selic hoje: ' + p1(selic()) + '. Ação precisa pagar mais que isso.'], ['g', 'Crescimento para sempre', 0, 9, 'Perto da inflação mais um pouco de PIB: 4 a 7']]
-      : [['cresc', 'Crescimento da receita (5 anos)', -10, 30, 'Nos últimos anos: ' + p1(B.hist, true) + ' ao ano'], ['mg', 'Margem operacional (Ebit)', 0, 70, 'Últimos 12 meses: ' + p1(B.l.ebit / B.l.receita)], ['inv', 'Reinvestimento (% da receita)', 0, 20, 'Capex acima da depreciação, mais capital de giro'], ['wacc', 'Custo de capital', 8, 25, 'Selic hoje: ' + p1(selic())], ['g', 'Crescimento para sempre', 0, 9, 'Perto da inflação mais um pouco de PIB: 4 a 7']];
+      : [['cresc', 'Crescimento da receita (5 anos)', -10, 30, 'Nos últimos anos: ' + p1(B.hist, true) + ' ao ano'], ['mg', 'Margem operacional (Ebit)', 0, 70, 'Últimos 12 meses: ' + p1(B.l.ebit / B.l.receita) + '. O ponto de partida fica entre isso e a média dos últimos anos.'], ['inv', 'Reinvestimento (% da receita)', 0, 20, 'Capex acima da depreciação, mais capital de giro'], ['wacc', 'Custo de capital', 8, 25, 'Selic hoje: ' + p1(selic())], ['g', 'Crescimento para sempre', 0, 9, 'Perto da inflação mais um pouco de PIB: 4 a 7']];
     const ctr = el('div'), res = el('div'), outs = {};
     const grava = () => { const t = {...(P().dcf || {})}; t[tk] = {...v}; D.setParams({dcf: t}); };
     const calc = () => {
@@ -228,13 +228,13 @@
   // ================================================================ WEI
   draw('p-mundo', (b) => {
     const M = base('mundo', b); if (!M) return;
-    const g = el('div', 'p-duas');
+    const g = el('div', 'p-duas larga');
     [...new Set(M.map((m) => m.grupo))].forEach((gr) => {
       const d = el('div'), juro = (r) => /%\)|VIX/.test(r.nome);
       d.append(el('p', 'p-h', gr), tabela([['', (r) => r.nome], ['Último', (r) => (Math.abs(r.valor) >= 1000 ? n0 : Math.abs(r.valor) >= 20 ? n2 : nf(2, 4)).format(r.valor)], ['Dia', (r) => pct(r.var), (r) => tone(r.var)], ['1 mês', (r) => p1(r.r1m, true), (r) => tone(r.r1m)], ['No ano', (r) => p1(r.ytd, true), (r) => tone(r.ytd)], ['3 meses', (r) => { const y = d3.scaleLinear().domain(d3.extent(r.serie)).range([16, 2]), x = d3.scaleLinear().domain([0, r.serie.length - 1]).range([1, 71]); const s = d3.create('svg').attr('viewBox', '0 0 72 18').attr('class', 'p-spark'); s.append('path').attr('d', d3.line().x((_, i) => x(i)).y((v) => y(v))(r.serie)).attr('fill', 'none').attr('stroke', juro(r) ? 'var(--chart-8)' : r.serie[r.serie.length - 1] >= r.serie[0] ? 'var(--color-ok)' : 'var(--color-bad)').attr('stroke-width', 1.4); return s.node(); }]], M.filter((m) => m.grupo === gr)));
       g.append(d);
     });
-    b.replaceChildren(g, nota('Nos juros e no VIX, a variação é da própria taxa: +1% num juro de 5% são 0,05 ponto.'));
+    b.replaceChildren(g, nota('Nos juros e no VIX, a variação é da própria taxa: +1% num juro de 5% são 0,05 ponto. Commodities são contratos futuros: um salto grande num dia pode ser só a troca de contrato.'));
   });
 
   // ================================================================ FATOS
@@ -277,7 +277,7 @@
     const R = c.map((x) => retornos(x, n)), M = sel.map((_, i) => sel.map((__, j) => (i === j ? 1 : correl(R[i], R[j]))));
     const w = el('div', 'cw-table-wrap'), t = el('table', 'p-heat p-tab'), h = el('tr'); h.append(el('th'), ...sel.map((s) => el('th', null, s))); t.append(h);
     M.forEach((l, i) => { const tr = el('tr'); tr.append(el('td', null, sel[i]), ...l.map((v, j) => { const td = el('td', null, i === j ? '·' : v === null ? '—' : n2.format(v)); if (i !== j && v !== null) td.style.background = `color-mix(in srgb, var(${v >= 0 ? '--chart-1' : '--chart-2'}) ${Math.round(Math.abs(v) * 60)}%, transparent)`; return td; })); t.append(tr); }); w.append(t);
-    let par = null; M.forEach((l, i) => l.forEach((v, j) => { if (j > i && v !== null && (!par || v > par[0])) par = [v, sel[i], sel[j]]; }));
+    let par = null; M.forEach((l, i) => l.forEach((v, j) => { if (j > i && v !== null && ![sel[i], sel[j]].some((t) => ['IBOV', 'BOVA11', 'SPX', 'USDBRL'].includes(t)) && (!par || v > par[0])) par = [v, sel[i], sel[j]]; }));
     const f = el('p', 'p-frase'); if (par) f.append('Os mais parecidos: ', el('b', null, par[1] + ' e ' + par[2]), ` (${n2.format(par[0])}). ` + (par[0] > 0.6 ? 'Ter os dois diversifica pouco.' : 'Nenhum par é redundante.'));
     b.replaceChildren(pk, per, f, w);
   });
@@ -315,7 +315,7 @@
   });
   draw('p-contagio', (b) => {
     const F = base('fatores', b), U = ok('universo') || []; if (!F) return;
-    const NM = {dolar: 'Dólar', spx: 'S&P 500', brent: 'Petróleo', minerio: 'Minério', ibov: 'Ibovespa'}, f = NM[P().ctg] ? P().ctg : 'minerio', sg = P().ctg_s === 1 ? 1 : -1, meu = new Set((ok('posicoes') || []).map((p) => p.ativo));
+    const NM = {dolar: 'Dólar', spx: 'S&P 500', brent: 'Petróleo', minerio: 'Minério', ibov: 'Ibovespa'}, f = NM[P().ctg] ? P().ctg : 'dolar', sg = P().ctg_s === -1 ? -1 : 1, meu = new Set((ok('posicoes') || []).map((p) => p.ativo));
     const L = F.filter((x) => x.u[f] !== null && x.u[f] !== undefined && U.some((u) => u.ticker === x.ticker && u.ramo !== 'ETF')).map((x) => ({n: x.ticker, tk: x.ticker, v: x.u[f] * sg * 0.05, eu: meu.has(x.ticker), c: x.cor[f]})).sort((x, y) => x.v - y.v);
     const g = el('div', 'p-duas'), a = el('div'), z = el('div'), fm = (v) => pct(v, 1);
     a.append(el('p', 'p-h', 'Costumam cair mais'), barras(L.slice(0, 10), fm)); z.append(el('p', 'p-h', 'Costumam aguentar ou subir'), barras(L.slice(-10).reverse(), fm)); g.append(a, z);
@@ -486,7 +486,7 @@
     $$(ALVOS).forEach((e) => { const t = (e.firstChild?.nodeType === 3 ? e.firstChild.textContent : e.textContent); if (feito.get(e) === t) return; feito.set(e, t); e.classList.toggle('p-termo', dic.has(limpaT(t))); });
     const meta = D.datasets(), agora = D.viagem ? Date.parse(D.viagem.data) : Date.now();
     $$('.cw-page .cw-card').forEach((c) => {
-      const s = [...c.querySelectorAll('[data-source]'), c].flatMap((e) => (e.getAttribute('data-source') || '').split(/\s+/)).filter((i) => meta[i] && meta[i].updated && meta[i].updated.at && !['operacoes', 'renda_fixa', 'alocacao_alvo', 'classificacao', 'watchlist'].includes(i));
+      const s = [...c.querySelectorAll('[data-source]'), c].flatMap((e) => (e.getAttribute('data-source') || '').split(/\s+/)).filter((i) => meta[i] && meta[i].updated && meta[i].updated.at && !['operacoes', 'renda_fixa', 'alocacao_alvo', 'classificacao', 'watchlist', 'relatorios', 'retornos_mensais', 'retornos_radar', 'ibov_historico', 'proventos_historico', 'proventos', 'tesouro_hist'].includes(i));
       const velho = s.map((i) => [Date.parse(meta[i].updated.at), (meta[i].staleAfterHours || 240) * 36e5]).filter(([a, l]) => agora - a > Math.max(l, 7 * 864e5)).sort((x, y) => x[0] - y[0])[0], h = c.querySelector('h2'); if (!h) return;
       let g = h.querySelector('.p-velho'); if (!velho) { if (g) g.remove(); return; } if (!g) { g = el('span', 'p-velho'); h.append(g); } g.textContent = 'dados de ' + new Date(velho[0]).toLocaleDateString('pt-BR', {day: '2-digit', month: '2-digit', timeZone: 'America/Sao_Paulo'});
     });

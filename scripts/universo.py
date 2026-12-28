@@ -202,7 +202,6 @@ def cadastro() -> dict:
 # ---------------------------------------------------------------- universo
 def universo() -> None:
     cad, ltm = cadastro(), ler("balancos/_ltm", {}) or {}
-    div = {}
     linhas = []
     nomes = {p["ativo"]: p.get("nome") for p in posicoes} | {r["ticker"]: r.get("empresa") for r in radar} | {w["ativo"]: w.get("nome") for w in watch}
     for t in TODOS:
@@ -248,6 +247,14 @@ def universo() -> None:
         return
     gravar("universo", linhas, compacto=True)
     carimbar("universo", "Universo de ações", "Ações do Ibovespa e as que você acompanha: preço e retornos do Yahoo Finance, múltiplos com os balanços da CVM.")
+    # a carteira usa os mesmos múltiplos (CVM), para não haver dois P/L diferentes no hub
+    fund, por = ler("fundamentos", []), {x["ticker"]: x for x in linhas if x["meu"] and x["tipo"]}
+    for f in fund:
+        x = por.get(f["ativo"])
+        campo = {"P/L": "pl", "P/VP": "pvp", "ROE": "roe", "Valor de mercado": "mcap"}.get(f["indicador"])
+        if x and campo and x.get(campo) is not None:
+            f.update(valor=round(x[campo] / 1000, 4) if campo == "mcap" else x[campo], data=hoje.isoformat(), nota=f"12 meses até {x['ate']}", fonte="CVM e Yahoo Finance", url="https://dados.cvm.gov.br")
+    gravar("fundamentos", fund)
     print("universo:", len(linhas), "| com P/L:", sum(1 for x in linhas if x["pl"]), "| com ROE:", sum(1 for x in linhas if x["roe"] is not None), "| com DY:", sum(1 for x in linhas if x["dy"] is not None))
 
 
@@ -308,6 +315,9 @@ def mundo() -> None:
         try:
             c = bruto[s]["Close"].dropna().astype(float)
             u = float(c.iloc[-1])
+            if (hoje - c.index[-1].date()).days > 10:
+                log.append(f"mundo {nome}: parado desde {c.index[-1].date()}")
+                continue
             ret = lambda k: num(u / float(c.iloc[-1 - k]) - 1) if len(c) > k else None
             ano = c[c.index.year < c.index[-1].year]
             linhas.append({"grupo": g, "nome": nome, "simbolo": s, "valor": num(u, 4), "data": c.index[-1].date().isoformat(), "var": ret(1), "r5": ret(5), "r1m": ret(21),

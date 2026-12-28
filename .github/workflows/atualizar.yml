@@ -45,6 +45,10 @@ jobs:
         continue-on-error: true
         run: python scripts/coletar.py
 
+      - name: Universo Ibovespa, mundo, fatores e agenda
+        continue-on-error: true
+        run: python scripts/universo.py
+
       - name: Risco, CAPM, Markowitz e extrato (projeto Carteira vs BOVA11)
         continue-on-error: true
         run: python scripts/analise.py
