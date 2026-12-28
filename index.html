@@ -15,10 +15,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
-<link rel="stylesheet" href="assets/theme.css?v=202612060412">
+<link rel="stylesheet" href="assets/theme.css?v=202612281830">
+<link rel="stylesheet" href="assets/pro.css?v=202612281830">
 <script>try{var t=localStorage.getItem("hub-tema");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<script src="assets/d3.min.js?v=202612060412"></script>
-<script src="assets/runtime.js?v=202612060412"></script>
+<script src="assets/d3.min.js?v=202612281830"></script>
+<script src="assets/runtime.js?v=202612281830"></script>
 </head>
 <body>
 <main class="hub-shell">
@@ -28,18 +29,17 @@
     <form class="t-cmd" role="search" autocomplete="off">
       <label class="t-sr" for="t-cmd-in">Comando</label>
       <span class="t-prompt" aria-hidden="true">&gt;</span>
-      <input id="t-cmd-in" list="t-cmd-list" placeholder="Ativo ou comando (VALE3, IBOV, NEWS, CURVA, HELP)" spellcheck="false" autocapitalize="characters" enterkeyhint="go">
+      <input id="t-cmd-in" list="t-cmd-list" placeholder="Ativo, função ou os dois: VALE3, NEWS, VALE3 FA, HELP" spellcheck="false" autocapitalize="characters" enterkeyhint="go">
       <datalist id="t-cmd-list"></datalist>
       <kbd class="t-kbd" aria-hidden="true">/</kbd>
     </form>
     <span class="t-clock" id="t-clock">—</span>
+    <button type="button" class="t-theme" id="t-janelas" title="Quatro janelas (JANELAS)" aria-label="Abrir quatro janelas">⊞</button>
     <button type="button" class="t-theme" id="t-theme" aria-label="Alternar tema claro e escuro">◐</button>
   </div>
   <div class="t-tape" aria-label="Cotações"><div class="t-tape-in" id="t-tape"></div></div>
   <div class="t-help" id="t-help" hidden>
-    <b>Comandos</b>: digite um ticker (VALE3, PETR4, IBOV, BOVA11, SPX, USDBRL) para abrir o ativo · CARTEIRA · NEWS · CURVA / TESOURO · FOCUS · RISCO / MARKOWITZ / CAPM · PLAN · TOOLS · BANCOS / RADAR · INFLEX · ESTUDOS · GLOSS · HOME.
-    <b>Atalhos</b>: <kbd>/</kbd> abre o comando, <kbd>Esc</kbd> fecha, <kbd>1</kbd>–<kbd>9</kbd> e <kbd>0</kbd> trocam de aba, <kbd>←</kbd> <kbd>→</kbd> trocam o ativo na aba Ativo.
-  </div>
+    </div>
 </div>
 <style>
   .cw { display: flex; flex-direction: column; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); }
@@ -195,24 +195,14 @@
 </style>
 
 <div class="cw">
-  <header class="cw-head" id="topo">
-    <h1>Hub de investimentos</h1>
-    <p class="cw-take">Patrimônio total de <b data-draw="pg-total" data-source="patrimonio_geral" data-field="total">—</b>, sendo <b data-draw="pg-rf" data-source="patrimonio_geral" data-field="renda_fixa">—</b> em renda fixa. As ações e o ETF valem <b data-draw="tk-patrimonio" data-source="totais" data-field="patrimonio">—</b>, <b data-draw="tk-resultado" data-source="totais" data-field="resultado">—</b> (<b data-draw="tk-pct" data-source="totais" data-field="resultado_pct">—</b>) em relação ao que foi aplicado na compra de <span data-draw="tk-compra" data-source="totais" data-field="data_compra">—</span>. No mesmo período o Ibovespa variou <b data-draw="tk-ibov" data-source="indices_ret" data-where="indicador=Ibovespa" data-field="retorno">—</b> e o CDI rendeu <b data-draw="tk-cdi" data-source="indices_ret" data-where="indicador=CDI" data-field="retorno">—</b>. Cotações de <span data-draw="tk-data" data-source="totais" data-field="cotado_em">—</span>.</p>
-  </header>
-
   <nav class="cw-tabs" role="tablist" aria-label="Páginas do hub">
     <button type="button" role="tab" data-tab="inicio" aria-selected="true">Início</button>
     <button type="button" role="tab" data-tab="carteira" aria-selected="false">Carteira</button>
     <button type="button" role="tab" data-tab="ativo" aria-selected="false">Ativo</button>
     <button type="button" role="tab" data-tab="mercado" aria-selected="false">Mercado</button>
-    <button type="button" role="tab" data-tab="inflexoes" aria-selected="false">Inflexões e valuation</button>
-    <button type="button" role="tab" data-tab="estudos" aria-selected="false">Estudos</button>
-    <button type="button" role="tab" data-tab="markowitz" aria-selected="false">Markowitz e risco</button>
-    <button type="button" role="tab" data-tab="planejamento" aria-selected="false">Planejamento</button>
-    <button type="button" role="tab" data-tab="ferramentas" aria-selected="false">Ferramentas</button>
-    <button type="button" role="tab" data-tab="bancos" aria-selected="false">Bancos e radar</button>
-    <button type="button" role="tab" data-tab="glossario" aria-selected="false">Glossário</button>
+    <button type="button" role="tab" data-tab="planejar" aria-selected="false">Planejar</button>
   </nav>
+  <nav class="p-subs" id="p-subs" aria-label="Funções da página" hidden></nav>
 
   <div class="cw-page" id="inicio" role="tabpanel">
     <section class="cw-kpis" aria-label="Resumo da carteira">
@@ -238,17 +228,22 @@
       </div>
     </section>
 
+    <section class="cw-card" id="agir">
+      <h2>O que fazer agora</h2>
+      <div class="cw-list" data-draw="p-agir" data-source="operacoes agenda alvo_classes">—</div>
+    </section>
+
     <section class="cw-grid">
       <div class="cw-card" id="inicio-alertas">
         <h2>Alertas</h2>
         <div class="cw-list dash-skeleton" data-draw="alertas" data-source="alertas">—</div>
-        <button type="button" class="cw-more" data-goto="planejamento">Ver rebalanceamento</button>
+        <button type="button" class="cw-more" data-goto="planejar/PLAN">Ver rebalanceamento</button>
       </div>
       <div class="cw-card cw-resumo" id="inicio-resumo">
         <div class="cw-item-m">Mercado · <span data-draw="resumo-data" data-source="resumo_mercado" data-field="data">—</span></div>
         <h2 data-draw="resumo-titulo" data-source="resumo_mercado" data-field="titulo">—</h2>
         <p data-draw="resumo-texto" data-source="resumo_mercado" data-field="texto">—</p>
-        <button type="button" class="cw-more" data-goto="mercado">Ver notícias e indicadores</button>
+        <button type="button" class="cw-more" data-goto="mercado/NEWS">Ver notícias e indicadores</button>
       </div>
     </section>
 
@@ -264,30 +259,11 @@
       </div>
     </section>
 
-    <section class="cw-card" id="atalhos">
-      <h2>Para onde ir</h2>
-      <div class="cw-gotos">
-        <button type="button" class="cw-goto" data-goto="carteira"><b>Carteira</b><span>Posições, proventos, linha do tempo e diário</span></button>
-        <button type="button" class="cw-goto" data-goto="mercado"><b>Mercado</b><span>Notícias, indicadores e agenda</span></button>
-        <button type="button" class="cw-goto" data-goto="inflexoes"><b>Inflexões e valuation</b><span>Momento da bolsa, estratégias e preço justo</span></button>
-        <button type="button" class="cw-goto" data-goto="estudos"><b>Estudos</b><span>Tese, riscos e números de cada ativo</span></button>
-        <button type="button" class="cw-goto" data-goto="markowitz"><b>Markowitz e risco</b><span>Fronteira eficiente, correlação e radar</span></button>
-        <button type="button" class="cw-goto" data-goto="planejamento"><b>Planejamento</b><span>Alocação-alvo, renda fixa e simulador de aporte</span></button>
-        <button type="button" class="cw-goto" data-goto="ferramentas"><b>Ferramentas</b><span>Projeção, estresse, comparador e IR</span></button>
-        <button type="button" class="cw-goto" data-goto="bancos"><b>Bancos e radar</b><span>Recomendações, ações e FIIs para estudar</span></button>
-        <button type="button" class="cw-goto" data-goto="glossario"><b>Glossário</b><span>Os termos do painel explicados</span></button>
-      </div>
-    </section>
+    
   </div>
 
   <div class="cw-page" id="carteira" role="tabpanel" hidden>
-  <section class="cw-card" id="alertas">
-    <h2>Alertas</h2>
-    <p class="cw-note">Queda de 10% ou mais sobre o preço médio, alta de 15% ou mais, data-com ou evento dos seus ativos nos próximos 7 dias e ativos com dois ou mais bancos recomendando venda.</p>
-    <div class="cw-list dash-skeleton" data-draw="alertas" data-source="alertas">—</div>
-  </section>
-
-  <section class="cw-kpis" aria-label="Resumo">
+    <section data-sub="PORT" class="cw-kpis" aria-label="Resumo">
     <div class="cw-card">
       <div class="cw-kpi-label">Ações e ETF</div>
       <b class="cw-kpi-val" data-draw="kpi-patrimonio" data-source="totais" data-field="patrimonio">—</b>
@@ -310,26 +286,7 @@
     </div>
   </section>
 
-  <section class="cw-card" id="linha-do-tempo">
-    <h2>Linha do tempo do patrimônio</h2>
-    <p class="cw-note">Um ponto a cada fechamento de dia útil, contra o valor aplicado. O primeiro ponto é a compra.</p>
-    <div class="cw-chart dash-skeleton" data-draw="linha-tempo" data-source="historico_patrimonio">—</div>
-  </section>
-
-  <section class="cw-grid">
-    <div class="cw-card" id="alocacao">
-      <h2>Alocação por classe</h2>
-      <p class="cw-note">Peso de cada classe no patrimônio atual. SPXI11 conta como exterior (ETF do S&amp;P 500 na B3).</p>
-      <div class="cw-bars cw-alloc dash-skeleton" data-draw="alocacao" data-source="alocacao">—</div>
-    </div>
-    <div class="cw-card" id="resultado-por-ativo">
-      <h2>Resultado por ativo</h2>
-      <p class="cw-note">Variação do preço atual sobre o preço médio, sem proventos.</p>
-      <div class="cw-bars cw-res dash-skeleton" data-draw="resultado-ativos" data-source="carteira">—</div>
-    </div>
-  </section>
-
-  <section class="cw-card" id="posicoes">
+    <section data-sub="PORT" class="cw-card" id="posicoes">
     <h2>Posições</h2>
     <p class="cw-note">Clique num cabeçalho para ordenar.</p>
     <div class="cw-table-wrap">
@@ -352,7 +309,20 @@
     </div>
   </section>
 
-  <section class="cw-card" id="registrar">
+    <section data-sub="PORT" class="cw-grid">
+    <div class="cw-card" id="alocacao">
+      <h2>Alocação por classe</h2>
+      <p class="cw-note">Peso de cada classe no patrimônio atual. SPXI11 conta como exterior (ETF do S&amp;P 500 na B3).</p>
+      <div class="cw-bars cw-alloc dash-skeleton" data-draw="alocacao" data-source="alocacao">—</div>
+    </div>
+    <div class="cw-card" id="resultado-por-ativo">
+      <h2>Resultado por ativo</h2>
+      <p class="cw-note">Variação do preço atual sobre o preço médio, sem proventos.</p>
+      <div class="cw-bars cw-res dash-skeleton" data-draw="resultado-ativos" data-source="carteira">—</div>
+    </div>
+  </section>
+
+    <section data-sub="PORT" class="cw-card" id="registrar">
     <h2>Registrar</h2>
     <p class="cw-note">Abre um formulário no GitHub (entre com a sua conta). Ao enviar, a carteira, o diário e o site se atualizam sozinhos em 1 ou 2 minutos, e a resposta aparece na própria página do formulário.</p>
     <div class="cw-gotos">
@@ -363,41 +333,15 @@
     </div>
   </section>
 
-  <section class="cw-card" id="extrato">
-    <h2>Extrato mensal</h2>
-    <p class="cw-note">Rentabilidade de cada mês por cota, como extrato de fundo: aportes não contam como ganho. Proventos não incluídos. O primeiro mês começa no dia da compra.</p>
-    <div class="cw-table-wrap">
-      <table>
-        <thead><tr><th class="cw-left">Mês</th><th>Carteira</th><th>CDI</th><th>Ibovespa</th><th class="cw-hide">Contra o CDI</th><th>Patrimônio</th><th class="cw-hide">Aportes</th></tr></thead>
-        <tbody data-draw="t-extrato" data-source="extrato_mensal"></tbody>
-      </table>
-    </div>
-    <p class="cw-note" data-draw="t-relatorios" data-source="relatorios">—</p>
+    <section data-sub="PERF" class="cw-card" id="linha-do-tempo">
+    <h2>Linha do tempo do patrimônio</h2>
+    <p class="cw-note">Um ponto a cada fechamento de dia útil, contra o valor aplicado. O primeiro ponto é a compra.</p>
+    <div class="cw-chart dash-skeleton" data-draw="linha-tempo" data-source="historico_patrimonio">—</div>
   </section>
 
-  <section class="cw-card" id="diario">
-    <h2>Diário de decisões</h2>
-    <p class="cw-note">Cada compra, venda ou decisão com o motivo, e como foi desde então. Para registrar, use o cartão Registrar acima (ou me peça). As vendas daqui alimentam o cálculo de IR.</p>
-    <div class="cw-table-wrap">
-      <table data-source="diario_calc" data-row-key="chave">
-        <thead>
-          <tr>
-            <th data-field="data">Data</th>
-            <th data-field="ativo" class="cw-left">Ativo</th>
-            <th data-field="tipo" class="cw-left">Decisão</th>
-            <th data-field="preco" class="cw-hide">Preço</th>
-            <th data-field="desde">Desde então</th>
-            <th data-field="motivo" class="cw-left cw-hide">Motivo</th>
-            <th data-field="revisar_em">Revisar em</th>
-          </tr>
-        </thead>
-        <tbody data-draw="diario-linhas"></tbody>
-      </table>
-    </div>
-  </section>
+    <section data-sub="PERF" class="cw-card" id="atrib"><h2>De onde veio o resultado</h2><div data-draw="p-atrib" data-source="carteira">—</div></section>
 
-  <section class="cw-grid">
-    <div class="cw-card" id="desde-a-compra">
+    <section data-sub="PERF" class="cw-card" id="desde-a-compra">
       <h2>Desde a compra, contra o mercado</h2>
       <p class="cw-note">Retorno da carteira desde a compra no dia seguinte às eleições, ao lado dos índices no mesmo período. Os índices partem do fechamento daquele dia; o CDI é a taxa do mês por dia útil.</p>
       <div class="cw-bars cw-cmp dash-skeleton" data-draw="comparacao" data-source="comparacao">—</div>
@@ -415,9 +359,21 @@
         </table>
       </div>
       <p class="cw-note">O S&amp;P 500 está em dólar; o SPXI11 acompanha o índice em reais, por isso também ganha quando o dólar sobe.</p>
-    </div>
+    </section>
 
-    <div class="cw-card" id="proventos">
+    <section data-sub="PERF" class="cw-card" id="extrato">
+    <h2>Extrato mensal</h2>
+    <p class="cw-note">Rentabilidade de cada mês por cota, como extrato de fundo: aportes não contam como ganho. Proventos não incluídos. O primeiro mês começa no dia da compra.</p>
+    <div class="cw-table-wrap">
+      <table>
+        <thead><tr><th class="cw-left">Mês</th><th>Carteira</th><th>CDI</th><th>Ibovespa</th><th class="cw-hide">Contra o CDI</th><th>Patrimônio</th><th class="cw-hide">Aportes</th></tr></thead>
+        <tbody data-draw="t-extrato" data-source="extrato_mensal"></tbody>
+      </table>
+    </div>
+    <p class="cw-note" data-draw="t-relatorios" data-source="relatorios">—</p>
+  </section>
+
+    <section data-sub="DVD" class="cw-card" id="proventos">
       <div class="cw-prov-head">
         <h2>Proventos a receber</h2>
         <span class="cw-prov-total" data-draw="prov-total" data-source="proventos_total" data-field="total_liquido">—</span>
@@ -440,10 +396,9 @@
         </table>
       </div>
       <p class="cw-note">Garantido: a data-com já passou e você tinha a ação. Anunciado: é preciso manter a ação até o fim da data-com. VALE3 e BBAS3 ainda não anunciaram nada com data-com depois da compra, e o SPXI11 reinveste os dividendos no próprio fundo.</p>
-    </div>
-  </section>
+    </section>
 
-  <section class="cw-card" id="calendario-proventos">
+    <section data-sub="DVD" class="cw-card" id="calendario-proventos">
     <div class="cw-prov-head">
       <h2>Proventos nos próximos 12 meses</h2>
       <span class="cw-prov-total" data-draw="cal-total" data-source="proventos_projetados" data-field="valor">—</span>
@@ -451,407 +406,225 @@
     <p class="cw-note">Valores brutos com as quantidades de hoje. Barras cheias: já garantidos ou anunciados. Barras claras: projeção, repetindo o que cada empresa pagou nos últimos 12 meses. Garantidos ou anunciados: <b data-draw="cal-confirmado" data-source="proventos_projetados" data-field="valor">—</b>.</p>
     <div class="cw-chart dash-skeleton" data-draw="cal-grafico" data-source="proventos_projetados">—</div>
   </section>
-  </div>
 
-  <div class="cw-page" id="ativo" role="tabpanel" hidden>
-    <section class="cw-card t-quote" aria-label="Cotação do ativo">
-      <div class="t-pick" data-draw="t-pick" data-source="posicoes radar">—</div>
-      <div class="t-quote-head" data-draw="t-quote" data-source="posicoes">—</div>
-      <div class="t-stats" data-draw="t-stats" data-source="posicoes">—</div>
-    </section>
-
-    <section class="cw-card">
-      <div class="t-chart-head">
-        <h2>Gráfico</h2>
-        <div class="cw-chips t-range" role="group" aria-label="Período">
-          <button type="button" data-range="21" aria-pressed="false">1M</button>
-          <button type="button" data-range="63" aria-pressed="false">3M</button>
-          <button type="button" data-range="126" aria-pressed="true">6M</button>
-          <button type="button" data-range="252" aria-pressed="false">1A</button>
-          <button type="button" data-range="9999" aria-pressed="false">2A</button>
+    <section data-sub="DVD" class="cw-card" id="yield-on-cost">
+        <div class="cw-prov-head">
+          <h2>Proventos em 12 meses</h2>
+          <span class="cw-prov-total" data-draw="renda-anual" data-source="renda_total" data-field="renda_anual">—</span>
         </div>
-      </div>
-      <p class="cw-note">Candles diários do Yahoo Finance, com médias móveis de 20, 50 e 200 pregões e volume. Passe o mouse para ver cada dia.</p>
-      <div class="cw-chart t-candles" data-draw="t-candles" data-source="posicoes">—</div>
-      <div class="cw-legend"><span style="--sw: var(--chart-1)">MM20</span><span style="--sw: var(--chart-2)">MM50</span><span style="--sw: var(--chart-4)">MM200</span></div>
-    </section>
-
-    <section class="cw-card" id="comparar">
-      <h2>Comparar (base 100)</h2>
-      <p class="cw-note">Escolha os ativos para ver quanto cada um rendeu no período do gráfico acima, todos partindo de 100. Preços sem proventos.</p>
-      <div class="t-pick" data-draw="t-comp-pick" data-source="posicoes">—</div>
-      <div class="cw-chart t-comp" data-draw="t-comp" data-source="posicoes">—</div>
-    </section>
-
-    <section class="cw-grid">
-      <div class="cw-card">
-        <h2>Sua posição</h2>
-        <div data-draw="t-posicao" data-source="carteira">—</div>
-      </div>
-      <div class="cw-card">
-        <h2>Indicadores</h2>
-        <div data-draw="t-fund" data-source="fundamentos">—</div>
-      </div>
-    </section>
-    <section class="cw-grid">
-      <div class="cw-card">
-        <h2>O que dizem os bancos</h2>
-        <div data-draw="t-bancos" data-source="visao_bancos radar">—</div>
-      </div>
-      <div class="cw-card">
-        <h2>Proventos</h2>
-        <div data-draw="t-prov" data-source="proventos_historico proventos">—</div>
-      </div>
-    </section>
-    <section class="cw-card">
-      <h2>Notícias do ativo</h2>
-      <div class="cw-list" data-draw="t-news" data-source="noticias">—</div>
-    </section>
-  </div>
-
-  <div class="cw-page" id="mercado" role="tabpanel" hidden>
-    <section class="cw-card cw-resumo" id="resumo-do-dia">
-      <div class="cw-item-m">Resumo de <span data-draw="resumo-data" data-source="resumo_mercado" data-field="data">—</span></div>
-      <h2 data-draw="resumo-titulo" data-source="resumo_mercado" data-field="titulo">—</h2>
-      <p data-draw="resumo-texto" data-source="resumo_mercado" data-field="texto">—</p>
-    </section>
-
-    <section class="cw-card" id="indicadores">
-      <h2>Indicadores</h2>
-      <p class="cw-note">O último valor encontrado de cada um, com a data e a fonte. Atualizados toda manhã de dia útil.</p>
-      <div class="cw-ind dash-skeleton" data-draw="indicadores" data-source="indicadores">—</div>
-    </section>
-
-    <section class="cw-card" id="noticias">
-      <h2>Notícias</h2>
-      <p class="cw-note">O que importa para a sua carteira e para o mercado, com o efeito de cada notícia nos seus investimentos. As mais importantes têm a borda colorida.</p>
-      <div class="cw-chips" role="group" aria-label="Filtrar notícias">
-        <button type="button" data-cat="" aria-pressed="true">Todas</button>
-        <button type="button" data-cat="Meus ativos" aria-pressed="false">Meus ativos</button>
-        <button type="button" data-cat="Macro Brasil" aria-pressed="false">Macro Brasil</button>
-        <button type="button" data-cat="Juros, bonds e crédito" aria-pressed="false">Juros, bonds e crédito</button>
-        <button type="button" data-cat="M&amp;A" aria-pressed="false">M&amp;A</button>
-        <button type="button" data-cat="Global" aria-pressed="false">Global</button>
-        <button type="button" data-cat="Commodities" aria-pressed="false">Commodities</button>
-      </div>
-      <div class="cw-list dash-skeleton" data-draw="noticias" data-source="noticias">—</div>
-    </section>
-
-    <section class="cw-card" id="mapa">
-      <div class="t-chart-head">
-        <h2>Mapa do Ibovespa</h2>
-        <div class="cw-chips t-mapa-per" role="group" aria-label="Período do mapa">
-          <button type="button" data-mper="var" aria-pressed="true">Dia</button>
-          <button type="button" data-mper="var5" aria-pressed="false">5 dias</button>
-        </div>
-      </div>
-      <p class="cw-note" data-draw="t-mapa-nota" data-source="mapa_ibov">Cada bloco é uma ação do índice, do tamanho do seu peso na carteira teórica da B3, agrupada por setor. Clique para abrir o ativo quando ele estiver na sua lista.</p>
-      <div class="cw-chart t-mapa" data-draw="t-mapa" data-source="mapa_ibov">—</div>
-    </section>
-
-    <section class="cw-grid">
-      <div class="cw-card">
-        <h2>Curva do Tesouro Direto</h2>
-        <p class="cw-note">Taxa de compra de cada título por prazo, no último dia publicado pelo Tesouro. IPCA+ paga a taxa acima da inflação; o Prefixado, a taxa total.</p>
-        <div class="cw-chart t-curva" data-draw="t-curva" data-source="tesouro">—</div>
-        <div class="cw-legend"><span style="--sw: var(--chart-1)">Tesouro IPCA+ (real)</span><span style="--sw: var(--chart-2)">Tesouro Prefixado (nominal)</span></div>
-      </div>
-      <div class="cw-card">
-        <h2>Taxas no último ano</h2>
-        <p class="cw-note">Os dois títulos de referência dia a dia. Taxa subindo deixa o título mais barato e é o que costuma acontecer quando o risco fiscal preocupa.</p>
-        <div class="cw-chart t-tes-hist" data-draw="t-tes-hist" data-source="tesouro_hist">—</div>
-      </div>
-    </section>
-
-    <section class="cw-card" id="agenda">
-      <h2>Agenda</h2>
-      <p class="cw-note">Eventos das próximas semanas que mexem com a sua carteira ou com o mercado.</p>
-      <div class="cw-table-wrap">
-        <table data-source="agenda" data-row-key="data,evento">
-          <thead>
-            <tr>
-              <th data-field="data">Data</th>
-              <th data-field="evento" class="cw-left">Evento</th>
-              <th data-field="por_que" class="cw-left cw-hide">Por que importa</th>
-            </tr>
-          </thead>
-          <tbody data-draw="agenda-linhas"></tbody>
-        </table>
-      </div>
-    </section>
-  </div>
-
-  <div class="cw-page" id="inflexoes" role="tabpanel" hidden>
-    <p class="cw-take">Sinais para identificar viradas: o quanto a bolsa já caiu, se a tendência é de alta ou de baixa, se está barata e o que aconteceu historicamente depois de momentos parecidos. Nenhum sinal prevê o futuro; eles ajudam a decidir quanto e quando aportar.</p>
-
-    <section class="cw-card" id="onde-estamos">
-      <h2>Onde o Ibovespa está agora</h2>
-      <p class="cw-note">Calculado com os fechamentos mensais desde 2000, até <span data-draw="inf-mes" data-source="ibov_estado" data-field="mes">—</span>.</p>
-      <div class="cw-ind dash-skeleton" data-draw="inf-tiles" data-source="ibov_estado valuation_mercado premio_sp">—</div>
-    </section>
-
-    <section class="cw-card" id="historico-cenarios">
-      <h2>O que aconteceu nos 12 meses seguintes</h2>
-      <p class="cw-note">Retorno do Ibovespa nos 12 meses depois de cada situação, de 2000 a hoje. A linha destacada é a situação atual.</p>
-      <div class="cw-table-wrap">
-        <table data-source="ibov_cenarios" data-row-key="cenario">
-          <thead>
-            <tr>
-              <th data-field="cenario">Situação</th>
-              <th data-field="meses">Meses</th>
-              <th data-field="media">Retorno médio</th>
-              <th data-field="mediana" class="cw-hide">Mediana</th>
-              <th data-field="positivos">Positivos</th>
-              <th data-field="acima_cdi">Acima do CDI</th>
-            </tr>
-          </thead>
-          <tbody data-draw="cenarios-linhas"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="cw-grid">
-      <div class="cw-card" id="quedas-fortes">
-        <h2>Depois de meses de queda forte</h2>
-        <p class="cw-note">Todos os meses desde 2000 em que o Ibovespa caiu 9% ou mais, e o que veio depois.</p>
+        <p class="cw-note">Quanto cada ativo pagou por ação nos últimos 12 meses (bruto, pela data-com) e quanto isso rende sobre o seu preço médio. Na carteira toda: <b data-draw="yoc-carteira" data-source="renda_total" data-field="yoc_carteira">—</b> sobre o aplicado.</p>
         <div class="cw-table-wrap">
-          <table data-source="quedas_fortes" data-row-key="mes">
+          <table data-source="proventos_12m" data-row-key="ativo">
             <thead>
               <tr>
-                <th data-field="mes">Mês</th>
-                <th data-field="queda">Queda</th>
-                <th data-field="r3">3 meses</th>
-                <th data-field="r6" class="cw-hide">6 meses</th>
-                <th data-field="r12">12 meses</th>
-                <th data-field="cdi12" class="cw-hide">CDI 12m</th>
+                <th data-field="ativo">Ativo</th>
+                <th data-field="pagamentos" class="cw-hide">Pagamentos</th>
+                <th data-field="dpa_12m">Por ação</th>
+                <th data-field="yoc">Yield on cost</th>
+                <th data-field="dy" class="cw-hide">DY atual</th>
+                <th data-field="renda_anual">Sua renda</th>
               </tr>
             </thead>
-            <tbody data-draw="quedas-linhas"></tbody>
+            <tbody data-draw="yoc-linhas"></tbody>
           </table>
         </div>
+        <p class="cw-caveat">Yield on cost: proventos de 12 meses ÷ preço médio. DY atual: ÷ preço de hoje. JCP tem IR retido na fonte, então o líquido é menor. O SPXI11 reinveste os dividendos no fundo.</p>
+      </section>
+
+    <p data-sub="RISCO" class="cw-take">Com os pesos de hoje, no período de <span data-draw="mk-periodo" data-source="ret_mensal">—</span>, a carteira teria rendido <b data-draw="mk-geo" data-source="resumo_risco" data-field="retorno_geo">—</b> ao ano, contra <b data-draw="mk-cdi" data-source="resumo_risco" data-field="cdi_aa">—</b> do CDI e <b data-draw="mk-ibov" data-source="resumo_risco" data-field="ibov_geo">—</b> do Ibovespa.</p>
+
+    <section data-sub="RISCO" class="cw-kpis" aria-label="Risco e retorno da carteira">
+      <div class="cw-card">
+        <div class="cw-kpi-label">Retorno esperado</div>
+        <b class="cw-kpi-val" data-draw="mk-ret" data-source="resumo_risco" data-field="retorno_aa">—</b>
+        <div class="cw-kpi-sub">Média mensal × 12</div>
       </div>
-      <div class="cw-card" id="grafico-quedas">
-        <h2>Quedas do Ibovespa desde o topo</h2>
-        <p class="cw-note">Quanto o índice estava abaixo do maior nível anterior, mês a mês. Os vales foram os melhores momentos para aportar.</p>
-        <div class="cw-chart dash-skeleton" data-draw="dd-grafico" data-source="ibov_serie">—</div>
+      <div class="cw-card">
+        <div class="cw-kpi-label">Volatilidade</div>
+        <b class="cw-kpi-val" data-draw="mk-vol" data-source="resumo_risco" data-field="volatilidade">—</b>
+        <div class="cw-kpi-sub">Desvio-padrão ao ano</div>
+      </div>
+      <div class="cw-card">
+        <div class="cw-kpi-label">Índice de Sharpe</div>
+        <b class="cw-kpi-val" data-draw="mk-sharpe" data-source="resumo_risco" data-field="sharpe">—</b>
+        <div class="cw-kpi-sub">Retorno acima do CDI por unidade de risco</div>
+      </div>
+      <div class="cw-card">
+        <div class="cw-kpi-label">Beta</div>
+        <b class="cw-kpi-val" data-draw="mk-beta" data-source="resumo_risco" data-field="beta">—</b>
+        <div class="cw-kpi-sub">Quanto acompanha o Ibovespa (1 = igual)</div>
+      </div>
+      <div class="cw-card">
+        <div class="cw-kpi-label">Maior queda</div>
+        <b class="cw-kpi-val" data-draw="mk-dd" data-source="resumo_risco" data-field="max_queda">—</b>
+        <div class="cw-kpi-sub">Ibovespa: <b data-draw="mk-dd-ibov" data-source="resumo_risco" data-field="ibov_max_queda">—</b></div>
+      </div>
+      <div class="cw-card">
+        <div class="cw-kpi-label">VaR 95% mensal</div>
+        <b class="cw-kpi-val" data-draw="mk-var" data-source="resumo_risco" data-field="var95">—</b>
+        <div class="cw-kpi-sub">Perda de um mês ruim (1 em 20)</div>
       </div>
     </section>
 
-    <section class="cw-card" id="estrategias">
-      <h2>Vale a pena esperar a hora certa para aportar?</h2>
-      <p class="cw-note">R$ 1.000 por mês, com o Ibovespa e o CDI desde 2001. Cada estratégia decide no fim do mês o que fazer no mês seguinte, só com o que já se sabia. Não inclui impostos nem custos.</p>
-      <div class="cw-chips" role="group" aria-label="Período">
-        <button type="button" data-janela="tudo" aria-pressed="true">Desde 2001</button>
-        <button type="button" data-janela="10a" aria-pressed="false">Últimos 10 anos</button>
-        <button type="button" data-janela="5a" aria-pressed="false">Últimos 5 anos</button>
-      </div>
-      <div class="cw-table-wrap">
-        <table data-source="estrategias_aporte" data-row-key="estrategia,janela">
-          <thead>
-            <tr>
-              <th data-field="estrategia">Estratégia</th>
-              <th data-field="tir">Retorno ao ano</th>
-              <th data-field="final">Valor final</th>
-              <th data-field="aportado" class="cw-hide">Aportado</th>
-              <th data-field="em_bolsa" class="cw-hide">Na bolsa no fim</th>
-              <th data-field="pior_queda">Maior queda</th>
-            </tr>
-          </thead>
-          <tbody data-draw="estrategias-linhas"></tbody>
-        </table>
-      </div>
-      <div class="cw-chart dash-skeleton cw-sub" data-draw="estrategias-grafico" data-source="estrategias_curvas">—</div>
-      <p class="cw-caveat">Maior queda: a pior perda do patrimônio acumulado, do pico ao fundo. Retorno ao ano: taxa interna de retorno dos aportes. O Ibovespa já inclui proventos reinvestidos. Passado não garante futuro, e o período tem duas décadas de Selic alta, o que favorece o CDI.</p>
-    </section>
-
-    <section class="cw-card" id="sinais-ativos">
-      <h2>Sinais por ativo</h2>
-      <p class="cw-note">Tendência: preço acima ou abaixo da média dos últimos 10 meses. Queda do topo: em relação ao maior nível dos últimos 5 anos. Seus ativos e os do radar.</p>
-      <div class="cw-table-wrap">
-        <table data-source="sinais_ativos" data-row-key="ativo">
-          <thead>
-            <tr>
-              <th data-field="ativo">Ativo</th>
-              <th data-field="grupo" class="cw-left cw-hide">Grupo</th>
-              <th data-field="tendencia" class="cw-left">Tendência</th>
-              <th data-field="dist_media">vs média 10m</th>
-              <th data-field="mom3" class="cw-hide">3 meses</th>
-              <th data-field="mom12">12 meses</th>
-              <th data-field="queda_topo">Queda do topo</th>
-            </tr>
-          </thead>
-          <tbody data-draw="sinais-linhas"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="cw-card" id="valuation">
-      <h2>Valuation: quanto cada ação vale</h2>
-      <p class="cw-note">Três estimativas de preço justo contra o preço de hoje (a barra preta). Graham: raiz de 22,5 × lucro por ação × patrimônio por ação. Bazin: proventos de 12 meses ÷ 6%, o preço que pagaria 6% ao ano. Bancos: média dos preços-alvo em reais.</p>
-      <div class="cw-table-wrap">
-        <table data-source="valuation" data-row-key="ativo">
-          <thead>
-            <tr>
-              <th data-field="ativo">Ativo</th>
-              <th data-field="preco">Preço</th>
-              <th data-field="graham">Graham</th>
-              <th data-field="bazin">Bazin</th>
-              <th data-field="alvo_bancos">Bancos</th>
-              <th class="cw-left cw-hide">Faixa</th>
-              <th data-field="pl" class="cw-hide">P/L</th>
-              <th data-field="pvp" class="cw-hide">P/VP</th>
-            </tr>
-          </thead>
-          <tbody data-draw="valuation-linhas"></tbody>
-        </table>
-      </div>
-      <div class="cw-legend">
-        <span style="--sw: var(--cw-c0)">Graham</span>
-        <span style="--sw: var(--cw-c1)">Bazin</span>
-        <span style="--sw: var(--cw-c2)">Bancos</span>
-      </div>
-      <p class="cw-caveat">Cada método tem limites: Graham não serve para lucro deprimido (Vale) e exagera em bancos com patrimônio grande e lucro fraco (Banco do Brasil); Bazin depende de os proventos se repetirem; alvos de bancos mudam rápido. Valem mais quando concordam entre si.</p>
-    </section>
-  </div>
-
-  <div class="cw-page" id="estudos" role="tabpanel" hidden>
-    <div class="cw-chips" role="group" aria-label="Escolher ativo">
-      <button type="button" data-ativo="VALE3" aria-pressed="true">VALE3</button>
-      <button type="button" data-ativo="ITUB4" aria-pressed="false">ITUB4</button>
-      <button type="button" data-ativo="BBAS3" aria-pressed="false">BBAS3</button>
-      <button type="button" data-ativo="GGBR4" aria-pressed="false">GGBR4</button>
-      <button type="button" data-ativo="SPXI11" aria-pressed="false">SPXI11</button>
-    </div>
-
-    <section class="cw-card" id="estudo-resumo" data-source="estudos">
-      <div class="cw-item-m" data-draw="est-setor">—</div>
-      <h2 class="cw-big" data-draw="est-empresa">—</h2>
-      <p data-draw="est-resumo">—</p>
-    </section>
-
-    <section class="cw-card" id="estudo-numeros">
-      <h2>Números</h2>
-      <p class="cw-note">Sua posição, o comportamento do ativo nos últimos 5 anos e os indicadores da empresa, cada um com data e fonte.</p>
-      <div class="cw-ind dash-skeleton" data-draw="est-numeros" data-source="carteira estatisticas proventos_12m consenso fundamentos">—</div>
-    </section>
-
-    <section class="cw-card" id="estudo-tese" data-source="estudos">
-      <h2>Tese de investimento</h2>
-      <p class="cw-note">Rascunho montado por mim a partir dos relatórios e notícias desta página. Peça para eu mudar, acrescentar ou registrar suas anotações.</p>
-      <div class="cw-cols">
-        <div><h3>Por que ter</h3><ul data-draw="est-tese"></ul></div>
-        <div><h3>Riscos</h3><ul data-draw="est-riscos"></ul></div>
-        <div><h3>O que pode destravar</h3><ul data-draw="est-catal"></ul></div>
-      </div>
-      <h3>Anotações</h3>
-      <p data-draw="est-notas">—</p>
-    </section>
-
-    <section class="cw-grid">
-      <div class="cw-card" id="estudo-bancos">
-        <h2>O que os bancos dizem</h2>
-        <div class="cw-list dash-skeleton" data-draw="est-bancos" data-source="visao_upside">—</div>
-      </div>
-      <div class="cw-card" id="estudo-noticias">
-        <h2>Notícias do ativo</h2>
-        <div class="cw-list dash-skeleton" data-draw="est-noticias" data-source="noticias">—</div>
-      </div>
-    </section>
-
-    <section class="cw-card" id="estudo-proventos">
-      <h2>Proventos recentes</h2>
-      <p class="cw-note">Valores brutos por ação com data-com a partir de novembro de 2025.</p>
-      <div class="cw-table-wrap">
-        <table data-source="proventos_historico">
-          <thead>
-            <tr>
-              <th>Tipo</th>
-              <th>Por ação</th>
-              <th>Data-com</th>
-              <th>Pagamento</th>
-            </tr>
-          </thead>
-          <tbody data-draw="est-proventos"></tbody>
-        </table>
-      </div>
-    </section>
-  </div>
-
-  <div class="cw-page" id="ferramentas" role="tabpanel" hidden>
-    <section class="cw-card" id="projecao">
-      <h2>Projeção de patrimônio</h2>
-      <p class="cw-note">Quanto o patrimônio pode chegar com aportes mensais, em reais de hoje (retorno acima da inflação). As linhas mostram o cenário base e 3 pontos para cima e para baixo.</p>
-      <div class="cw-controls">
-        <label>Aporte mensal (R$)<input type="number" min="0" max="1000000" step="50" data-param="proj_aporte" data-default="500"></label>
-        <label>Anos<input type="number" min="1" max="50" step="1" data-param="proj_anos" data-default="20"></label>
-        <label>Retorno real ao ano (%)<input type="number" min="-5" max="20" step="0.5" data-param="proj_ret" data-default="5"></label>
-        <label>Meta (R$)<input type="number" min="0" max="100000000" step="1000" data-param="proj_meta" data-default="100000"></label>
-      </div>
-      <div data-source="totais renda_fixa">
-        <p class="cw-sim-sum">Partindo de <b data-draw="proj-inicio">—</b>, no cenário base você chega a <b data-draw="proj-final">—</b>, tendo aportado <b data-draw="proj-aportado">—</b>. <span data-draw="proj-meta">—</span></p>
-        <div class="cw-chart dash-skeleton" data-draw="proj-grafico">—</div>
-      </div>
-    </section>
-
-    <section class="cw-card" id="monte-carlo">
-      <h2>Chance de bater a meta (Monte Carlo)</h2>
-      <p class="cw-note">5.000 futuros sorteados com o aporte, o prazo, o retorno real e a meta acima, e com a volatilidade da sua carteira. A faixa mostra onde caem 80% dos cenários; a linha do meio é o cenário mediano. Valores em reais de hoje.</p>
-      <p class="cw-sim-sum" data-draw="t-mc-sum" data-source="capm">—</p>
-      <div class="cw-chart t-mc" data-draw="t-mc" data-source="capm">—</div>
-    </section>
-
-    <section class="cw-card" id="estresse">
-      <h2>Cenários de estresse</h2>
-      <p class="cw-note">Quanto a carteira de hoje perderia ou ganharia. Choques: estimados pela sensibilidade de cada ativo nos últimos 5 anos. Históricos: o que aconteceu de fato no pior mês de cada tipo.</p>
-      <div class="cw-table-wrap">
-        <table data-source="estresse" data-row-key="cenario">
-          <thead>
-            <tr>
-              <th data-field="cenario">Cenário</th>
-              <th data-field="tipo" class="cw-left cw-hide">Tipo</th>
-              <th data-field="retorno_carteira">Carteira</th>
-              <th data-field="impacto_reais">Em reais</th>
-              <th data-field="ibov" class="cw-hide">Ibovespa</th>
-              <th data-field="pior_ativo" class="cw-left">Pior ativo</th>
-              <th data-field="melhor_ativo" class="cw-left cw-hide">Melhor ativo</th>
-            </tr>
-          </thead>
-          <tbody data-draw="estresse-linhas"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="cw-card" id="comparador-rf">
-      <h2>Comparador de renda fixa</h2>
-      <p class="cw-note">Valor final líquido de IR e de custódia, levando cada título até o fim do prazo. Taxas do Tesouro e da debênture vêm das notícias; CDB e LCI usam o % do CDI que você colocar.</p>
-      <div class="cw-controls">
-        <label>Valor (R$)<input type="number" min="100" max="100000000" step="100" data-param="rf_valor" data-default="10000"></label>
-        <label>Prazo (anos)<input type="number" min="0.5" max="30" step="0.5" data-param="rf_anos" data-default="2"></label>
-        <label>CDI médio esperado (% a.a.)<input type="number" min="0" max="40" step="0.25" data-param="rf_cdi" data-default="13.5"></label>
-        <label>IPCA esperado (% a.a.)<input type="number" min="0" max="30" step="0.25" data-param="rf_ipca" data-default="4.76"></label>
-        <label>CDB (% do CDI)<input type="number" min="50" max="200" step="1" data-param="rf_cdb" data-default="110"></label>
-        <label>LCI/LCA (% do CDI)<input type="number" min="50" max="200" step="1" data-param="rf_lci" data-default="92"></label>
-      </div>
-      <div class="cw-table-wrap" data-source="produtos_rf">
+    <section data-sub="RISCO" class="cw-card t-proj" id="projeto-bova">
+      <div class="cw-item-m">Do projeto Carteira vs BOVA11 · Raphael Franco, Vinicius Verilo e Henrique Holtz</div>
+      <h2>Sua carteira contra o BOVA11, dia a dia</h2>
+      <p class="cw-note">Mesmo método do projeto: retornos diários dos últimos dois anos, pesos de hoje comprados no início e mantidos, CDI como taxa livre de risco e regressão de cada ativo contra o BOVA11 (CAPM). Aqui o CDI é o diário do Banco Central e o ano tem 252 pregões.</p>
+      <p class="cw-sim-sum" data-draw="t-div" data-source="diversificacao">—</p>
+      <div class="cw-chart t-bova" data-draw="t-bova" data-source="carteira_bova">—</div>
+      <div class="cw-legend"><span style="--sw: var(--chart-1)">Minha carteira</span><span style="--sw: var(--chart-2)">BOVA11</span><span style="--sw: var(--chart-3)">CDI</span></div>
+      <div class="cw-table-wrap cw-sub">
         <table>
           <thead>
             <tr>
-              <th>Produto</th>
-              <th>Taxa</th>
-              <th>Valor final líquido</th>
-              <th>Ganho líquido</th>
-              <th>Líquido ao ano</th>
-              <th class="cw-hide">Acima da inflação</th>
-              <th class="cw-left cw-hide">Observação</th>
+              <th class="cw-left">Ativo</th><th>Peso</th><th>Retorno a.a.</th><th class="cw-hide">Volat.</th><th>Sharpe</th>
+              <th>Beta</th><th>Alfa a.a.</th><th class="cw-hide">p-valor</th><th class="cw-hide">R²</th><th class="cw-hide">CAPM</th>
             </tr>
           </thead>
-          <tbody data-draw="rf-comparador"></tbody>
+          <tbody data-draw="t-capm" data-source="capm"></tbody>
         </table>
       </div>
-      <p class="cw-caveat">IR regressivo: 22,5% até 180 dias, 20% até 360, 17,5% até 720 e 15% depois. LCI, LCA e debêntures incentivadas são isentas. Custódia do Tesouro: 0,2% ao ano (no Tesouro Selic, só acima de R$ 10 mil). Cálculo aproximado, sem marcação a mercado.</p>
+      <p class="cw-caveat" data-draw="t-capm-nota" data-source="capm">—</p>
     </section>
 
-    <section class="cw-card" id="imposto">
+    <section data-sub="RISCO" class="cw-card" id="setores">
+        <h2>Concentração por setor</h2>
+        <p class="cw-note">Peso de cada setor no patrimônio de hoje.</p>
+        <div class="cw-bars cw-alloc dash-skeleton" data-draw="setores" data-source="setores">—</div>
+        <h3 id="exposicao-dolar">Exposição ao dólar</h3>
+        <p class="cw-note">Sensibilidade: quanto o ativo variou em média, no mês, para cada 1% de alta do dólar nos últimos 5 anos. Acima de zero, ele protege quando o dólar sobe. Repare que ter receita em dólar não garante proteção: quando o dólar dispara por estresse no Brasil, as ações brasileiras costumam cair juntas.</p>
+        <div class="cw-table-wrap">
+          <table data-source="dolar" data-row-key="ativo">
+            <thead>
+              <tr>
+                <th data-field="ativo">Ativo</th>
+                <th data-field="exposicao" class="cw-left">Receita em dólar</th>
+                <th data-field="sensibilidade">Sensibilidade</th>
+                <th data-field="peso">Peso</th>
+              </tr>
+            </thead>
+            <tbody data-draw="dolar-linhas"></tbody>
+          </table>
+        </div>
+      </section>
+
+    <section data-sub="RISCO" class="cw-grid">
+      <div class="cw-card" id="fronteira-eficiente">
+        <h2>Fronteira eficiente</h2>
+        <p class="cw-note">Cada ponto é risco × retorno anual. A linha é a melhor combinação possível dos seus 5 ativos para cada nível de risco, sem venda a descoberto e com cada ativo entre 5% e 35% (limites do projeto Carteira vs BOVA11). Passe o mouse para ver os pesos.</p>
+        <div class="cw-chart dash-skeleton" data-draw="fronteira" data-source="otimizacao estatisticas resumo_risco">—</div>
+        <div class="cw-legend">
+          <span style="--sw: var(--cw-c0)">Minha carteira</span>
+          <span style="--sw: var(--cw-c1)">Mínima variância</span>
+          <span style="--sw: var(--cw-c2)">Máximo Sharpe</span>
+          <span style="--sw: var(--cw-c3)">Mesmo risco, mais retorno</span>
+          <span style="--sw: var(--cds-chart-muted)">Ativos</span>
+        </div>
+      </div>
+      <div class="cw-card" id="correlacao">
+        <h2>Correlação entre os ativos</h2>
+        <p class="cw-note">De −1 a 1, com retornos mensais. Perto de 1: andam juntos e diversificam pouco. Negativa: um tende a subir quando o outro cai.</p>
+        <div class="cw-heat dash-skeleton" data-draw="correlacao" data-source="correlacao">—</div>
+      </div>
+    </section>
+
+    <section data-sub="RISCO" class="cw-card" id="pesos">
+      <h2>Ativos e pesos sugeridos</h2>
+      <p class="cw-note">Estatísticas anuais de cada ativo e o peso que ele teria em cada carteira otimizada.</p>
+      <div class="cw-table-wrap">
+        <table data-source="pesos" data-row-key="ativo">
+          <thead>
+            <tr>
+              <th data-field="ativo">Ativo</th>
+              <th data-field="retorno_aa">Retorno</th>
+              <th data-field="volatilidade">Volat.</th>
+              <th data-field="sharpe" class="cw-hide">Sharpe</th>
+              <th data-field="beta" class="cw-hide">Beta</th>
+              <th data-field="peso_atual">Hoje</th>
+              <th data-field="peso_minvar">Mín. var.</th>
+              <th data-field="peso_maxsharpe">Máx. Sharpe</th>
+              <th data-field="peso_mesmorisco">Mesmo risco</th>
+            </tr>
+          </thead>
+          <tbody data-draw="pesos-linhas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section data-sub="RISCO" class="cw-card" id="simulacao">
+      <h2>R$ 100 investidos com os pesos de hoje</h2>
+      <p class="cw-note">Simulação mês a mês, rebalanceando para os pesos atuais, contra Ibovespa e CDI.</p>
+      <div class="cw-chart dash-skeleton" data-draw="simulacao" data-source="historico_sim">—</div>
+    </section>
+
+    <section data-sub="RISCO" class="cw-card" id="radar-markowitz">
+      <h2>O radar na sua carteira</h2>
+      <p class="cw-note">As ações do radar nos mesmos 5 anos, e o que aconteceria com a carteira de hoje se 10% dela fosse para cada uma (o resto diminuindo na mesma proporção). Correlação baixa com a carteira significa que diversifica.</p>
+      <div class="cw-table-wrap">
+        <table data-source="radar_stats" data-row-key="ativo">
+          <thead>
+            <tr>
+              <th data-field="ativo">Ativo</th>
+              <th data-field="retorno_aa">Retorno</th>
+              <th data-field="volatilidade">Volat.</th>
+              <th data-field="sharpe" class="cw-hide">Sharpe</th>
+              <th data-field="corr_carteira">Correlação com a carteira</th>
+              <th data-field="com10_ret" class="cw-hide">Carteira: retorno</th>
+              <th data-field="com10_vol">Carteira: volat.</th>
+              <th data-field="com10_sharpe">Carteira: Sharpe</th>
+            </tr>
+          </thead>
+          <tbody data-draw="radar-stats-linhas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section data-sub="RISCO" class="cw-card" id="markowitz-ampliado">
+      <h2>Carteiras otimizadas com os 10 ativos</h2>
+      <p class="cw-note">Seus 5 ativos mais os 5 do radar, com no máximo 25% em cada um para não concentrar. A de mínima variância é a mais confiável, porque não depende de adivinhar retornos: só de volatilidade e correlação.</p>
+      <div class="cw-table-wrap">
+        <table data-source="otimizacao_ampliada resumo_risco" data-row-key="carteira">
+          <thead>
+            <tr>
+              <th data-field="carteira">Carteira</th>
+              <th data-field="retorno">Retorno</th>
+              <th data-field="volatilidade">Volat.</th>
+              <th data-field="sharpe">Sharpe</th>
+              <th class="cw-left">Composição</th>
+            </tr>
+          </thead>
+          <tbody data-draw="ampliada-linhas"></tbody>
+        </table>
+      </div>
+      <p class="cw-caveat">Petrobras e Embraer subiram muito nos últimos 5 anos (43% e 37% ao ano), por isso dominam a carteira de máximo Sharpe. Retornos tão altos raramente se repetem: use como direção, não como promessa.</p>
+    </section>
+
+    <p data-sub="RISCO" class="cw-caveat">Como ler: retornos mensais ajustados por proventos (Mais Retorno). O SPXI11 foi aproximado pelo S&amp;P 500 Total Return em dólar convertido pela variação do dólar. Markowitz supõe que o passado se repete; os pesos ótimos mudam bastante com pequenas mudanças nos dados e servem como direção para os próximos aportes, não como ordem de compra e venda.</p>
+
+    <section data-sub="CORR" class="cw-card" id="corr"><h2>Correlação entre quaisquer ativos</h2><p class="cw-note">Retornos diários do período. Perto de 1, os dois andam juntos; perto de 0, um não diz nada sobre o outro; abaixo de 0, um costuma compensar o outro.</p><div data-draw="p-corr" data-source="posicoes universo">—</div></section>
+
+    <section data-sub="DIARIO" class="cw-card" id="diario">
+    <h2>Diário de decisões</h2>
+    <p class="cw-note">Cada compra, venda ou decisão com o motivo, e como foi desde então. Para registrar, use o cartão Registrar acima (ou me peça). As vendas daqui alimentam o cálculo de IR.</p>
+    <div class="cw-table-wrap">
+      <table data-source="diario_calc" data-row-key="chave">
+        <thead>
+          <tr>
+            <th data-field="data">Data</th>
+            <th data-field="ativo" class="cw-left">Ativo</th>
+            <th data-field="tipo" class="cw-left">Decisão</th>
+            <th data-field="preco" class="cw-hide">Preço</th>
+            <th data-field="desde">Desde então</th>
+            <th data-field="motivo" class="cw-left cw-hide">Motivo</th>
+            <th data-field="revisar_em">Revisar em</th>
+          </tr>
+        </thead>
+        <tbody data-draw="diario-linhas"></tbody>
+      </table>
+    </div>
+  </section>
+
+    <section data-sub="IR" class="cw-card" id="imposto">
       <h2>Imposto de renda</h2>
       <div class="cw-cols">
         <div>
@@ -923,159 +696,371 @@
     </section>
   </div>
 
-  <div class="cw-page" id="markowitz" role="tabpanel" hidden>
-    <p class="cw-take">Com os pesos de hoje, no período de <span data-draw="mk-periodo" data-source="ret_mensal">—</span>, a carteira teria rendido <b data-draw="mk-geo" data-source="resumo_risco" data-field="retorno_geo">—</b> ao ano, contra <b data-draw="mk-cdi" data-source="resumo_risco" data-field="cdi_aa">—</b> do CDI e <b data-draw="mk-ibov" data-source="resumo_risco" data-field="ibov_geo">—</b> do Ibovespa.</p>
-
-    <section class="cw-kpis" aria-label="Risco e retorno da carteira">
-      <div class="cw-card">
-        <div class="cw-kpi-label">Retorno esperado</div>
-        <b class="cw-kpi-val" data-draw="mk-ret" data-source="resumo_risco" data-field="retorno_aa">—</b>
-        <div class="cw-kpi-sub">Média mensal × 12</div>
-      </div>
-      <div class="cw-card">
-        <div class="cw-kpi-label">Volatilidade</div>
-        <b class="cw-kpi-val" data-draw="mk-vol" data-source="resumo_risco" data-field="volatilidade">—</b>
-        <div class="cw-kpi-sub">Desvio-padrão ao ano</div>
-      </div>
-      <div class="cw-card">
-        <div class="cw-kpi-label">Índice de Sharpe</div>
-        <b class="cw-kpi-val" data-draw="mk-sharpe" data-source="resumo_risco" data-field="sharpe">—</b>
-        <div class="cw-kpi-sub">Retorno acima do CDI por unidade de risco</div>
-      </div>
-      <div class="cw-card">
-        <div class="cw-kpi-label">Beta</div>
-        <b class="cw-kpi-val" data-draw="mk-beta" data-source="resumo_risco" data-field="beta">—</b>
-        <div class="cw-kpi-sub">Quanto acompanha o Ibovespa (1 = igual)</div>
-      </div>
-      <div class="cw-card">
-        <div class="cw-kpi-label">Maior queda</div>
-        <b class="cw-kpi-val" data-draw="mk-dd" data-source="resumo_risco" data-field="max_queda">—</b>
-        <div class="cw-kpi-sub">Ibovespa: <b data-draw="mk-dd-ibov" data-source="resumo_risco" data-field="ibov_max_queda">—</b></div>
-      </div>
-      <div class="cw-card">
-        <div class="cw-kpi-label">VaR 95% mensal</div>
-        <b class="cw-kpi-val" data-draw="mk-var" data-source="resumo_risco" data-field="var95">—</b>
-        <div class="cw-kpi-sub">Perda de um mês ruim (1 em 20)</div>
-      </div>
+  <div class="cw-page" id="ativo" role="tabpanel" hidden>
+    <section class="cw-card t-quote" aria-label="Cotação do ativo">
+      <div class="t-pick" data-draw="t-pick" data-source="posicoes radar">—</div>
+      <div class="t-quote-head" data-draw="t-quote" data-source="posicoes">—</div>
+      <div class="t-stats" data-draw="t-stats" data-source="posicoes">—</div>
     </section>
 
-    <section class="cw-grid">
-      <div class="cw-card" id="fronteira-eficiente">
-        <h2>Fronteira eficiente</h2>
-        <p class="cw-note">Cada ponto é risco × retorno anual. A linha é a melhor combinação possível dos seus 5 ativos para cada nível de risco, sem venda a descoberto e com cada ativo entre 5% e 35% (limites do projeto Carteira vs BOVA11). Passe o mouse para ver os pesos.</p>
-        <div class="cw-chart dash-skeleton" data-draw="fronteira" data-source="otimizacao estatisticas resumo_risco">—</div>
-        <div class="cw-legend">
-          <span style="--sw: var(--cw-c0)">Minha carteira</span>
-          <span style="--sw: var(--cw-c1)">Mínima variância</span>
-          <span style="--sw: var(--cw-c2)">Máximo Sharpe</span>
-          <span style="--sw: var(--cw-c3)">Mesmo risco, mais retorno</span>
-          <span style="--sw: var(--cds-chart-muted)">Ativos</span>
+    <section data-sub="GP" class="cw-card">
+      <div class="t-chart-head">
+        <h2>Gráfico</h2>
+        <div class="cw-chips t-range" role="group" aria-label="Período">
+          <button type="button" data-range="21" aria-pressed="false">1M</button>
+          <button type="button" data-range="63" aria-pressed="false">3M</button>
+          <button type="button" data-range="126" aria-pressed="true">6M</button>
+          <button type="button" data-range="252" aria-pressed="false">1A</button>
+          <button type="button" data-range="9999" aria-pressed="false">2A</button>
         </div>
       </div>
-      <div class="cw-card" id="correlacao">
-        <h2>Correlação entre os ativos</h2>
-        <p class="cw-note">De −1 a 1, com retornos mensais. Perto de 1: andam juntos e diversificam pouco. Negativa: um tende a subir quando o outro cai.</p>
-        <div class="cw-heat dash-skeleton" data-draw="correlacao" data-source="correlacao">—</div>
+      <p class="cw-note">Candles diários do Yahoo Finance, com médias de 20, 50 e 200 pregões, volume e IFR. <b>D</b> marca provento e <b>B</b>, entrega de balanço.</p>
+      <div class="cw-chart t-candles" data-draw="t-candles" data-source="posicoes">—</div>
+      <div class="cw-legend"><span style="--sw: var(--chart-1)">MM20</span><span style="--sw: var(--chart-2)">MM50</span><span style="--sw: var(--chart-4)">MM200</span></div>
+      <div class="cw-chips p-chart-tools" role="group" aria-label="Ferramentas do gráfico"><button type="button" id="p-tracar" aria-pressed="false">Traçar linha</button><button type="button" id="p-apagar">Apagar linhas</button></div>
+      <div class="cw-chart p-ifr" data-draw="p-ifr" data-source="posicoes">—</div>
+    </section>
+
+    <section data-sub="GP" class="cw-grid">
+      <div class="cw-card">
+        <h2>Sua posição</h2>
+        <div data-draw="t-posicao" data-source="carteira">—</div>
+      </div>
+      <div class="cw-card">
+        <h2>Indicadores</h2>
+        <div data-draw="t-fund" data-source="fundamentos">—</div>
       </div>
     </section>
 
-    <section class="cw-card" id="pesos">
-      <h2>Ativos e pesos sugeridos</h2>
-      <p class="cw-note">Estatísticas anuais de cada ativo e o peso que ele teria em cada carteira otimizada.</p>
+    <section data-sub="GP" class="cw-card" id="comparar">
+      <h2>Comparar (base 100)</h2>
+      <p class="cw-note">Escolha os ativos para ver quanto cada um rendeu no período do gráfico acima, todos partindo de 100. Preços sem proventos.</p>
+      <div class="t-pick" data-draw="t-comp-pick" data-source="posicoes">—</div>
+      <div class="cw-chart t-comp" data-draw="t-comp" data-source="posicoes">—</div>
+    </section>
+
+    <section data-sub="DES" class="cw-card" id="estudo-resumo" data-source="estudos">
+      <div class="cw-item-m" data-draw="est-setor">—</div>
+      <h2 class="cw-big" data-draw="est-empresa">—</h2>
+      <p data-draw="est-resumo">—</p>
+    </section>
+
+    <section data-sub="DES" class="cw-card" id="estudo-tese" data-source="estudos">
+      <h2>Tese de investimento</h2>
+      <p class="cw-note">Rascunho montado por mim a partir dos relatórios e notícias desta página. Peça para eu mudar, acrescentar ou registrar suas anotações.</p>
+      <div class="cw-cols">
+        <div><h3>Por que ter</h3><ul data-draw="est-tese"></ul></div>
+        <div><h3>Riscos</h3><ul data-draw="est-riscos"></ul></div>
+        <div><h3>O que pode destravar</h3><ul data-draw="est-catal"></ul></div>
+      </div>
+      <h3>Anotações</h3>
+      <p data-draw="est-notas">—</p>
+    </section>
+
+    <section data-sub="DES" class="cw-card" id="estudo-numeros">
+      <h2>Números</h2>
+      <p class="cw-note">Sua posição, o comportamento do ativo nos últimos 5 anos e os indicadores da empresa, cada um com data e fonte.</p>
+      <div class="cw-ind dash-skeleton" data-draw="est-numeros" data-source="carteira estatisticas proventos_12m consenso fundamentos">—</div>
+    </section>
+
+    <section data-sub="DES" class="cw-card" id="sem-estudo" hidden><h2>Tese de investimento</h2><p class="t-empty">Ainda não há tese escrita para este ativo. Os botões Balanços, Valuation e Pares trazem os números; peça ao Claude um estudo quando ele virar candidato de verdade.</p></section>
+
+    <section data-sub="FA" class="cw-card" id="fa"><h2>Balanços</h2><p class=cw-note>Demonstrações consolidadas entregues à CVM, em R$ milhões. Lucro: parte dos acionistas da empresa.</p><div data-draw="p-fa" data-source="universo">—</div></section>
+
+    <section data-sub="FA" class="cw-card" id="ern"><h2>Resultados e reação da ação</h2><p class=cw-note>Lucro de cada trimestre contra o mesmo trimestre do ano anterior, e quanto a ação andou no pregão seguinte à entrega do balanço.</p><div data-draw="p-ern" data-source="universo">—</div></section>
+
+    <section data-sub="DCF" class="cw-card" id="dcf"><h2>Valuation na sua mão</h2><div data-draw="p-dcf" data-source="universo">—</div></section>
+
+    <section data-sub="DCF" class="cw-card" id="valuation">
+      <h2>Preço justo da sua carteira, por três métodos</h2>
+      <p class="cw-note">Três estimativas de preço justo contra o preço de hoje (a barra preta). Graham: raiz de 22,5 × lucro por ação × patrimônio por ação. Bazin: proventos de 12 meses ÷ 6%, o preço que pagaria 6% ao ano. Bancos: média dos preços-alvo em reais.</p>
       <div class="cw-table-wrap">
-        <table data-source="pesos" data-row-key="ativo">
+        <table data-source="valuation" data-row-key="ativo">
           <thead>
             <tr>
               <th data-field="ativo">Ativo</th>
-              <th data-field="retorno_aa">Retorno</th>
-              <th data-field="volatilidade">Volat.</th>
-              <th data-field="sharpe" class="cw-hide">Sharpe</th>
-              <th data-field="beta" class="cw-hide">Beta</th>
-              <th data-field="peso_atual">Hoje</th>
-              <th data-field="peso_minvar">Mín. var.</th>
-              <th data-field="peso_maxsharpe">Máx. Sharpe</th>
-              <th data-field="peso_mesmorisco">Mesmo risco</th>
+              <th data-field="preco">Preço</th>
+              <th data-field="graham">Graham</th>
+              <th data-field="bazin">Bazin</th>
+              <th data-field="alvo_bancos">Bancos</th>
+              <th class="cw-left cw-hide">Faixa</th>
+              <th data-field="pl" class="cw-hide">P/L</th>
+              <th data-field="pvp" class="cw-hide">P/VP</th>
             </tr>
           </thead>
-          <tbody data-draw="pesos-linhas"></tbody>
+          <tbody data-draw="valuation-linhas"></tbody>
         </table>
       </div>
-    </section>
-
-    <section class="cw-card" id="simulacao">
-      <h2>R$ 100 investidos com os pesos de hoje</h2>
-      <p class="cw-note">Simulação mês a mês, rebalanceando para os pesos atuais, contra Ibovespa e CDI.</p>
-      <div class="cw-chart dash-skeleton" data-draw="simulacao" data-source="historico_sim">—</div>
-    </section>
-
-    <section class="cw-card" id="radar-markowitz">
-      <h2>O radar na sua carteira</h2>
-      <p class="cw-note">As ações do radar nos mesmos 5 anos, e o que aconteceria com a carteira de hoje se 10% dela fosse para cada uma (o resto diminuindo na mesma proporção). Correlação baixa com a carteira significa que diversifica.</p>
-      <div class="cw-table-wrap">
-        <table data-source="radar_stats" data-row-key="ativo">
-          <thead>
-            <tr>
-              <th data-field="ativo">Ativo</th>
-              <th data-field="retorno_aa">Retorno</th>
-              <th data-field="volatilidade">Volat.</th>
-              <th data-field="sharpe" class="cw-hide">Sharpe</th>
-              <th data-field="corr_carteira">Correlação com a carteira</th>
-              <th data-field="com10_ret" class="cw-hide">Carteira: retorno</th>
-              <th data-field="com10_vol">Carteira: volat.</th>
-              <th data-field="com10_sharpe">Carteira: Sharpe</th>
-            </tr>
-          </thead>
-          <tbody data-draw="radar-stats-linhas"></tbody>
-        </table>
+      <div class="cw-legend">
+        <span style="--sw: var(--cw-c0)">Graham</span>
+        <span style="--sw: var(--cw-c1)">Bazin</span>
+        <span style="--sw: var(--cw-c2)">Bancos</span>
       </div>
+      <p class="cw-caveat">Cada método tem limites: Graham não serve para lucro deprimido (Vale) e exagera em bancos com patrimônio grande e lucro fraco (Banco do Brasil); Bazin depende de os proventos se repetirem; alvos de bancos mudam rápido. Valem mais quando concordam entre si.</p>
     </section>
 
-    <section class="cw-card" id="markowitz-ampliado">
-      <h2>Carteiras otimizadas com os 10 ativos</h2>
-      <p class="cw-note">Seus 5 ativos mais os 5 do radar, com no máximo 25% em cada um para não concentrar. A de mínima variância é a mais confiável, porque não depende de adivinhar retornos: só de volatilidade e correlação.</p>
-      <div class="cw-table-wrap">
-        <table data-source="otimizacao_ampliada resumo_risco" data-row-key="carteira">
-          <thead>
-            <tr>
-              <th data-field="carteira">Carteira</th>
-              <th data-field="retorno">Retorno</th>
-              <th data-field="volatilidade">Volat.</th>
-              <th data-field="sharpe">Sharpe</th>
-              <th class="cw-left">Composição</th>
-            </tr>
-          </thead>
-          <tbody data-draw="ampliada-linhas"></tbody>
-        </table>
-      </div>
-      <p class="cw-caveat">Petrobras e Embraer subiram muito nos últimos 5 anos (43% e 37% ao ano), por isso dominam a carteira de máximo Sharpe. Retornos tão altos raramente se repetem: use como direção, não como promessa.</p>
+    <section data-sub="RV" class="cw-card" id="rv"><h2>Contra as concorrentes</h2><p class=cw-note>Empresas do mesmo ramo no Ibovespa. A linha do ativo fica destacada; a última linha é a mediana do grupo.</p><div data-draw="p-rv" data-source="universo">—</div></section>
+
+    <section data-sub="ANR" class="cw-card">
+        <h2>O que dizem os bancos</h2>
+        <div data-draw="t-bancos" data-source="visao_bancos radar">—</div>
+      </section>
+
+    <section data-sub="DVDA" class="cw-card">
+        <h2>Proventos</h2>
+        <div data-draw="t-prov" data-source="proventos_historico proventos">—</div>
+      </section>
+
+    <section data-sub="CN" class="cw-card">
+      <h2>Notícias do ativo</h2>
+      <div class="cw-list" data-draw="t-news" data-source="noticias">—</div>
     </section>
 
-    <p class="cw-caveat">Como ler: retornos mensais ajustados por proventos (Mais Retorno). O SPXI11 foi aproximado pelo S&amp;P 500 Total Return em dólar convertido pela variação do dólar. Markowitz supõe que o passado se repete; os pesos ótimos mudam bastante com pequenas mudanças nos dados e servem como direção para os próximos aportes, não como ordem de compra e venda.</p>
-    <section class="cw-card t-proj" id="projeto-bova">
-      <div class="cw-item-m">Do projeto Carteira vs BOVA11 · Raphael Franco, Vinicius Verilo e Henrique Holtz</div>
-      <h2>Sua carteira contra o BOVA11, dia a dia</h2>
-      <p class="cw-note">Mesmo método do projeto: retornos diários dos últimos dois anos, pesos de hoje comprados no início e mantidos, CDI como taxa livre de risco e regressão de cada ativo contra o BOVA11 (CAPM). Aqui o CDI é o diário do Banco Central e o ano tem 252 pregões.</p>
-      <p class="cw-sim-sum" data-draw="t-div" data-source="diversificacao">—</p>
-      <div class="cw-chart t-bova" data-draw="t-bova" data-source="carteira_bova">—</div>
-      <div class="cw-legend"><span style="--sw: var(--chart-1)">Minha carteira</span><span style="--sw: var(--chart-2)">BOVA11</span><span style="--sw: var(--chart-3)">CDI</span></div>
-      <div class="cw-table-wrap cw-sub">
-        <table>
-          <thead>
-            <tr>
-              <th class="cw-left">Ativo</th><th>Peso</th><th>Retorno a.a.</th><th class="cw-hide">Volat.</th><th>Sharpe</th>
-              <th>Beta</th><th>Alfa a.a.</th><th class="cw-hide">p-valor</th><th class="cw-hide">R²</th><th class="cw-hide">CAPM</th>
-            </tr>
-          </thead>
-          <tbody data-draw="t-capm" data-source="capm"></tbody>
-        </table>
-      </div>
-      <p class="cw-caveat" data-draw="t-capm-nota" data-source="capm">—</p>
-    </section>
-
+    <section data-sub="CN" class="cw-card" id="fatos-ativo"><h2>Fatos relevantes e comunicados (CVM)</h2><div data-draw="p-fatos-ativo" data-source="fatos">—</div></section>
   </div>
 
-  <div class="cw-page" id="planejamento" role="tabpanel" hidden>
-    <section class="cw-card" id="alocacao-alvo">
+  <div class="cw-page" id="mercado" role="tabpanel" hidden>
+    <section data-sub="WEI" class="cw-card" id="indicadores">
+      <h2>Indicadores</h2>
+      <p class="cw-note">O último valor encontrado de cada um, com a data e a fonte. Atualizados toda manhã de dia útil.</p>
+      <div class="cw-ind dash-skeleton" data-draw="indicadores" data-source="indicadores">—</div>
+    </section>
+
+    <section data-sub="WEI" class="cw-card" id="mundo"><h2>Mundo</h2><p class=cw-note>Bolsas, moedas, juros e commodities, do Yahoo Finance, com atraso.</p><div data-draw="p-mundo" data-source="mundo">—</div></section>
+
+    <section data-sub="MAPA" class="cw-card" id="mapa">
+      <div class="t-chart-head">
+        <h2>Mapa do Ibovespa</h2>
+        <div class="cw-chips t-mapa-per" role="group" aria-label="Período do mapa">
+          <button type="button" data-mper="var" aria-pressed="true">Dia</button>
+          <button type="button" data-mper="var5" aria-pressed="false">5 dias</button>
+        </div>
+      </div>
+      <p class="cw-note" data-draw="t-mapa-nota" data-source="mapa_ibov">Cada bloco é uma ação do índice, do tamanho do seu peso na carteira teórica da B3, agrupada por setor. Clique para abrir o ativo quando ele estiver na sua lista.</p>
+      <div class="cw-chart t-mapa" data-draw="t-mapa" data-source="mapa_ibov">—</div>
+    </section>
+
+    <section data-sub="MAPA" class="cw-card" id="move"><h2>Maiores movimentos do dia</h2><div data-draw="p-move" data-source="universo">—</div></section>
+
+    <section data-sub="NEWS" class="cw-card" id="noticias">
+      <h2>Notícias</h2>
+      <p class="cw-note">O que importa para a sua carteira e para o mercado, com o efeito de cada notícia nos seus investimentos. As mais importantes têm a borda colorida.</p>
+      <div class="cw-chips" role="group" aria-label="Filtrar notícias">
+        <button type="button" data-cat="" aria-pressed="true">Todas</button>
+        <button type="button" data-cat="Meus ativos" aria-pressed="false">Meus ativos</button>
+        <button type="button" data-cat="Macro Brasil" aria-pressed="false">Macro Brasil</button>
+        <button type="button" data-cat="Juros, bonds e crédito" aria-pressed="false">Juros, bonds e crédito</button>
+        <button type="button" data-cat="M&amp;A" aria-pressed="false">M&amp;A</button>
+        <button type="button" data-cat="Global" aria-pressed="false">Global</button>
+        <button type="button" data-cat="Commodities" aria-pressed="false">Commodities</button>
+      </div>
+      <div class="cw-list dash-skeleton" data-draw="noticias" data-source="noticias">—</div>
+    </section>
+
+    <section data-sub="FATOS" class="cw-card" id="fatos"><h2>Fatos relevantes e comunicados (CVM)</h2><p class=cw-note>Documentos oficiais das empresas do Ibovespa nos últimos 120 dias.</p><div data-draw="p-fatos" data-source="fatos">—</div></section>
+
+    <section data-sub="EQS" class="cw-card" id="eqs"><h2>Filtro de ações</h2><p class=cw-note>Clique num filtro pronto ou monte o seu. Toque no nome da coluna para ordenar e na linha para abrir a ação.</p><div data-draw="p-eqs" data-source="universo">—</div></section>
+
+    <section data-sub="CURVA" class="cw-grid">
+      <div class="cw-card">
+        <h2>Curva do Tesouro Direto</h2>
+        <p class="cw-note">Taxa de compra de cada título por prazo, no último dia publicado pelo Tesouro. IPCA+ paga a taxa acima da inflação; o Prefixado, a taxa total.</p>
+        <div class="cw-chart t-curva" data-draw="t-curva" data-source="tesouro">—</div>
+        <div class="cw-legend"><span style="--sw: var(--chart-1)">Tesouro IPCA+ (real)</span><span style="--sw: var(--chart-2)">Tesouro Prefixado (nominal)</span></div>
+      </div>
+      <div class="cw-card">
+        <h2>Taxas no último ano</h2>
+        <p class="cw-note">Os dois títulos de referência dia a dia. Taxa subindo deixa o título mais barato e é o que costuma acontecer quando o risco fiscal preocupa.</p>
+        <div class="cw-chart t-tes-hist" data-draw="t-tes-hist" data-source="tesouro_hist">—</div>
+      </div>
+    </section>
+
+    <section data-sub="CURVA" class="cw-card" id="taxas">
+        <h2>Taxas de referência</h2>
+        <p class="cw-note">Onde estão os juros agora. Depois da eleição, prefixados e IPCA+ passaram a pagar mais.</p>
+        <div class="cw-table-wrap">
+          <table data-source="taxas_rf" data-row-key="titulo">
+            <thead>
+              <tr>
+                <th data-field="titulo">Título</th>
+                <th data-field="taxa">Taxa</th>
+                <th data-field="nota" class="cw-left cw-hide">Contexto</th>
+                <th data-field="data">Data</th>
+              </tr>
+            </thead>
+            <tbody data-draw="taxas-linhas"></tbody>
+          </table>
+        </div>
+      </section>
+
+    <section data-sub="ECO" class="cw-card" id="agenda">
+      <h2>Agenda</h2>
+      <p class="cw-note">Eventos das próximas semanas que mexem com a sua carteira ou com o mercado.</p>
+      <div class="cw-table-wrap">
+        <table data-source="agenda" data-row-key="data,evento">
+          <thead>
+            <tr>
+              <th data-field="data">Data</th>
+              <th data-field="evento" class="cw-left">Evento</th>
+              <th data-field="por_que" class="cw-left cw-hide">Por que importa</th>
+            </tr>
+          </thead>
+          <tbody data-draw="agenda-linhas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section data-sub="ECO" class="cw-card" id="eco"><h2>Previsto e realizado</h2><p class=cw-note>O que o mercado esperava no Focus antes da divulgação e o número oficial. Surpresa para cima em inflação costuma empurrar os juros.</p><div data-draw="p-eco" data-source="eco">—</div></section>
+
+    <p data-sub="BANCOS" class="cw-take">O que JPMorgan, Goldman Sachs, Morgan Stanley, Bank of America e Citi dizem sobre os seus ativos e sobre o Brasil depois da eleição, a partir de relatórios noticiados pela imprensa. Os relatórios completos são pagos; aqui estão a recomendação, o preço-alvo e a tese de cada um.</p>
+
+    <section data-sub="BANCOS" class="cw-card" id="radar">
+      <h2>Radar: ações que você ainda não tem</h2>
+      <p class="cw-note">Empresas que os bancos globais passaram a preferir depois da eleição, com o que cada uma acrescentaria à sua carteira. É uma lista para estudar, não uma recomendação de compra.</p>
+      <div class="cw-radar dash-skeleton" data-draw="radar" data-source="radar_calc">—</div>
+    </section>
+
+    <section data-sub="BANCOS" class="cw-card" id="consenso">
+      <h2>Placar por ativo</h2>
+      <p class="cw-note">Quantos bancos estão positivos, neutros ou negativos, e o potencial médio até os preços-alvo em reais (ou pontos, no S&amp;P 500).</p>
+      <div class="cw-cards dash-skeleton" data-draw="consenso" data-source="consenso">—</div>
+    </section>
+
+    <section data-sub="BANCOS" class="cw-card" id="recomendacoes">
+      <h2>Recomendações e preços-alvo</h2>
+      <p class="cw-note">Potencial: preço-alvo contra o preço de hoje. Alvos em dólar (ADR) não são convertidos. Atenção: quase todos os alvos são anteriores à queda pós-eleição, então o potencial alto reflete a queda dos preços e não uma revisão dos bancos. O Banco do Brasil, por exemplo, tem recomendação de venda mesmo com alvo acima do preço atual.</p>
+      <div class="cw-table-wrap">
+        <table data-source="visao_upside" data-row-key="ativo,banco">
+          <thead>
+            <tr>
+              <th data-field="ativo">Ativo</th>
+              <th data-field="banco" class="cw-left">Banco</th>
+              <th data-field="recomendacao" class="cw-left">Recomendação</th>
+              <th data-field="preco_alvo">Alvo</th>
+              <th data-field="potencial">Potencial</th>
+              <th data-field="data" class="cw-hide">Data</th>
+              <th data-field="tese" class="cw-left cw-hide">Tese</th>
+            </tr>
+          </thead>
+          <tbody data-draw="visao-linhas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section data-sub="BANCOS" class="cw-card" id="radar-fiis">
+      <h2>Radar de fundos imobiliários</h2>
+      <p class="cw-note">FIIs pagam rendimentos todo mês, isentos de IR para pessoa física, e têm pouca relação com bancos e commodities. Papel: fundos que emprestam para o setor imobiliário e rendem com CDI ou IPCA, melhores com juros altos. Tijolo: imóveis (galpões, escritórios, shoppings), que tendem a subir quando os juros caem. Abaixo, a carteira do BTG para novembro.</p>
+      <div class="cw-grid">
+        <div class="cw-table-wrap">
+          <table data-source="fiis" data-row-key="fundo">
+            <thead>
+              <tr>
+                <th data-field="fundo">Fundo</th>
+                <th data-field="segmento" class="cw-left">Segmento</th>
+                <th data-field="dy">Rendimento ao ano</th>
+                <th data-field="peso_btg" class="cw-hide">Peso no BTG</th>
+              </tr>
+            </thead>
+            <tbody data-draw="fiis-linhas"></tbody>
+          </table>
+        </div>
+        <div>
+          <h3>Por tipo na carteira do BTG</h3>
+          <div class="cw-bars cw-alloc dash-skeleton" data-draw="fiis-tipos" data-source="fiis">—</div>
+          <h3>Contexto</h3>
+          <div class="cw-list dash-skeleton" data-draw="fiis-contexto" data-source="fiis_contexto">—</div>
+        </div>
+      </div>
+      <p class="cw-caveat">Rendimentos de FIIs são isentos de IR para pessoa física; o lucro na venda das cotas paga 20%. O rendimento ao ano é o do último mês anualizado e muda todo mês. Não é recomendação de investimento.</p>
+    </section>
+
+    <section data-sub="BANCOS" class="cw-card" id="brasil-pos-eleicao">
+      <h2>Brasil depois da eleição</h2>
+      <p class="cw-note">O movimento dos bancos globais no Brasil e o que isso indica para a carteira.</p>
+      <div class="cw-list dash-skeleton" data-draw="macro" data-source="visao_macro">—</div>
+    </section>
+
+    <p data-sub="BANCOS" class="cw-caveat">Leitura para a sua carteira: depois da eleição, os bancos globais ficaram neutros com o Brasil, mas preferem exportadoras (Vale) e bancos grandes de qualidade (Itaú), evitam o Banco do Brasil e veem a Gerdau como defensiva pela operação nos EUA. Recomendações mudam com frequência: confira a data de cada uma. Não é recomendação de investimento.</p>
+
+    <p data-sub="CICLO" class="cw-take">Sinais para identificar viradas: o quanto a bolsa já caiu, se a tendência é de alta ou de baixa, se está barata e o que aconteceu historicamente depois de momentos parecidos. Nenhum sinal prevê o futuro; eles ajudam a decidir quanto e quando aportar.</p>
+
+    <section data-sub="CICLO" class="cw-card" id="onde-estamos">
+      <h2>Onde o Ibovespa está agora</h2>
+      <p class="cw-note">Calculado com os fechamentos mensais desde 2000, até <span data-draw="inf-mes" data-source="ibov_estado" data-field="mes">—</span>.</p>
+      <div class="cw-ind dash-skeleton" data-draw="inf-tiles" data-source="ibov_estado valuation_mercado premio_sp">—</div>
+    </section>
+
+    <section data-sub="CICLO" class="cw-card" id="historico-cenarios">
+      <h2>O que aconteceu nos 12 meses seguintes</h2>
+      <p class="cw-note">Retorno do Ibovespa nos 12 meses depois de cada situação, de 2000 a hoje. A linha destacada é a situação atual.</p>
+      <div class="cw-table-wrap">
+        <table data-source="ibov_cenarios" data-row-key="cenario">
+          <thead>
+            <tr>
+              <th data-field="cenario">Situação</th>
+              <th data-field="meses">Meses</th>
+              <th data-field="media">Retorno médio</th>
+              <th data-field="mediana" class="cw-hide">Mediana</th>
+              <th data-field="positivos">Positivos</th>
+              <th data-field="acima_cdi">Acima do CDI</th>
+            </tr>
+          </thead>
+          <tbody data-draw="cenarios-linhas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section data-sub="CICLO" class="cw-grid">
+      <div class="cw-card" id="quedas-fortes">
+        <h2>Depois de meses de queda forte</h2>
+        <p class="cw-note">Todos os meses desde 2000 em que o Ibovespa caiu 9% ou mais, e o que veio depois.</p>
+        <div class="cw-table-wrap">
+          <table data-source="quedas_fortes" data-row-key="mes">
+            <thead>
+              <tr>
+                <th data-field="mes">Mês</th>
+                <th data-field="queda">Queda</th>
+                <th data-field="r3">3 meses</th>
+                <th data-field="r6" class="cw-hide">6 meses</th>
+                <th data-field="r12">12 meses</th>
+                <th data-field="cdi12" class="cw-hide">CDI 12m</th>
+              </tr>
+            </thead>
+            <tbody data-draw="quedas-linhas"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="cw-card" id="grafico-quedas">
+        <h2>Quedas do Ibovespa desde o topo</h2>
+        <p class="cw-note">Quanto o índice estava abaixo do maior nível anterior, mês a mês. Os vales foram os melhores momentos para aportar.</p>
+        <div class="cw-chart dash-skeleton" data-draw="dd-grafico" data-source="ibov_serie">—</div>
+      </div>
+    </section>
+
+    <section data-sub="CICLO" class="cw-card" id="sinais-ativos">
+      <h2>Sinais por ativo</h2>
+      <p class="cw-note">Tendência: preço acima ou abaixo da média dos últimos 10 meses. Queda do topo: em relação ao maior nível dos últimos 5 anos. Seus ativos e os do radar.</p>
+      <div class="cw-table-wrap">
+        <table data-source="sinais_ativos" data-row-key="ativo">
+          <thead>
+            <tr>
+              <th data-field="ativo">Ativo</th>
+              <th data-field="grupo" class="cw-left cw-hide">Grupo</th>
+              <th data-field="tendencia" class="cw-left">Tendência</th>
+              <th data-field="dist_media">vs média 10m</th>
+              <th data-field="mom3" class="cw-hide">3 meses</th>
+              <th data-field="mom12">12 meses</th>
+              <th data-field="queda_topo">Queda do topo</th>
+            </tr>
+          </thead>
+          <tbody data-draw="sinais-linhas"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <div class="cw-page" id="planejar" role="tabpanel" hidden>
+    <section data-sub="PLAN" class="cw-card" id="alocacao-alvo">
       <h2>Alocação-alvo</h2>
       <p class="cw-note">Proposta inicial: 30% renda fixa, 40% ações brasileiras e 30% exterior. Dentro das ações, mais peso no Itaú (favorito de JPMorgan e Goldman) e menos no Banco do Brasil (venda nos dois). O exterior e a renda fixa diversificam o risco Brasil, que os bancos rebaixaram depois da eleição. É um ponto de partida para você ajustar, não uma recomendação profissional.</p>
       <div class="cw-grid">
@@ -1101,65 +1086,7 @@
       </div>
     </section>
 
-    <section class="cw-card" id="rebalanceamento">
-      <h2>Rebalanceamento por bandas</h2>
-      <p class="cw-note">Cada classe pode ficar até 5 pontos acima ou abaixo do alvo antes de pedir ajuste. O ajuste é feito com aportes novos, sem vender: quanto colocar na classe que está abaixo, ou nas outras, para diluir a que está acima.</p>
-      <div class="cw-table-wrap">
-        <table data-source="bandas" data-row-key="classe">
-          <thead>
-            <tr>
-              <th data-field="classe">Classe</th>
-              <th data-field="peso_atual">Hoje</th>
-              <th data-field="alvo">Alvo</th>
-              <th data-field="desvio">Desvio</th>
-              <th data-field="status" class="cw-left">Situação</th>
-              <th data-field="aporte" class="cw-left">Como corrigir</th>
-            </tr>
-          </thead>
-          <tbody data-draw="bandas-linhas"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="cw-grid">
-      <div class="cw-card" id="renda-fixa">
-        <h2>Renda fixa</h2>
-        <p class="cw-note">Títulos do extrato da B3, pelo valor aplicado. Me passe a taxa e o vencimento de cada CDB (estão no app da XP) para eu calcular o rendimento e o valor atual.</p>
-        <div class="cw-table-wrap">
-          <table data-source="renda_fixa" data-row-key="titulo">
-            <thead>
-              <tr>
-                <th data-field="titulo">Título</th>
-                <th data-field="taxa_texto" class="cw-left">Taxa</th>
-                <th data-field="vencimento">Vencimento</th>
-                <th data-field="valor_atual">Valor</th>
-              </tr>
-            </thead>
-            <tbody data-draw="rf-linhas"></tbody>
-          </table>
-        </div>
-        <p class="cw-empty" data-draw="rf-vazio" data-source="renda_fixa">—</p>
-      </div>
-      <div class="cw-card" id="taxas">
-        <h2>Taxas de referência</h2>
-        <p class="cw-note">Onde estão os juros agora. Depois da eleição, prefixados e IPCA+ passaram a pagar mais.</p>
-        <div class="cw-table-wrap">
-          <table data-source="taxas_rf" data-row-key="titulo">
-            <thead>
-              <tr>
-                <th data-field="titulo">Título</th>
-                <th data-field="taxa">Taxa</th>
-                <th data-field="nota" class="cw-left cw-hide">Contexto</th>
-                <th data-field="data">Data</th>
-              </tr>
-            </thead>
-            <tbody data-draw="taxas-linhas"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="cw-card" id="simulador">
+    <section data-sub="PLAN" class="cw-card" id="simulador">
       <h2>Simulador de aporte</h2>
       <p class="cw-note">Diga quanto vai aportar e para qual carteira quer caminhar. O simulador compra ações inteiras, começando pelo ativo mais abaixo do peso-alvo, e não vende nada.</p>
       <div class="cw-controls">
@@ -1197,127 +1124,156 @@
       <p class="cw-caveat">Usa os preços e pesos da aba Carteira e as carteiras otimizadas da aba Markowitz. Não considera corretagem nem impostos.</p>
     </section>
 
-    <section class="cw-grid">
-      <div class="cw-card" id="yield-on-cost">
-        <div class="cw-prov-head">
-          <h2>Proventos em 12 meses</h2>
-          <span class="cw-prov-total" data-draw="renda-anual" data-source="renda_total" data-field="renda_anual">—</span>
-        </div>
-        <p class="cw-note">Quanto cada ativo pagou por ação nos últimos 12 meses (bruto, pela data-com) e quanto isso rende sobre o seu preço médio. Na carteira toda: <b data-draw="yoc-carteira" data-source="renda_total" data-field="yoc_carteira">—</b> sobre o aplicado.</p>
-        <div class="cw-table-wrap">
-          <table data-source="proventos_12m" data-row-key="ativo">
-            <thead>
-              <tr>
-                <th data-field="ativo">Ativo</th>
-                <th data-field="pagamentos" class="cw-hide">Pagamentos</th>
-                <th data-field="dpa_12m">Por ação</th>
-                <th data-field="yoc">Yield on cost</th>
-                <th data-field="dy" class="cw-hide">DY atual</th>
-                <th data-field="renda_anual">Sua renda</th>
-              </tr>
-            </thead>
-            <tbody data-draw="yoc-linhas"></tbody>
-          </table>
-        </div>
-        <p class="cw-caveat">Yield on cost: proventos de 12 meses ÷ preço médio. DY atual: ÷ preço de hoje. JCP tem IR retido na fonte, então o líquido é menor. O SPXI11 reinveste os dividendos no fundo.</p>
-      </div>
-
-      <div class="cw-card" id="setores">
-        <h2>Concentração por setor</h2>
-        <p class="cw-note">Peso de cada setor no patrimônio de hoje.</p>
-        <div class="cw-bars cw-alloc dash-skeleton" data-draw="setores" data-source="setores">—</div>
-        <h3 id="exposicao-dolar">Exposição ao dólar</h3>
-        <p class="cw-note">Sensibilidade: quanto o ativo variou em média, no mês, para cada 1% de alta do dólar nos últimos 5 anos. Acima de zero, ele protege quando o dólar sobe. Repare que ter receita em dólar não garante proteção: quando o dólar dispara por estresse no Brasil, as ações brasileiras costumam cair juntas.</p>
-        <div class="cw-table-wrap">
-          <table data-source="dolar" data-row-key="ativo">
-            <thead>
-              <tr>
-                <th data-field="ativo">Ativo</th>
-                <th data-field="exposicao" class="cw-left">Receita em dólar</th>
-                <th data-field="sensibilidade">Sensibilidade</th>
-                <th data-field="peso">Peso</th>
-              </tr>
-            </thead>
-            <tbody data-draw="dolar-linhas"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <div class="cw-page" id="bancos" role="tabpanel" hidden>
-    <p class="cw-take">O que JPMorgan, Goldman Sachs, Morgan Stanley, Bank of America e Citi dizem sobre os seus ativos e sobre o Brasil depois da eleição, a partir de relatórios noticiados pela imprensa. Os relatórios completos são pagos; aqui estão a recomendação, o preço-alvo e a tese de cada um.</p>
-
-    <section class="cw-card" id="radar">
-      <h2>Radar: ações que você ainda não tem</h2>
-      <p class="cw-note">Empresas que os bancos globais passaram a preferir depois da eleição, com o que cada uma acrescentaria à sua carteira. É uma lista para estudar, não uma recomendação de compra.</p>
-      <div class="cw-radar dash-skeleton" data-draw="radar" data-source="radar_calc">—</div>
-    </section>
-
-    <section class="cw-card" id="radar-fiis">
-      <h2>Radar de fundos imobiliários</h2>
-      <p class="cw-note">FIIs pagam rendimentos todo mês, isentos de IR para pessoa física, e têm pouca relação com bancos e commodities. Papel: fundos que emprestam para o setor imobiliário e rendem com CDI ou IPCA, melhores com juros altos. Tijolo: imóveis (galpões, escritórios, shoppings), que tendem a subir quando os juros caem. Abaixo, a carteira do BTG para novembro.</p>
-      <div class="cw-grid">
-        <div class="cw-table-wrap">
-          <table data-source="fiis" data-row-key="fundo">
-            <thead>
-              <tr>
-                <th data-field="fundo">Fundo</th>
-                <th data-field="segmento" class="cw-left">Segmento</th>
-                <th data-field="dy">Rendimento ao ano</th>
-                <th data-field="peso_btg" class="cw-hide">Peso no BTG</th>
-              </tr>
-            </thead>
-            <tbody data-draw="fiis-linhas"></tbody>
-          </table>
-        </div>
-        <div>
-          <h3>Por tipo na carteira do BTG</h3>
-          <div class="cw-bars cw-alloc dash-skeleton" data-draw="fiis-tipos" data-source="fiis">—</div>
-          <h3>Contexto</h3>
-          <div class="cw-list dash-skeleton" data-draw="fiis-contexto" data-source="fiis_contexto">—</div>
-        </div>
-      </div>
-      <p class="cw-caveat">Rendimentos de FIIs são isentos de IR para pessoa física; o lucro na venda das cotas paga 20%. O rendimento ao ano é o do último mês anualizado e muda todo mês. Não é recomendação de investimento.</p>
-    </section>
-
-    <section class="cw-card" id="consenso">
-      <h2>Placar por ativo</h2>
-      <p class="cw-note">Quantos bancos estão positivos, neutros ou negativos, e o potencial médio até os preços-alvo em reais (ou pontos, no S&amp;P 500).</p>
-      <div class="cw-cards dash-skeleton" data-draw="consenso" data-source="consenso">—</div>
-    </section>
-
-    <section class="cw-card" id="recomendacoes">
-      <h2>Recomendações e preços-alvo</h2>
-      <p class="cw-note">Potencial: preço-alvo contra o preço de hoje. Alvos em dólar (ADR) não são convertidos. Atenção: quase todos os alvos são anteriores à queda pós-eleição, então o potencial alto reflete a queda dos preços e não uma revisão dos bancos. O Banco do Brasil, por exemplo, tem recomendação de venda mesmo com alvo acima do preço atual.</p>
+    <section data-sub="PLAN" class="cw-card" id="rebalanceamento">
+      <h2>Rebalanceamento por bandas</h2>
+      <p class="cw-note">Cada classe pode ficar até 5 pontos acima ou abaixo do alvo antes de pedir ajuste. O ajuste é feito com aportes novos, sem vender: quanto colocar na classe que está abaixo, ou nas outras, para diluir a que está acima.</p>
       <div class="cw-table-wrap">
-        <table data-source="visao_upside" data-row-key="ativo,banco">
+        <table data-source="bandas" data-row-key="classe">
           <thead>
             <tr>
-              <th data-field="ativo">Ativo</th>
-              <th data-field="banco" class="cw-left">Banco</th>
-              <th data-field="recomendacao" class="cw-left">Recomendação</th>
-              <th data-field="preco_alvo">Alvo</th>
-              <th data-field="potencial">Potencial</th>
-              <th data-field="data" class="cw-hide">Data</th>
-              <th data-field="tese" class="cw-left cw-hide">Tese</th>
+              <th data-field="classe">Classe</th>
+              <th data-field="peso_atual">Hoje</th>
+              <th data-field="alvo">Alvo</th>
+              <th data-field="desvio">Desvio</th>
+              <th data-field="status" class="cw-left">Situação</th>
+              <th data-field="aporte" class="cw-left">Como corrigir</th>
             </tr>
           </thead>
-          <tbody data-draw="visao-linhas"></tbody>
+          <tbody data-draw="bandas-linhas"></tbody>
         </table>
       </div>
     </section>
 
-    <section class="cw-card" id="brasil-pos-eleicao">
-      <h2>Brasil depois da eleição</h2>
-      <p class="cw-note">O movimento dos bancos globais no Brasil e o que isso indica para a carteira.</p>
-      <div class="cw-list dash-skeleton" data-draw="macro" data-source="visao_macro">—</div>
+    <section data-sub="RF" class="cw-card" id="comparador-rf">
+      <h2>Comparador de renda fixa</h2>
+      <p class="cw-note">Valor final líquido de IR e de custódia, levando cada título até o fim do prazo. Taxas do Tesouro e da debênture vêm das notícias; CDB e LCI usam o % do CDI que você colocar.</p>
+      <div class="cw-controls">
+        <label>Valor (R$)<input type="number" min="100" max="100000000" step="100" data-param="rf_valor" data-default="10000"></label>
+        <label>Prazo (anos)<input type="number" min="0.5" max="30" step="0.5" data-param="rf_anos" data-default="2"></label>
+        <label>CDI médio esperado (% a.a.)<input type="number" min="0" max="40" step="0.25" data-param="rf_cdi" data-default="13.5"></label>
+        <label>IPCA esperado (% a.a.)<input type="number" min="0" max="30" step="0.25" data-param="rf_ipca" data-default="4.76"></label>
+        <label>CDB (% do CDI)<input type="number" min="50" max="200" step="1" data-param="rf_cdb" data-default="110"></label>
+        <label>LCI/LCA (% do CDI)<input type="number" min="50" max="200" step="1" data-param="rf_lci" data-default="92"></label>
+      </div>
+      <div class="cw-table-wrap" data-source="produtos_rf">
+        <table>
+          <thead>
+            <tr>
+              <th>Produto</th>
+              <th>Taxa</th>
+              <th>Valor final líquido</th>
+              <th>Ganho líquido</th>
+              <th>Líquido ao ano</th>
+              <th class="cw-hide">Acima da inflação</th>
+              <th class="cw-left cw-hide">Observação</th>
+            </tr>
+          </thead>
+          <tbody data-draw="rf-comparador"></tbody>
+        </table>
+      </div>
+      <p class="cw-caveat">IR regressivo: 22,5% até 180 dias, 20% até 360, 17,5% até 720 e 15% depois. LCI, LCA e debêntures incentivadas são isentas. Custódia do Tesouro: 0,2% ao ano (no Tesouro Selic, só acima de R$ 10 mil). Cálculo aproximado, sem marcação a mercado.</p>
     </section>
 
-    <p class="cw-caveat">Leitura para a sua carteira: depois da eleição, os bancos globais ficaram neutros com o Brasil, mas preferem exportadoras (Vale) e bancos grandes de qualidade (Itaú), evitam o Banco do Brasil e veem a Gerdau como defensiva pela operação nos EUA. Recomendações mudam com frequência: confira a data de cada uma. Não é recomendação de investimento.</p>
+    <section data-sub="RF" class="cw-card" id="renda-fixa">
+        <h2>Renda fixa</h2>
+        <p class="cw-note">Títulos do extrato da B3, pelo valor aplicado. Me passe a taxa e o vencimento de cada CDB (estão no app da XP) para eu calcular o rendimento e o valor atual.</p>
+        <div class="cw-table-wrap">
+          <table data-source="renda_fixa" data-row-key="titulo">
+            <thead>
+              <tr>
+                <th data-field="titulo">Título</th>
+                <th data-field="taxa_texto" class="cw-left">Taxa</th>
+                <th data-field="vencimento">Vencimento</th>
+                <th data-field="valor_atual">Valor</th>
+              </tr>
+            </thead>
+            <tbody data-draw="rf-linhas"></tbody>
+          </table>
+        </div>
+        <p class="cw-empty" data-draw="rf-vazio" data-source="renda_fixa">—</p>
+      </section>
+
+    <section data-sub="META" class="cw-card" id="projecao">
+      <h2>Projeção de patrimônio</h2>
+      <p class="cw-note">Quanto o patrimônio pode chegar com aportes mensais, em reais de hoje (retorno acima da inflação). As linhas mostram o cenário base e 3 pontos para cima e para baixo.</p>
+      <div class="cw-controls">
+        <label>Aporte mensal (R$)<input type="number" min="0" max="1000000" step="50" data-param="proj_aporte" data-default="500"></label>
+        <label>Anos<input type="number" min="1" max="50" step="1" data-param="proj_anos" data-default="20"></label>
+        <label>Retorno real ao ano (%)<input type="number" min="-5" max="20" step="0.5" data-param="proj_ret" data-default="5"></label>
+        <label>Meta (R$)<input type="number" min="0" max="100000000" step="1000" data-param="proj_meta" data-default="100000"></label>
+      </div>
+      <div data-source="totais renda_fixa">
+        <p class="cw-sim-sum">Partindo de <b data-draw="proj-inicio">—</b>, no cenário base você chega a <b data-draw="proj-final">—</b>, tendo aportado <b data-draw="proj-aportado">—</b>. <span data-draw="proj-meta">—</span></p>
+        <div class="cw-chart dash-skeleton" data-draw="proj-grafico">—</div>
+      </div>
+    </section>
+
+    <section data-sub="META" class="cw-card" id="monte-carlo">
+      <h2>Chance de bater a meta (Monte Carlo)</h2>
+      <p class="cw-note">5.000 futuros sorteados com o aporte, o prazo, o retorno real e a meta acima, e com a volatilidade da sua carteira. A faixa mostra onde caem 80% dos cenários; a linha do meio é o cenário mediano. Valores em reais de hoje.</p>
+      <p class="cw-sim-sum" data-draw="t-mc-sum" data-source="capm">—</p>
+      <div class="cw-chart t-mc" data-draw="t-mc" data-source="capm">—</div>
+    </section>
+
+    <section data-sub="CHOQUE" class="cw-card" id="choque"><h2>E se...</h2><div data-draw="p-choque" data-source="fatores carteira">—</div></section>
+
+    <section data-sub="CHOQUE" class="cw-card" id="contagio"><h2>Mapa de contágio</h2><div data-draw="p-contagio" data-source="fatores universo">—</div></section>
+
+    <section data-sub="CHOQUE" class="cw-card" id="estresse">
+      <h2>Cenários de estresse</h2>
+      <p class="cw-note">Quanto a carteira de hoje perderia ou ganharia. Choques: estimados pela sensibilidade de cada ativo nos últimos 5 anos. Históricos: o que aconteceu de fato no pior mês de cada tipo.</p>
+      <div class="cw-table-wrap">
+        <table data-source="estresse" data-row-key="cenario">
+          <thead>
+            <tr>
+              <th data-field="cenario">Cenário</th>
+              <th data-field="tipo" class="cw-left cw-hide">Tipo</th>
+              <th data-field="retorno_carteira">Carteira</th>
+              <th data-field="impacto_reais">Em reais</th>
+              <th data-field="ibov" class="cw-hide">Ibovespa</th>
+              <th data-field="pior_ativo" class="cw-left">Pior ativo</th>
+              <th data-field="melhor_ativo" class="cw-left cw-hide">Melhor ativo</th>
+            </tr>
+          </thead>
+          <tbody data-draw="estresse-linhas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section data-sub="BT" class="cw-card" id="bt"><h2>Testar uma regra no passado</h2><div data-draw="p-bt" data-source="posicoes universo">—</div></section>
+
+    <section data-sub="BT" class="cw-card" id="estrategias">
+      <h2>Vale a pena esperar a hora certa para aportar?</h2>
+      <p class="cw-note">R$ 1.000 por mês, com o Ibovespa e o CDI desde 2001. Cada estratégia decide no fim do mês o que fazer no mês seguinte, só com o que já se sabia. Não inclui impostos nem custos.</p>
+      <div class="cw-chips" role="group" aria-label="Período">
+        <button type="button" data-janela="tudo" aria-pressed="true">Desde 2001</button>
+        <button type="button" data-janela="10a" aria-pressed="false">Últimos 10 anos</button>
+        <button type="button" data-janela="5a" aria-pressed="false">Últimos 5 anos</button>
+      </div>
+      <div class="cw-table-wrap">
+        <table data-source="estrategias_aporte" data-row-key="estrategia,janela">
+          <thead>
+            <tr>
+              <th data-field="estrategia">Estratégia</th>
+              <th data-field="tir">Retorno ao ano</th>
+              <th data-field="final">Valor final</th>
+              <th data-field="aportado" class="cw-hide">Aportado</th>
+              <th data-field="em_bolsa" class="cw-hide">Na bolsa no fim</th>
+              <th data-field="pior_queda">Maior queda</th>
+            </tr>
+          </thead>
+          <tbody data-draw="estrategias-linhas"></tbody>
+        </table>
+      </div>
+      <div class="cw-chart dash-skeleton cw-sub" data-draw="estrategias-grafico" data-source="estrategias_curvas">—</div>
+      <p class="cw-caveat">Maior queda: a pior perda do patrimônio acumulado, do pico ao fundo. Retorno ao ano: taxa interna de retorno dos aportes. O Ibovespa já inclui proventos reinvestidos. Passado não garante futuro, e o período tem duas décadas de Selic alta, o que favorece o CDI.</p>
+    </section>
+
+    <section data-sub="TREINO" class="cw-card" id="treino"><h2>Treino às cegas</h2><p class=cw-note>Uma empresa real do Ibovespa, sem o nome. Olhe os números e o gráfico até uma data do passado, decida, e veja o que aconteceu depois.</p><div data-draw="p-treino" data-source="universo">—</div></section>
   </div>
 
-  <div class="cw-page" id="glossario" role="tabpanel" hidden>
+  <!-- Glossário: abre por comando (GLOSS) e alimenta as explicações nos termos -->
+  <div class="p-gloss" id="glossario" role="dialog" aria-label="Glossário" hidden>
     <section class="cw-card">
       <h2>Sua carteira e proventos</h2>
       <dl class="cw-gloss">
@@ -1811,14 +1767,6 @@
   document.querySelectorAll('.cw').forEach((el) => {
     dash.colors.slice(0, 4).forEach((c, i) => el.style.setProperty('--cw-c' + i, c));
   });
-  const openTab = (name, link) => {
-    document.querySelectorAll('.cw-page').forEach((p) => { p.hidden = p.id !== name; });
-    document.querySelectorAll('.cw-tabs [data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.getAttribute('data-tab') === name)));
-    if (link) dash.setLink(name);
-  };
-  document.querySelectorAll('.cw-tabs [data-tab]').forEach((b) => b.addEventListener('click', () => openTab(b.getAttribute('data-tab'), true)));
-  const startTab = location.hash.slice(1);
-  if (['carteira', 'ativo', 'mercado', 'inflexoes', 'estudos', 'markowitz', 'planejamento', 'ferramentas', 'bancos', 'glossario'].includes(startTab)) openTab(startTab, false);
 })();
 </script>
 
@@ -2905,13 +2853,13 @@ dash.calc('bandas', {
       else if (a.tipo === 'data_com') t = 'Data-com de ' + a.ativo + ' (' + a.texto + ', R$ ' + n2.format(a.valor) + ' por ação) ' + quando(a.dias) + ', em ' + fd(a.data) + ': mantenha a ação até esse dia para receber.';
       else if (a.tipo === 'evento') t = a.texto + ' ' + quando(a.dias) + ' (' + fd(a.data) + ').';
       else if (a.tipo === 'venda_bancos') t = a.valor + ' bancos recomendam venda de ' + a.ativo + '.';
-      else if (a.tipo === 'banda') t = a.texto + ' está ' + n2.format(Math.abs(a.valor) * 100) + ' pontos ' + (a.valor > 0 ? 'acima' : 'abaixo') + ' da alocação-alvo (veja Rebalanceamento, na aba Planejamento).';
+      else if (a.tipo === 'banda') t = a.texto + ' está ' + n2.format(Math.abs(a.valor) * 100) + ' pontos ' + (a.valor > 0 ? 'acima' : 'abaixo') + ' da alocação-alvo (veja Rebalanceamento, na aba Planejar).';
       return el$('div', 'cw-alert ' + a.nivel, t);
     }));
   });
 
   // estudos
-  const atual = () => dash.params().ativo || 'VALE3';
+  const atual = () => dash.params().tk || dash.params().ativo || 'VALE3';
   const estudo = (el) => { const d = C.ready(el, 'estudos'); if (!d) return null; return d.data.find((r) => r.ativo === atual()) || null; };
   const estText = (name, fn) => dash.draw(name, (el) => { const e = estudo(el); if (e === null && dash.data('estudos').status !== 'ok') return; el.textContent = e ? fn(e) || '—' : '—'; });
   estText('est-setor', (e) => e.ativo + ' · ' + e.setor);
@@ -3577,7 +3525,7 @@ dash.calc('bandas', {
 })();
 </script>
 
-<script src="assets/parte2.js?v=202612060412"></script>
+<script src="assets/parte2.js?v=202612281830"></script>
 
 <footer class="hub-foot">
   <span id="hub-upd">Carregando dados…</span>
@@ -3585,7 +3533,8 @@ dash.calc('bandas', {
   <div class="hub-fresh" id="hub-fresh" hidden></div>
 </footer>
 </main>
-<script src="assets/footer.js?v=202612060412"></script>
-<script src="assets/terminal.js?v=202612060412"></script>
+<script src="assets/footer.js?v=202612281830"></script>
+<script src="assets/terminal.js?v=202612281830"></script>
+<script src="assets/pro.js?v=202612281830"></script>
 </body>
 </html>

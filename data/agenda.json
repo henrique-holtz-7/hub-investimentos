@@ -1,23 +1,5 @@
 [
  {
-  "data": "2026-11-27",
-  "evento": "IGP-M de novembro (FGV)",
-  "por_que": "Inflação de atacado; reajusta aluguéis e alguns contratos.",
-  "categoria": "Macro Brasil"
- },
- {
-  "data": "2026-11-27",
-  "evento": "Bolsa americana fecha mais cedo (15h de Brasília)",
-  "por_que": "Saiu: S&P 500 subiu 1,60% e ganhou 5,60% na semana.",
-  "categoria": "Global"
- },
- {
-  "data": "2026-11-27",
-  "evento": "Desemprego (Pnad, 9h) e resultado fiscal de outubro (8h30)",
-  "por_que": "Projeção de 5,1% para o desemprego; o fiscal entra na conta do novo ministro.",
-  "categoria": "Macro Brasil"
- },
- {
   "data": "2026-11-29",
   "evento": "Reunião da OPEP+ sobre cotas de 2027",
   "por_que": "Saiu: sem acordo; cotas de 2027 ficaram para junho e as metas atuais valem no 1º tri.",
@@ -210,6 +192,13 @@
   "categoria": "Macro Brasil"
  },
  {
+  "data": "2026-12-29",
+  "evento": "Desemprego (Pnad) (IBGE, 9h)",
+  "por_que": "Mercado de trabalho: pressiona a inflação de serviços.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
   "data": "2026-12-30",
   "evento": "Fim do prazo de comentários sobre as tarifas dos EUA",
   "por_que": "Decisão final pode sair em janeiro, após audiência em 14/1.",
@@ -220,5 +209,96 @@
   "evento": "Data-com do JCP mensal do Itaú",
   "por_que": "Seu ativo: quem tiver ITUB4 no fim do dia recebe R$ 0,015 líquido por ação em 1/2/2027.",
   "categoria": "Meus ativos"
+ },
+ {
+  "data": "2027-01-07",
+  "evento": "Produção industrial (IBGE, 9h)",
+  "por_que": "Atividade da indústria.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-01-12",
+  "evento": "IPCA (IBGE, 9h)",
+  "por_que": "Inflação oficial: guia a Selic e corrige o Tesouro IPCA+.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-01-13",
+  "evento": "Volume de serviços (IBGE, 9h)",
+  "por_que": "Maior setor da economia.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-01-15",
+  "evento": "Vendas no varejo (IBGE, 9h)",
+  "por_que": "Consumo das famílias.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-01-27",
+  "evento": "Copom decide a Selic",
+  "por_que": "Mexe com renda fixa, bancos e consumo. Sai depois das 18h30.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-01-27",
+  "evento": "Fed decide os juros dos EUA",
+  "por_que": "Mexe com dólar, S&P 500 e bolsas emergentes. Sai às 14h de Washington.",
+  "categoria": "Global",
+  "auto": true
+ },
+ {
+  "data": "2027-01-29",
+  "evento": "Desemprego (Pnad) (IBGE, 9h)",
+  "por_que": "Mercado de trabalho: pressiona a inflação de serviços.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-02-03",
+  "evento": "Produção industrial (IBGE, 9h)",
+  "por_que": "Atividade da indústria.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-02-11",
+  "evento": "Balanço de VALE3 (data estimada)",
+  "por_que": "Resultado do trimestre. Data do Yahoo Finance: confira no site de RI.",
+  "categoria": "Meus ativos",
+  "auto": true
+ },
+ {
+  "data": "2027-02-16",
+  "evento": "Volume de serviços (IBGE, 9h)",
+  "por_que": "Maior setor da economia.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-02-17",
+  "evento": "Vendas no varejo (IBGE, 9h)",
+  "por_que": "Consumo das famílias.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-02-17",
+  "evento": "Balanço de BBAS3 (data estimada)",
+  "por_que": "Resultado do trimestre. Data do Yahoo Finance: confira no site de RI.",
+  "categoria": "Meus ativos",
+  "auto": true
+ },
+ {
+  "data": "2027-03-02",
+  "evento": "PIB (IBGE, 9h)",
+  "por_que": "Ritmo da economia.",
+  "categoria": "Macro Brasil",
+  "auto": true
  }
 ]

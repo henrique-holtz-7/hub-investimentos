@@ -1,0 +1,296 @@
+[
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "01/2026",
+  "previsto": 0.33,
+  "realizado": 0.33,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "02/2026",
+  "previsto": 0.49,
+  "realizado": 0.7,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "03/2026",
+  "previsto": 0.6,
+  "realizado": 0.88,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "04/2026",
+  "previsto": 0.69,
+  "realizado": 0.67,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "05/2026",
+  "previsto": 0.49,
+  "realizado": 0.58,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "06/2026",
+  "previsto": 0.32,
+  "realizado": 0.16,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "07/2026",
+  "previsto": 0.065,
+  "realizado": 0.07,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "08/2026",
+  "previsto": -0.23,
+  "realizado": -0.32,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "09/2026",
+  "previsto": 0.6,
+  "realizado": 0.82,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "10/2026",
+  "previsto": 0.27,
+  "realizado": 0.14,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "11/2026",
+  "previsto": 0.36,
+  "realizado": 0.36,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "12/2026",
+  "previsto": 0.71,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "01/2027",
+  "previsto": 0.6765,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IPCA (mês)",
+  "ref": "02/2027",
+  "previsto": 0.8888,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "01/2026",
+  "previsto": 0.33,
+  "realizado": 0.41,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "02/2026",
+  "previsto": -0.2,
+  "realizado": -0.73,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "03/2026",
+  "previsto": 0.35,
+  "realizado": 0.52,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "04/2026",
+  "previsto": 2.397,
+  "realizado": 2.73,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "05/2026",
+  "previsto": 0.75,
+  "realizado": 0.84,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "06/2026",
+  "previsto": 0.025,
+  "realizado": -0.5,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "07/2026",
+  "previsto": -0.685,
+  "realizado": -1.16,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "08/2026",
+  "previsto": 0.05,
+  "realizado": -0.22,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "09/2026",
+  "previsto": 1.175,
+  "realizado": 1.57,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "10/2026",
+  "previsto": 1.38,
+  "realizado": 1.47,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "11/2026",
+  "previsto": 0.9,
+  "realizado": 1.24,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "12/2026",
+  "previsto": 0.47,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "01/2027",
+  "previsto": 0.505,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "IGP-M (mês)",
+  "ref": "02/2027",
+  "previsto": 0.5,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "01/2026",
+  "previsto": 5.4,
+  "realizado": 5.4,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "02/2026",
+  "previsto": 5.7,
+  "realizado": 5.8,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "03/2026",
+  "previsto": 6.0,
+  "realizado": 6.1,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "04/2026",
+  "previsto": 5.9,
+  "realizado": 5.8,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "05/2026",
+  "previsto": 5.625,
+  "realizado": 5.6,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "06/2026",
+  "previsto": 5.5,
+  "realizado": 5.4,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "07/2026",
+  "previsto": 5.4,
+  "realizado": 5.3,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "08/2026",
+  "previsto": 5.335,
+  "realizado": 5.3,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "09/2026",
+  "previsto": 5.3,
+  "realizado": 5.2,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "10/2026",
+  "previsto": 5.2,
+  "realizado": 5.1,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "11/2026",
+  "previsto": 5.1,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "12/2026",
+  "previsto": 5.125,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "01/2027",
+  "previsto": 5.423,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "02/2027",
+  "previsto": 5.7,
+  "realizado": null,
+  "unidade": "%"
+ }
+]

@@ -253,7 +253,7 @@ dash.calc('estrategias_aporte', {
     const ib = pega('Ibovespa'); if (ib) out.push(tile('Ibovespa', n0.format(Number(ib.valor)) + ' pts', ib.variacao !== null && ib.variacao !== '' ? C.pct.format(Number(ib.variacao)) + ' no dia' : '', ib.variacao < 0 ? 'neg' : ''));
     const dl = pega('Dólar'); if (dl) out.push(tile('Dólar', 'R$ ' + n2.format(Number(dl.valor)), dl.variacao !== null && dl.variacao !== '' ? C.pct.format(Number(dl.variacao)) + ' no dia' : ''));
     const se = pega('Selic'); if (se) out.push(tile('Selic', M.p1.format(Number(se.valor)), se.nota || ''));
-    const cd = pega('Risco-país (CDS 5 anos)'); if (cd) out.push(tile('Risco-país', n0.format(Number(cd.valor)) + ' pts', 'CDS de 5 anos'));
+    const cd = pega('Risco-país (CDS 5 anos)'); if (cd) out.push(tile('Risco-país', n0.format(Number(cd.valor)) + ' pts', 'CDS de 5 anos, em ' + String(cd.data).slice(8, 10) + '/' + String(cd.data).slice(5, 7)));
     const e = est[0];
     if (e) out.push(tile('Ibovespa x topo', M.p1.format(e.queda_topo), 'Tendência de ' + (e.acima_media ? 'alta' : 'baixa'), e.acima_media ? 'pos' : 'neg'));
     const fora = bd.filter((b) => b.status !== 'Dentro');

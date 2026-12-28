@@ -3,8 +3,8 @@
   "title": "Agenda de eventos",
   "description": "Datas de balanços, Copom, Fed, dados econômicos e eventos de proventos que importam para a carteira.",
   "updated": {
-   "at": "2026-12-04T10:47:00Z",
-   "by": "Claude (atualização diária)"
+   "at": "2026-12-28T21:10:56Z",
+   "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
   "staleAfterHours": 72,
@@ -340,6 +340,56 @@
   "updated": {
    "at": "2026-12-06T07:14:06Z",
    "by": "GitHub Actions (relatório mensal)"
+  }
+ },
+ "fatos": {
+  "title": "Fatos relevantes (CVM)",
+  "description": "Fatos relevantes, comunicados e avisos das empresas do Ibovespa nos últimos 120 dias, direto da CVM.",
+  "file": "fatos.json",
+  "staleAfterHours": 96,
+  "updated": {
+   "at": "2026-12-28T21:26:38Z",
+   "by": "GitHub Actions (CVM)"
+  }
+ },
+ "universo": {
+  "title": "Universo de ações",
+  "description": "Ações do Ibovespa e as que você acompanha: preço e retornos do Yahoo Finance, múltiplos com os balanços da CVM.",
+  "staleAfterHours": 96,
+  "file": "universo.json",
+  "updated": {
+   "at": "2026-12-28T21:26:47Z",
+   "by": "GitHub Actions (coleta automática)"
+  }
+ },
+ "fatores": {
+  "title": "Sensibilidade a fatores",
+  "description": "Quanto cada ação costuma mexer quando dólar, S&P 500, petróleo, minério ou a bolsa mexem 1% (retornos semanais de 2 anos).",
+  "staleAfterHours": 96,
+  "file": "fatores.json",
+  "updated": {
+   "at": "2026-12-28T21:26:47Z",
+   "by": "GitHub Actions (coleta automática)"
+  }
+ },
+ "mundo": {
+  "title": "Mercados do mundo",
+  "description": "Bolsas, moedas, juros e commodities (Yahoo Finance, com atraso).",
+  "staleAfterHours": 96,
+  "file": "mundo.json",
+  "updated": {
+   "at": "2026-12-28T21:26:47Z",
+   "by": "GitHub Actions (coleta automática)"
+  }
+ },
+ "eco": {
+  "title": "Previsto e realizado",
+  "description": "Mediana do Focus antes da divulgação contra o número oficial (Banco Central, IBGE e FGV).",
+  "staleAfterHours": 240,
+  "file": "eco.json",
+  "updated": {
+   "at": "2026-12-28T21:26:56Z",
+   "by": "GitHub Actions (coleta automática)"
   }
  }
 }
