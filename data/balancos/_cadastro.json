@@ -1,0 +1,704 @@
+{
+ "VALE3": {
+  "em": "2026-12-28",
+  "mcap": 234407.5,
+  "preco_ref": 55.08,
+  "ramo": "Mineração",
+  "ramo_en": "Other Industrial Metals & Mining",
+  "balanco": "2027-02-11",
+  "nome": "VALE        ON      NM"
+ },
+ "SPXI11": {
+  "em": "2026-12-28",
+  "mcap": null,
+  "preco_ref": 57.99,
+  "ramo": null,
+  "ramo_en": null,
+  "balanco": null,
+  "nome": "IT NOW SPXI CI"
+ },
+ "ITUB4": {
+  "em": "2026-12-28",
+  "mcap": 432835.0,
+  "preco_ref": 39.27,
+  "ramo": "Bancos",
+  "ramo_en": "Banks - Regional",
+  "balanco": null,
+  "nome": "ITAUUNIBANCOPN      N1"
+ },
+ "BBAS3": {
+  "em": "2026-12-28",
+  "mcap": 82665.2,
+  "preco_ref": 14.48,
+  "ramo": "Bancos",
+  "ramo_en": "Banks - Regional",
+  "balanco": "2027-02-17",
+  "nome": "BRASIL      ON      NM"
+ },
+ "GGBR4": {
+  "em": "2026-12-28",
+  "mcap": 48956.4,
+  "preco_ref": 24.96,
+  "ramo": "Siderurgia",
+  "ramo_en": "Steel",
+  "balanco": null,
+  "nome": "GERDAU      PN      N1"
+ },
+ "SUZB3": {
+  "em": "2026-12-28",
+  "mcap": 59596.3,
+  "preco_ref": 48.44,
+  "ramo": "Papel e celulose",
+  "ramo_en": "Paper & Paper Products",
+  "balanco": "2027-02-09",
+  "nome": "SUZANO S.A. ON      NM"
+ },
+ "EMBJ3": {
+  "em": "2026-12-28",
+  "mcap": 81141.9,
+  "preco_ref": 113.99,
+  "ramo": "Bens de capital",
+  "ramo_en": "Aerospace & Defense",
+  "balanco": "2027-03-05",
+  "nome": "EMBRAER     ON  EJ  NM"
+ },
+ "WEGE3": {
+  "em": "2026-12-28",
+  "mcap": 197749.5,
+  "preco_ref": 47.13,
+  "ramo": null,
+  "ramo_en": "Electrical Equipment & Parts",
+  "balanco": "2027-02-17",
+  "nome": "WEG         ON  EJ  NM"
+ },
+ "PETR4": {
+  "em": "2026-12-28",
+  "mcap": 568674.3,
+  "preco_ref": 41.62,
+  "ramo": "Petróleo e gás",
+  "ramo_en": "Oil & Gas Integrated",
+  "balanco": null,
+  "nome": "PETROBRAS   PN  EDJ N2"
+ },
+ "BBDC4": {
+  "em": "2026-12-28",
+  "mcap": 159776.6,
+  "preco_ref": 14.31,
+  "ramo": "Bancos",
+  "ramo_en": "Banks - Regional",
+  "balanco": null,
+  "nome": "BRADESCO    PN      N1"
+ },
+ "ABEV3": {
+  "em": "2026-12-28",
+  "mcap": 231518.7,
+  "preco_ref": 15.02,
+  "ramo": "Bebidas",
+  "ramo_en": "Beverages - Brewers",
+  "balanco": "2027-02-18",
+  "nome": "AMBEV S/A   ON  EDJ"
+ },
+ "EQTL3": {
+  "em": "2026-12-28",
+  "mcap": 43392.6,
+  "preco_ref": 34.54,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Regulated Electric",
+  "balanco": "2027-03-24",
+  "nome": "EQUATORIAL  ON      NM"
+ },
+ "ITSA4": {
+  "em": "2026-12-28",
+  "mcap": 144014.5,
+  "preco_ref": 12.85,
+  "ramo": null,
+  "ramo_en": "Conglomerates",
+  "balanco": null,
+  "nome": "ITAUSA      PN      N1"
+ },
+ "TAEE11": {
+  "em": "2026-12-28",
+  "mcap": 39944.8,
+  "preco_ref": 38.65,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Regulated Electric",
+  "balanco": null,
+  "nome": "TAESA       UNT     N2"
+ },
+ "IVVB11": {
+  "em": "2026-12-28",
+  "mcap": null,
+  "preco_ref": 476.72,
+  "ramo": null,
+  "ramo_en": null,
+  "balanco": null,
+  "nome": "ISHARE SP500CI"
+ },
+ "AXIA3": {
+  "em": "2026-12-28",
+  "mcap": 120304.3,
+  "preco_ref": 49.35,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Renewable",
+  "balanco": "2027-02-25",
+  "nome": "AXIA ENERGIAON      NM"
+ },
+ "PETR3": {
+  "em": "2026-12-28",
+  "mcap": 605641.6,
+  "preco_ref": 46.99,
+  "ramo": "Petróleo e gás",
+  "ramo_en": "Oil & Gas Integrated",
+  "balanco": "2027-03-04",
+  "nome": "PETROBRAS   ON  EDJ N2"
+ },
+ "SBSP3": {
+  "em": "2026-12-28",
+  "mcap": 97013.1,
+  "preco_ref": 27.51,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Regulated Water",
+  "balanco": "2027-03-11",
+  "nome": "SABESP      ON      NM"
+ },
+ "B3SA3": {
+  "em": "2026-12-28",
+  "mcap": 75999.3,
+  "preco_ref": 15.28,
+  "ramo": "Bolsa e corretoras",
+  "ramo_en": "Financial Data & Stock Exchanges",
+  "balanco": "2027-02-25",
+  "nome": "B3          ON      NM"
+ },
+ "BPAC11": {
+  "em": "2026-12-28",
+  "mcap": 183539.9,
+  "preco_ref": 54.47,
+  "ramo": "Bolsa e corretoras",
+  "ramo_en": "Capital Markets",
+  "balanco": null,
+  "nome": "BTGP BANCO  UNT     N2"
+ },
+ "ENEV3": {
+  "em": "2026-12-28",
+  "mcap": 51120.2,
+  "preco_ref": 26.62,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Diversified",
+  "balanco": "2027-03-10",
+  "nome": "ENEVA       ON      NM"
+ },
+ "CPLE3": {
+  "em": "2026-12-28",
+  "mcap": 44603.6,
+  "preco_ref": 15.02,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Regulated Electric",
+  "balanco": "2027-02-25",
+  "nome": "COPEL       ON      NM"
+ },
+ "PRIO3": {
+  "em": "2026-12-28",
+  "mcap": 46538.6,
+  "preco_ref": 58.79,
+  "ramo": "Petróleo e gás",
+  "ramo_en": "Oil & Gas E&P",
+  "balanco": "2027-03-09",
+  "nome": "PRIO        ON      NM"
+ },
+ "VBBR3": {
+  "em": "2026-12-28",
+  "mcap": 38733.1,
+  "preco_ref": 32.37,
+  "ramo": "Varejo",
+  "ramo_en": "Specialty Retail",
+  "balanco": "2027-03-04",
+  "nome": "VIBRA       ON      NM"
+ },
+ "RDOR3": {
+  "em": "2026-12-28",
+  "mcap": 79319.7,
+  "preco_ref": 36.6,
+  "ramo": "Saúde",
+  "ramo_en": "Medical Care Facilities",
+  "balanco": "2027-03-24",
+  "nome": "REDE D OR   ON  EJ  NM"
+ },
+ "UGPA3": {
+  "em": "2026-12-28",
+  "mcap": 34066.0,
+  "preco_ref": 32.0,
+  "ramo": "Petróleo e gás",
+  "ramo_en": "Oil & Gas Refining & Marketing",
+  "balanco": "2027-03-03",
+  "nome": "ULTRAPAR    ON      NM"
+ },
+ "RENT3": {
+  "em": "2026-12-28",
+  "mcap": 31298.9,
+  "preco_ref": 28.33,
+  "ramo": "Locação",
+  "ramo_en": "Rental & Leasing Services",
+  "balanco": "2027-02-25",
+  "nome": "LOCALIZA    ON      NM"
+ },
+ "VIVT3": {
+  "em": "2026-12-28",
+  "mcap": 114977.9,
+  "preco_ref": 35.98,
+  "ramo": "Telecomunicações",
+  "ramo_en": "Telecom Services",
+  "balanco": "2027-02-22",
+  "nome": "TELEF BRASILON"
+ },
+ "BBSE3": {
+  "em": "2026-12-28",
+  "mcap": 71535.0,
+  "preco_ref": 36.85,
+  "ramo": "Seguros",
+  "ramo_en": "Insurance - Diversified",
+  "balanco": "2027-02-11",
+  "nome": "BBSEGURIDADEON      NM"
+ },
+ "RAIL3": {
+  "em": "2026-12-28",
+  "mcap": 29000.8,
+  "preco_ref": 15.62,
+  "ramo": "Transporte",
+  "ramo_en": "Railroads",
+  "balanco": "2027-03-02",
+  "nome": "RUMO S.A.   ON      NM"
+ },
+ "CSMG3": {
+  "em": "2026-12-28",
+  "mcap": 21776.4,
+  "preco_ref": 57.43,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Regulated Water",
+  "balanco": "2027-03-18",
+  "nome": "COPASA      ON  EJ  NM"
+ },
+ "RADL3": {
+  "em": "2026-12-28",
+  "mcap": 27469.5,
+  "preco_ref": 15.71,
+  "ramo": "Farmácias e remédios",
+  "ramo_en": "Pharmaceutical Retailers",
+  "balanco": "2027-03-02",
+  "nome": "RAIADROGASILON      NM"
+ },
+ "CMIG4": {
+  "em": "2026-12-28",
+  "mcap": 30895.4,
+  "preco_ref": 10.8,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Regulated Electric",
+  "balanco": "2027-03-18",
+  "nome": "CEMIG       PN  EJ  N1"
+ },
+ "BBDC3": {
+  "em": "2026-12-28",
+  "mcap": 146713.1,
+  "preco_ref": 13.14,
+  "ramo": "Bancos",
+  "ramo_en": "Banks - Regional",
+  "balanco": "2027-02-04",
+  "nome": "BRADESCO    ON      N1"
+ },
+ "ENGI11": {
+  "em": "2026-12-28",
+  "mcap": 15010.9,
+  "preco_ref": 49.01,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Regulated Electric",
+  "balanco": null,
+  "nome": "ENERGISA    UNT     N2"
+ },
+ "TIMS3": {
+  "em": "2026-12-28",
+  "mcap": 51790.5,
+  "preco_ref": 21.79,
+  "ramo": "Telecomunicações",
+  "ramo_en": "Telecom Services",
+  "balanco": "2027-02-22",
+  "nome": "TIM         ON  EJ  NM"
+ },
+ "TOTS3": {
+  "em": "2026-12-28",
+  "mcap": 17496.8,
+  "preco_ref": 31.09,
+  "ramo": "Tecnologia",
+  "ramo_en": "Software - Application",
+  "balanco": "2027-02-10",
+  "nome": "TOTVS       ON  EJ  NM"
+ },
+ "MOTV3": {
+  "em": "2026-12-28",
+  "mcap": 31770.1,
+  "preco_ref": 15.81,
+  "ramo": "Transporte",
+  "ramo_en": "Infrastructure Operations",
+  "balanco": "2027-02-24",
+  "nome": "MOTIVA SA   ON  EJ  NM"
+ },
+ "ASAI3": {
+  "em": "2026-12-28",
+  "mcap": 13088.4,
+  "preco_ref": 9.83,
+  "ramo": "Supermercados",
+  "ramo_en": "Grocery Stores",
+  "balanco": "2027-02-18",
+  "nome": "ASSAI       ON  EJS NM"
+ },
+ "MBRF3": {
+  "em": "2026-12-28",
+  "mcap": 24708.7,
+  "preco_ref": 18.12,
+  "ramo": "Alimentos",
+  "ramo_en": "Packaged Foods",
+  "balanco": "2027-03-18",
+  "nome": "MARFRIG     ON      NM"
+ },
+ "ALOS3": {
+  "em": "2026-12-28",
+  "mcap": 13613.8,
+  "preco_ref": 27.22,
+  "ramo": "Imóveis",
+  "ramo_en": "Real Estate Services",
+  "balanco": null,
+  "nome": "ALLOS       ON  ED  NM"
+ },
+ "ISAE4": {
+  "em": "2026-12-28",
+  "mcap": 18026.3,
+  "preco_ref": 25.63,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Independent Power Producers",
+  "balanco": null,
+  "nome": "ISA ENERGIA PN      N1"
+ },
+ "EGIE3": {
+  "em": "2026-12-28",
+  "mcap": 36811.8,
+  "preco_ref": 25.99,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Renewable",
+  "balanco": "2027-02-18",
+  "nome": "ENGIE BRASILON  EJ  NM"
+ },
+ "SMFT3": {
+  "em": "2026-12-28",
+  "mcap": 12358.9,
+  "preco_ref": 19.86,
+  "ramo": null,
+  "ramo_en": "Leisure",
+  "balanco": null,
+  "nome": "SMART FIT   ON      NM"
+ },
+ "CXSE3": {
+  "em": "2026-12-28",
+  "mcap": 56910.0,
+  "preco_ref": 18.97,
+  "ramo": "Seguros",
+  "ramo_en": "Insurance - Diversified",
+  "balanco": "2027-03-04",
+  "nome": "CAIXA SEGURION      NM"
+ },
+ "KLBN11": {
+  "em": "2026-12-28",
+  "mcap": 98774.3,
+  "preco_ref": 13.9,
+  "ramo": "Papel e celulose",
+  "ramo_en": "Paper & Paper Products",
+  "balanco": null,
+  "nome": "KLABIN S/A  UNT     N2"
+ },
+ "FLRY3": {
+  "em": "2026-12-28",
+  "mcap": 11742.3,
+  "preco_ref": 21.6,
+  "ramo": null,
+  "ramo_en": "Diagnostics & Research",
+  "balanco": "2027-03-04",
+  "nome": "FLEURY      ON      NM"
+ },
+ "SANB11": {
+  "em": "2026-12-28",
+  "mcap": 146266.1,
+  "preco_ref": 27.22,
+  "ramo": "Bancos",
+  "ramo_en": "Banks - Regional",
+  "balanco": null,
+  "nome": "SANTANDER BRUNT"
+ },
+ "GOAU4": {
+  "em": "2026-12-28",
+  "mcap": 14888.9,
+  "preco_ref": 11.29,
+  "ramo": "Siderurgia",
+  "ramo_en": "Steel",
+  "balanco": null,
+  "nome": "GERDAU MET  PN      N1"
+ },
+ "MULT3": {
+  "em": "2026-12-28",
+  "mcap": 13712.3,
+  "preco_ref": 28.03,
+  "ramo": "Imóveis",
+  "ramo_en": "Real Estate Services",
+  "balanco": "2027-02-04",
+  "nome": "MULTIPLAN   ON      N2"
+ },
+ "LREN3": {
+  "em": "2026-12-28",
+  "mcap": 7970.2,
+  "preco_ref": 8.43,
+  "ramo": "Varejo",
+  "ramo_en": "Department Stores",
+  "balanco": "2027-02-25",
+  "nome": "LOJAS RENNERON  EJ  NM"
+ },
+ "CPFE3": {
+  "em": "2026-12-28",
+  "mcap": 48509.9,
+  "preco_ref": 42.1,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Regulated Electric",
+  "balanco": "2027-03-04",
+  "nome": "CPFL ENERGIAON      NM"
+ },
+ "CMIN3": {
+  "em": "2026-12-28",
+  "mcap": 25549.4,
+  "preco_ref": 4.76,
+  "ramo": "Siderurgia",
+  "ramo_en": "Steel",
+  "balanco": null,
+  "nome": "CSNMINERACAOON      N2"
+ },
+ "PSSA3": {
+  "em": "2026-12-28",
+  "mcap": 25904.3,
+  "preco_ref": 40.45,
+  "ramo": "Seguros",
+  "ramo_en": "Insurance - Diversified",
+  "balanco": "2027-02-04",
+  "nome": "PORTO SEGUROON  EJ  NM"
+ },
+ "CSAN3": {
+  "em": "2026-12-28",
+  "mcap": 12309.8,
+  "preco_ref": 3.12,
+  "ramo": "Petróleo e gás",
+  "ramo_en": "Oil & Gas Refining & Marketing",
+  "balanco": "2027-03-04",
+  "nome": "COSAN       ON      NM"
+ },
+ "HYPE3": {
+  "em": "2026-12-28",
+  "mcap": 15523.1,
+  "preco_ref": 22.05,
+  "ramo": "Farmácias e remédios",
+  "ramo_en": "Drug Manufacturers - Specialty & Generic",
+  "balanco": "2027-03-11",
+  "nome": "HYPERA      ON      NM"
+ },
+ "CYRE3": {
+  "em": "2026-12-28",
+  "mcap": 7087.1,
+  "preco_ref": 19.87,
+  "ramo": "Construção",
+  "ramo_en": "Residential Construction",
+  "balanco": "2027-03-18",
+  "nome": "CYRELA REALTON      NM"
+ },
+ "IGTI11": {
+  "em": "2026-12-28",
+  "mcap": null,
+  "preco_ref": 22.65,
+  "ramo": "Imóveis",
+  "ramo_en": "Real Estate Services",
+  "balanco": null,
+  "nome": "IGUATEMI S.AUNT     N1"
+ },
+ "CURY3": {
+  "em": "2026-12-28",
+  "mcap": 8203.3,
+  "preco_ref": 26.63,
+  "ramo": "Imóveis",
+  "ramo_en": "Real Estate - Development",
+  "balanco": null,
+  "nome": "CURY S/A    ON      NM"
+ },
+ "AURE3": {
+  "em": "2026-12-28",
+  "mcap": 12231.7,
+  "preco_ref": 11.72,
+  "ramo": "Energia e saneamento",
+  "ramo_en": "Utilities - Renewable",
+  "balanco": null,
+  "nome": "AUREN       ON      NM"
+ },
+ "BRAP4": {
+  "em": "2026-12-28",
+  "mcap": 5857.1,
+  "preco_ref": 14.9,
+  "ramo": null,
+  "ramo_en": "Asset Management",
+  "balanco": null,
+  "nome": "BRADESPAR   PN      N1"
+ },
+ "MGLU3": {
+  "em": "2026-12-28",
+  "mcap": 7811.2,
+  "preco_ref": 10.07,
+  "ramo": "Varejo",
+  "ramo_en": "Specialty Retail",
+  "balanco": "2027-03-11",
+  "nome": "MAGAZ LUIZA ON      NM"
+ },
+ "NATU3": {
+  "em": "2026-12-28",
+  "mcap": 5358.5,
+  "preco_ref": 3.9,
+  "ramo": "Consumo",
+  "ramo_en": "Household & Personal Products",
+  "balanco": null,
+  "nome": "NATURA      ON  ATZ NM"
+ },
+ "COGN3": {
+  "em": "2026-12-28",
+  "mcap": 3369.2,
+  "preco_ref": 1.68,
+  "ramo": "Educação",
+  "ramo_en": "Education & Training Services",
+  "balanco": "2027-03-10",
+  "nome": "COGNA ON    ON      NM"
+ },
+ "DIRR3": {
+  "em": "2026-12-28",
+  "mcap": 4841.3,
+  "preco_ref": 9.33,
+  "ramo": "Imóveis",
+  "ramo_en": "Real Estate - Development",
+  "balanco": null,
+  "nome": "DIRECIONAL  ON      NM"
+ },
+ "BRAV3": {
+  "em": "2026-12-28",
+  "mcap": 5054.2,
+  "preco_ref": 10.88,
+  "ramo": "Petróleo e gás",
+  "ramo_en": "Oil & Gas E&P",
+  "balanco": "2027-03-10",
+  "nome": "BRAVA       ON      NM"
+ },
+ "YDUQ3": {
+  "em": "2026-12-28",
+  "mcap": 2479.0,
+  "preco_ref": 9.74,
+  "ramo": "Educação",
+  "ramo_en": "Education & Training Services",
+  "balanco": "2027-03-10",
+  "nome": "YDUQS PART  ON  ED  NM"
+ },
+ "USIM5": {
+  "em": "2026-12-28",
+  "mcap": 5563.9,
+  "preco_ref": 4.52,
+  "ramo": "Siderurgia",
+  "ramo_en": "Steel",
+  "balanco": null,
+  "nome": "USIMINAS    PNA     N1"
+ },
+ "POMO4": {
+  "em": "2026-12-28",
+  "mcap": 3798.1,
+  "preco_ref": 3.08,
+  "ramo": "Agro",
+  "ramo_en": "Farm & Heavy Construction Machinery",
+  "balanco": null,
+  "nome": "MARCOPOLO   PN  ED  N2"
+ },
+ "CSNA3": {
+  "em": "2026-12-28",
+  "mcap": 4110.9,
+  "preco_ref": 3.1,
+  "ramo": "Siderurgia",
+  "ramo_en": "Steel",
+  "balanco": "2027-03-10",
+  "nome": "SID NACIONALON"
+ },
+ "TEND3": {
+  "em": "2026-12-28",
+  "mcap": 1960.0,
+  "preco_ref": 15.99,
+  "ramo": "Imóveis",
+  "ramo_en": "Real Estate - Development",
+  "balanco": "2027-03-04",
+  "nome": "TENDA       ON      NM"
+ },
+ "AZZA3": {
+  "em": "2026-12-28",
+  "mcap": 2796.1,
+  "preco_ref": 13.83,
+  "ramo": null,
+  "ramo_en": "Footwear & Accessories",
+  "balanco": "2027-02-25",
+  "nome": "AZZAS 2154  ON      NM"
+ },
+ "MRVE3": {
+  "em": "2026-12-28",
+  "mcap": 2555.3,
+  "preco_ref": 4.54,
+  "ramo": "Imóveis",
+  "ramo_en": "Real Estate - Development",
+  "balanco": "2027-03-09",
+  "nome": "MRV         ON      NM"
+ },
+ "VIVA3": {
+  "em": "2026-12-28",
+  "mcap": 3268.2,
+  "preco_ref": 13.92,
+  "ramo": null,
+  "ramo_en": "Luxury Goods",
+  "balanco": null,
+  "nome": "VIVARA S.A. ON      NM"
+ },
+ "BEEF3": {
+  "em": "2026-12-28",
+  "mcap": 3384.3,
+  "preco_ref": 3.7,
+  "ramo": "Alimentos",
+  "ramo_en": "Packaged Foods",
+  "balanco": "2027-03-24",
+  "nome": "MINERVA     ON      NM"
+ },
+ "VAMO3": {
+  "em": "2026-12-28",
+  "mcap": 3482.0,
+  "preco_ref": 2.85,
+  "ramo": "Locação",
+  "ramo_en": "Rental & Leasing Services",
+  "balanco": null,
+  "nome": "VAMOS       ON      NM"
+ },
+ "CEAB3": {
+  "em": "2026-12-28",
+  "mcap": 2016.2,
+  "preco_ref": 6.81,
+  "ramo": "Varejo",
+  "ramo_en": "Specialty Retail",
+  "balanco": null,
+  "nome": "CEA MODAS   ON  EJ  NM"
+ },
+ "HAPV3": {
+  "em": "2026-12-28",
+  "mcap": 2333.1,
+  "preco_ref": 4.91,
+  "ramo": "Seguros",
+  "ramo_en": "Insurance - Life",
+  "balanco": "2027-03-11",
+  "nome": "HAPVIDA     ON      NM"
+ }
+}
