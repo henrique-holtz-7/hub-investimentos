@@ -42,57 +42,135 @@
   // ---------------------------------------------------------------- universo de ativos
   let indice = [];
   const nomes = {IBOV: 'Ibovespa', BOVA11: 'BOVA11', SPX: 'S&P 500', USDBRL: 'Dólar comercial'};
-  fetch('data/precos/_indice.json?v=' + Date.now()).then((r) => r.ok ? r.json() : []).then((x) => { indice = x; x.forEach((i) => { nomes[i.ativo] = i.nome; }); preencherLista(); D.refresh(); }).catch(() => {});
+  fetch(D.base + 'precos/_indice.json?v=' + Date.now()).then((r) => r.ok ? r.json() : []).then((x) => { indice = x; x.forEach((i) => { nomes[i.ativo] = i.nome; }); preencherLista(); D.refresh(); }).catch(() => {});
   const tickers = () => indice.length ? indice.map((i) => i.ativo) : [...(ok('posicoes') || []).map((p) => p.ativo), ...(ok('radar') || []).map((r) => r.ticker)];
 
-  // ---------------------------------------------------------------- abas, comando e atalhos
-  const abas = $$('.cw-tabs [data-tab]');
-  abas.forEach((b, i) => { if (i < 10) b.prepend(el('span', 't-key', String((i + 1) % 10))); });
-  const abrir = (tab) => { const b = $(`.cw-tabs [data-tab="${tab}"]`); if (b) { b.click(); b.scrollIntoView({block: 'nearest', inline: 'nearest'}); window.scrollTo({top: 0}); } };
-  const abrirAtivo = (tk) => { D.setParams({tk}); abrir('ativo'); };
-  const COMANDOS = {
-    HOME: ['inicio'], INICIO: ['inicio'], CARTEIRA: ['carteira'], PORT: ['carteira'], NEWS: ['mercado', 'noticias'], NOTICIAS: ['mercado', 'noticias'],
-    MERCADO: ['mercado'], FOCUS: ['mercado', 'indicadores'], CURVA: ['mercado', 'curva'], TESOURO: ['mercado', 'curva'], AGENDA: ['mercado', 'agenda'],
-    INFLEX: ['inflexoes'], VALUATION: ['inflexoes'], ESTUDOS: ['estudos'], RISCO: ['markowitz'], MARKOWITZ: ['markowitz'], CAPM: ['markowitz', 'projeto-bova'],
-    BOVA: ['markowitz', 'projeto-bova'], PLAN: ['planejamento'], TOOLS: ['ferramentas'], FERRAMENTAS: ['ferramentas'], BANCOS: ['bancos'], RADAR: ['bancos'],
-    GLOSS: ['glossario'], GLOSSARIO: ['glossario'], ATIVO: ['ativo'],
-    MAPA: ['mercado', 'mapa'], HEAT: ['mercado', 'mapa'], EXTRATO: ['carteira', 'extrato'], RELATORIO: ['carteira', 'extrato'],
-    REGISTRAR: ['carteira', 'registrar'], COMPRA: ['carteira', 'registrar'], VENDA: ['carteira', 'registrar'],
-    COMP: ['ativo', 'comparar'], COMPARAR: ['ativo', 'comparar'], MC: ['ferramentas', 'monte-carlo'], META: ['ferramentas', 'monte-carlo'],
+  // ---------------------------------------------------------------- páginas, funções, comando e atalhos
+  // Cada página tem funções; cada função tem um botão e um comando.
+  const FUNCOES = {
+    carteira: [['PORT', 'Posições'], ['PERF', 'Desempenho'], ['DVD', 'Proventos'], ['RISCO', 'Risco'], ['CORR', 'Correlação'], ['DIARIO', 'Diário'], ['IR', 'Imposto']],
+    ativo: [['GP', 'Gráfico'], ['DES', 'Tese'], ['FA', 'Balanços'], ['DCF', 'Valuation'], ['RV', 'Pares'], ['ANR', 'Bancos'], ['DVDA', 'Proventos'], ['CN', 'Notícias']],
+    mercado: [['WEI', 'Painel'], ['MAPA', 'Mapa'], ['NEWS', 'Notícias'], ['FATOS', 'Fatos'], ['EQS', 'Filtro'], ['CURVA', 'Juros'], ['ECO', 'Agenda'], ['BANCOS', 'Bancos e radar'], ['CICLO', 'Momento']],
+    planejar: [['PLAN', 'Alvo e aporte'], ['RF', 'Renda fixa'], ['META', 'Metas'], ['CHOQUE', 'Cenários'], ['BT', 'Backtest'], ['TREINO', 'Treino']],
+  };
+  const paginaDe = {};
+  Object.entries(FUNCOES).forEach(([pg, l]) => l.forEach(([c]) => { paginaDe[c] = pg; }));
+  // outros nomes, com âncora opcional
+  const APELIDOS = {
+    HOME: 'inicio', INICIO: 'inicio', CARTEIRA: 'PORT', ATIVO: 'GP', MERCADO: 'WEI', PLANEJAR: 'PLAN', PLANEJAMENTO: 'PLAN', NOTICIAS: 'NEWS', TESOURO: 'CURVA', JUROS: 'CURVA', FOCUS: 'WEI#indicadores', AGENDA: 'ECO',
+    MUNDO: 'WEI#mundo', INFLEX: 'CICLO', MOMENTO: 'CICLO', INFLEXOES: 'CICLO', VALUATION: 'DCF', ESTUDOS: 'DES', TESE: 'DES', MARKOWITZ: 'RISCO', RISK: 'RISCO', CAPM: 'RISCO#projeto-bova', BOVA: 'RISCO#projeto-bova',
+    TOOLS: 'META', FERRAMENTAS: 'META', RADAR: 'BANCOS#radar', HEAT: 'MAPA', MOVE: 'MAPA#move', MOST: 'MAPA#move', EXTRATO: 'PERF#extrato', RELATORIO: 'PERF#extrato', ATRIB: 'PERF#atrib', REGISTRAR: 'PORT#registrar', COMPRA: 'PORT#registrar', VENDA: 'PORT#registrar',
+    COMP: 'GP#comparar', COMPARAR: 'GP#comparar', MC: 'META#monte-carlo', ERN: 'FA#ern', BALANCO: 'FA', PARES: 'RV', FILTRO: 'EQS', APORTE: 'PLAN#simulador', CONTAGIO: 'CHOQUE#contagio', CENARIOS: 'CHOQUE', BACKTEST: 'BT', TREINAR: 'TREINO', IMPOSTO: 'IR', PROVENTOS: 'DVD', FII: 'BANCOS#radar-fiis', FIIS: 'BANCOS#radar-fiis',
   };
   const ALIAS = {DOLAR: 'USDBRL', USD: 'USDBRL', SP500: 'SPX', 'S&P': 'SPX', IBOVESPA: 'IBOV'};
-  const lista = $('#t-cmd-list');
-  function preencherLista() {
-    lista.replaceChildren(...tickers().map((t) => { const o = el('option'); o.value = t; o.label = nomes[t] || t; return o; }),
-      ...Object.keys(COMANDOS).concat(['HELP']).map((c) => { const o = el('option'); o.value = c; return o; }));
+  const EXTRAS_CMD = {HELP: 'Todos os comandos', GLOSS: 'Glossário', JANELAS: 'Quatro telas ao mesmo tempo', NOTE: 'Folha do ativo em PDF', EM: 'Ver o hub em outra data (EM 15/12)', HOJE: 'Voltar para hoje'};
+  const abas = $$('.cw-tabs [data-tab]');
+  abas.forEach((b, i) => b.prepend(el('span', 't-key', String(i + 1))));
+  const seguidos = () => indice.length ? indice.filter((i) => i.grupo !== 'Ibovespa').map((i) => i.ativo) : tickers();
+  function outros(valor, rotulo, fn) {
+    const lst = indice.filter((i) => i.grupo === 'Ibovespa').map((i) => i.ativo).sort();
+    const s = el('select', 'p-outros'); s.setAttribute('aria-label', rotulo); if (!lst.length) s.hidden = true;
+    s.append(new Option(rotulo + '…', ''), ...lst.map((t) => new Option(t + ' · ' + (nomes[t] || ''), t, false, t === valor)));
+    s.addEventListener('change', () => { if (s.value) fn(s.value); });
+    return s;
   }
-  preencherLista();
+  let pagina = 'inicio';
+  const subAtual = (pg) => { const l = FUNCOES[pg]; if (!l) return null; const s = D.params()['s_' + pg]; return l.some(([c]) => c === s) ? s : l[0][0]; };
+  const codigo = (c) => (c === 'DVDA' ? 'DVD' : c);
+  function mostrarTese() {
+    if (pagina !== 'ativo' || subAtual('ativo') !== 'DES') return;
+    const est = ok('estudos'), tem = !est || est.some((e) => e.ativo === atual());
+    ['estudo-resumo', 'estudo-tese', 'estudo-numeros'].forEach((i) => { document.getElementById(i).hidden = !tem; });
+    document.getElementById('sem-estudo').hidden = tem;
+  }
+  function aplicar() {
+    const s = subAtual(pagina);
+    $$('.cw-page').forEach((p) => { p.hidden = p.id !== pagina; });
+    abas.forEach((b) => b.setAttribute('aria-selected', String(b.getAttribute('data-tab') === pagina)));
+    if (s) $$('#' + pagina + ' > [data-sub]').forEach((x) => { x.hidden = x.getAttribute('data-sub') !== s; });
+    mostrarTese();
+    const nav = $('#p-subs'); nav.hidden = !s;
+    if (s) nav.replaceChildren(...FUNCOES[pagina].map(([c, n]) => {
+      const b = el('button', null, n); b.type = 'button'; b.dataset.fn = c; b.setAttribute('aria-pressed', String(c === s)); b.title = 'Comando: ' + (pagina === 'ativo' ? atual() + ' ' : '') + codigo(c);
+      b.append(el('kbd', null, codigo(c))); b.addEventListener('click', () => abrir(c)); return b;
+    }));
+    D.setLink(pagina + (pagina === 'ativo' ? '/' + atual() : '') + (s ? '/' + codigo(s) : ''));
+  }
+  // abrir('mercado'), abrir('NEWS'), abrir('mercado/NEWS') ou abrir('MAPA#move')
+  function abrir(alvo) {
+    let [a, ancora] = String(alvo).split('#');
+    if (a.includes('/')) a = a.split('/').pop();
+    const mudou = pagina;
+    if (paginaDe[a]) { pagina = paginaDe[a]; D.setParams({['s_' + pagina]: a}); } else pagina = a in FUNCOES ? a : 'inicio';
+    aplicar(); D.refresh();
+    const nav = $('#p-subs [aria-pressed="true"]'); if (nav) nav.scrollIntoView({block: 'nearest', inline: 'center'});
+    if (ancora) setTimeout(() => document.getElementById(ancora)?.scrollIntoView({behavior: 'smooth', block: 'start'}), 120);
+    else if (mudou !== pagina || window.scrollY > 200) window.scrollTo({top: 0});
+  }
+  const abrirAtivo = (tk, fn) => { D.setParams({tk}); abrir(fn || 'GP'); };
+  abas.forEach((b) => b.addEventListener('click', () => abrir(b.getAttribute('data-tab'))));
+  document.addEventListener('click', (e) => { const g = e.target.closest('[data-goto]'); if (g) { e.stopPropagation(); abrir(g.getAttribute('data-goto')); } }, true);
+  const ANTIGOS = {inflexoes: 'CICLO', estudos: 'DES', markowitz: 'RISCO', planejamento: 'PLAN', ferramentas: 'META', bancos: 'BANCOS'};
+  function irPeloLink() {
+    const p = decodeURIComponent(location.hash.slice(1)).split(/[:/]/).filter(Boolean);
+    if (!p.length) { aplicar(); return; }
+    if (p[0].toLowerCase() === 'ativo' && p[1]) { D.setParams({tk: p[1].toUpperCase()}); const f = (p[2] || 'GP').toUpperCase(); abrir(f === 'DVD' ? 'DVDA' : paginaDe[f] === 'ativo' ? f : 'GP'); return; }
+    const f = (p[1] || '').toUpperCase();
+    abrir(ANTIGOS[p[0]] || (paginaDe[f] ? f : p[0]));
+  }
+
+  const lista = $('#t-cmd-list');
   const cmdIn = $('#t-cmd-in');
   const ajuda = $('#t-help');
+  const opcao = (v, r) => { const o = el('option'); o.value = v; if (r) o.label = r; return o; };
+  function preencherLista() {
+    const m = cmdIn.value.toUpperCase().match(/^(\S+)\s/);
+    if (m && tickers().includes(m[1])) { lista.replaceChildren(...[...FUNCOES.ativo, ['NOTE', 'Folha em PDF']].map(([c, n]) => opcao(m[1] + ' ' + codigo(c), n))); return; }
+    lista.replaceChildren(...tickers().map((t) => opcao(t, nomes[t] || t)), ...Object.values(FUNCOES).flat().filter(([c]) => c !== 'DVDA').map(([c, n]) => opcao(c, n)), ...Object.entries(EXTRAS_CMD).map(([c, n]) => opcao(c, n)));
+  }
+  preencherLista();
+  cmdIn.addEventListener('input', preencherLista);
+  function montarAjuda() {
+    const col = (t, l) => { const d = el('div'); d.append(el('b', null, t)); l.forEach(([c, n]) => { const b = el('button', null, n); b.type = 'button'; b.prepend(el('kbd', null, c)); b.addEventListener('click', () => { ajuda.hidden = true; rodarComando(c); }); d.append(b); }); return d; };
+    const g = el('div', 'p-ajuda');
+    g.append(col('Carteira', FUNCOES.carteira), col('Ativo (ex.: VALE3 FA)', FUNCOES.ativo.map(([c, n]) => [atual() + ' ' + codigo(c), n])), col('Mercado', FUNCOES.mercado), col('Planejar', FUNCOES.planejar),
+      col('Extras', [['MOVE', 'Maiores altas e baixas'], ['ERN', 'Resultados e reação'], ['ATRIB', 'Origem do resultado'], ['CONTAGIO', 'Quem sente primeiro'], ['JANELAS', 'Quatro telas'], [atual() + ' NOTE', 'Folha em PDF'], ['EM 15/12', 'Hub em outra data'], ['GLOSS', 'Glossário']]));
+    const p = el('p', null, 'Teclas: '); [['/', 'comando'], ['1 a 5', 'páginas'], ['← →', 'troca o ativo'], ['Esc', 'fecha']].forEach(([k, n]) => p.append(el('kbd', null, k), ' ' + n + '  '));
+    ajuda.replaceChildren(g, p);
+  }
+  // devolve false quando não reconhece
+  function rodarComando(texto) {
+    let p = String(texto).trim().toUpperCase().replace(/\s+GO$/, '').split(/\s+/).map((x) => x.replace(/\.SA$/, '')).map((x) => ALIAS[x] || x);
+    if (!p[0]) return true;
+    const ts = tickers();
+    if (p.length > 1 && !ts.includes(p[0]) && ts.includes(p[1])) p = [p[1], p[0], ...p.slice(2)];
+    const nome = (c) => { const x = APELIDOS[c] || c; const f = x.split('#')[0]; return paginaDe[f] || f === 'inicio' ? x : null; };
+    if (p[0] === 'HELP' || p[0] === '?') { montarAjuda(); ajuda.hidden = !ajuda.hidden; return true; }
+    if (window.hubExtra && window.hubExtra(p, ts)) return true;
+    if (ts.includes(p[0])) {
+      if (!p[1]) { abrirAtivo(p[0]); return true; }
+      const f = p[1] === 'DVD' ? 'DVDA' : nome(p[1]);
+      if (!f || paginaDe[f.split('#')[0]] !== 'ativo') return false;
+      abrirAtivo(p[0], f); return true;
+    }
+    const f = nome(p[0]);
+    if (!f) return false;
+    abrir(f); return true;
+  }
   $('.t-cmd').addEventListener('submit', (e) => {
     e.preventDefault();
-    let v = cmdIn.value.trim().toUpperCase().replace(/\s+GO$/, '').replace(/\.SA$/, '');
-    v = ALIAS[v] || v;
-    if (!v) return;
-    if (v === 'HELP' || v === '?') { ajuda.hidden = !ajuda.hidden; }
-    else if (tickers().includes(v)) abrirAtivo(v);
-    else if (COMANDOS[v]) {
-      const [tab, ancora] = COMANDOS[v];
-      abrir(tab);
-      if (ancora) setTimeout(() => { const a = document.getElementById(ancora) || $(`[data-draw="${ancora}"]`); if (a) a.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 60);
-    } else { cmdIn.setCustomValidity('Não reconheci "' + v + '". Digite HELP.'); cmdIn.reportValidity(); setTimeout(() => cmdIn.setCustomValidity(''), 2500); return; }
-    cmdIn.value = '';
-    cmdIn.blur();
+    if (!rodarComando(cmdIn.value)) { cmdIn.setCustomValidity('Não reconheci "' + cmdIn.value.trim().toUpperCase() + '". Digite HELP.'); cmdIn.reportValidity(); setTimeout(() => cmdIn.setCustomValidity(''), 2500); return; }
+    cmdIn.value = ''; preencherLista(); cmdIn.blur();
   });
   document.addEventListener('keydown', (e) => {
     const digitando = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName) || document.activeElement?.isContentEditable;
-    if (e.key === 'Escape') { if (digitando) document.activeElement.blur(); ajuda.hidden = true; return; }
+    if (e.key === 'Escape') { if (digitando) document.activeElement.blur(); ajuda.hidden = true; if (window.hubFechar) window.hubFechar(); return; }
     if (digitando || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === '/') { e.preventDefault(); cmdIn.focus(); return; }
-    if (/^[0-9]$/.test(e.key)) { const i = e.key === '0' ? 9 : Number(e.key) - 1; if (abas[i]) abas[i].click(); return; }
-    if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !$('#ativo').hidden) {
-      const ts = tickers(); const i = ts.indexOf(atual());
-      abrirAtivo(ts[(i + (e.key === 'ArrowRight' ? 1 : -1) + ts.length) % ts.length]);
+    if (/^[1-5]$/.test(e.key)) { abas[Number(e.key) - 1].click(); return; }
+    if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && pagina === 'ativo') {
+      const l = seguidos(); const i = l.indexOf(atual());
+      abrirAtivo(l[(i + (e.key === 'ArrowRight' ? 1 : -1) + l.length) % l.length], subAtual('ativo'));
     }
   });
   // âncoras para os comandos
@@ -132,7 +210,7 @@
   function precos(tk) {
     if (candles[tk]) return candles[tk];
     if (!pedidos[tk]) {
-      pedidos[tk] = fetch('data/precos/' + encodeURIComponent(tk) + '.json?v=' + Date.now())
+      pedidos[tk] = fetch(D.base + 'precos/' + encodeURIComponent(tk) + '.json?v=' + Date.now())
         .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then((x) => { candles[tk] = x; D.refresh(); })
         .catch(() => { candles[tk] = []; D.refresh(); });
@@ -169,9 +247,9 @@
     const tk = atual();
     box.replaceChildren(...grupos.flatMap(([g, lst]) => lst.length ? [el('span', 'g', g), ...lst.map((t) => {
       const b = el('button', null, t); b.type = 'button'; b.title = nomes[t] || t; b.setAttribute('aria-pressed', String(t === tk));
-      b.addEventListener('click', () => D.setParams({tk: t}));
+      b.addEventListener('click', () => abrirAtivo(t, subAtual('ativo')));
       return b;
-    })] : []));
+    })] : []), outros(tk, 'Outra ação do Ibovespa', (t) => abrirAtivo(t, subAtual('ativo'))));
   });
 
   D.draw('t-quote', (box) => {
@@ -245,10 +323,11 @@
     svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(u.c)).attr('y2', y(u.c)).attr('stroke', 'var(--accent)').attr('stroke-dasharray', '2 3');
     svg.append('rect').attr('x', W - m.r + 2).attr('y', y(u.c) - 9).attr('width', m.r - 4).attr('height', 18).attr('fill', 'var(--accent)');
     svg.append('text').attr('x', W - m.r + 6).attr('y', y(u.c)).attr('dy', '0.32em').attr('fill', 'var(--accent-ink)').style('fill', 'var(--accent-ink)').text(n2.format(u.c));
+    if (window.hubGrafico) window.hubGrafico({svg, x, y, rows, tk, W, H, m, hP, box});
     // mira e dica
     const cross = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).attr('stroke', 'var(--color-fg-muted)').attr('stroke-dasharray', '2 2').attr('opacity', 0);
     const tip = el('div', 'cw-tip'); tip.style.display = 'none';
-    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.r - m.l).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.r - m.l).attr('height', H - m.t - m.b).attr('fill', 'transparent').attr('class', 't-hit')
       .on('pointermove', (ev) => {
         const [mx] = d3.pointer(ev);
         const i = Math.max(0, Math.min(rows.length - 1, Math.floor((mx - m.l) / (x.step()))));
@@ -262,6 +341,7 @@
       })
       .on('pointerleave', () => { cross.attr('opacity', 0); tip.style.display = 'none'; });
     box.replaceChildren(svg.node(), tip);
+    if (window.hubCliques) window.hubCliques({svg, x, y, rows, tk, m});
   });
 
   const kv = (pares) => { const dl = el('dl', 't-kv'); pares.forEach(([k, v, cls, sub]) => { dl.append(el('dt', null, k), el('dd', cls || null, v)); if (sub) dl.append(el('dd', 'sub', sub)); }); return dl; };
@@ -439,11 +519,12 @@
     const ts = tickers(); if (!ts.length) return;
     const sel = comparados();
     box.classList.remove('dash-skeleton');
-    box.replaceChildren(...ts.map((t) => {
+    const mudar = (t) => { const a = comparados(); D.setParams({cmp: a.includes(t) ? a.filter((x) => x !== t) : [...a, t].slice(-8)}); };
+    box.replaceChildren(...[...new Set([...seguidos(), ...sel])].map((t) => {
       const b = el('button', null, t); b.type = 'button'; b.setAttribute('aria-pressed', String(sel.includes(t)));
       b.addEventListener('click', () => { const atualSel = comparados(); D.setParams({cmp: atualSel.includes(t) ? atualSel.filter((x) => x !== t) : [...atualSel, t].slice(-8)}); });
       return b;
-    }));
+    }), outros('', 'Somar outra', mudar));
   });
   D.draw('t-comp', (box) => {
     const sel = comparados();
@@ -466,7 +547,7 @@
     const k = D.params().mper === 'var5' ? 'var5' : 'var';
     const sobe = m.filter((x) => x[k] > 0).length;
     const pond = m.reduce((s, x) => s + x.peso * x[k], 0) / (m.reduce((s, x) => s + x.peso, 0) || 1);
-    box.textContent = `Cada bloco é uma ação do Ibovespa, do tamanho do seu peso na carteira teórica da B3, agrupada por setor. ${sobe} de ${m.length} subiram ${k === 'var' ? 'no dia' : 'em 5 pregões'}; média ponderada de ${pct(pond)}. Pregão de ${dataBR(m[0].data)}. Clique numa ação acompanhada para abrir o gráfico dela.`;
+    box.textContent = `Cada bloco é uma ação do Ibovespa, do tamanho do seu peso na carteira teórica da B3, agrupada por setor. ${sobe} de ${m.length} subiram ${k === 'var' ? 'no dia' : 'em 5 pregões'}; média ponderada de ${pct(pond)}. Pregão de ${dataBR(m[0].data)}. Clique em qualquer ação para abrir. Borda laranja: carteira e acompanhadas.`;
   });
   D.draw('t-mapa', (box) => {
     const m = ok('mapa_ibov');
@@ -485,10 +566,10 @@
       svg.append('rect').attr('x', g.x0).attr('y', g.y0).attr('width', g.x1 - g.x0).attr('height', g.y1 - g.y0).attr('fill', 'none').attr('stroke', 'var(--color-border-line)');
       if (g.x1 - g.x0 > 50) svg.append('text').attr('x', g.x0 + 4).attr('y', g.y0 + 11).style('font-size', '10px').style('text-transform', 'uppercase').text(g.data.nome.slice(0, Math.floor((g.x1 - g.x0) / 6.5)));
     });
-    const meus = new Set(tickers());
+    const meus = new Set(seguidos()), abre = new Set(tickers());
     raiz.leaves().forEach((f) => {
       const x = f.data, w = f.x1 - f.x0, h = f.y1 - f.y0;
-      const gg = svg.append('g').attr('transform', `translate(${f.x0},${f.y0})`).style('cursor', meus.has(x.ticker) ? 'pointer' : 'default');
+      const gg = svg.append('g').attr('transform', `translate(${f.x0},${f.y0})`).style('cursor', abre.has(x.ticker) ? 'pointer' : 'default');
       gg.append('rect').attr('width', w).attr('height', h).attr('fill', cor(x[k])).attr('stroke', meus.has(x.ticker) ? 'var(--accent)' : 'none').attr('stroke-width', 1.5);
       gg.append('title').text(`${x.ticker} · ${x.nome}\n${x.setor}\nPeso ${nf(2).format(x.peso * 100)}%\n${brl(x.preco)} · dia ${pct(x.var)} · 5 dias ${pct(x.var5)}`);
       if (w > 34 && h > 22) {
@@ -496,7 +577,7 @@
         gg.append('text').attr('x', w / 2).attr('y', h / 2 - (h > 34 ? fs * 0.35 : 0)).attr('text-anchor', 'middle').attr('dy', '0.35em').style('font-size', fs + 'px').style('font-weight', 600).style('fill', 'var(--color-fg)').text(x.ticker);
         if (h > 34) gg.append('text').attr('x', w / 2).attr('y', h / 2 + fs * 0.75).attr('text-anchor', 'middle').attr('dy', '0.35em').style('font-size', Math.max(8, fs * 0.75) + 'px').style('fill', 'var(--color-fg)').text(pct(x[k], 1));
       }
-      if (meus.has(x.ticker)) gg.on('click', () => abrirAtivo(x.ticker));
+      if (abre.has(x.ticker)) gg.on('click', () => abrirAtivo(x.ticker));
     });
     box.replaceChildren(svg.node());
   });
@@ -589,13 +670,16 @@
 
   // ---------------------------------------------------------------- a cada renderização
   document.addEventListener('hub:render', () => {
-    desenharFita();
+    desenharFita(); mostrarTese();
     if (!lista.children.length || lista.children.length < tickers().length) preencherLista();
   });
 
-  // abrir #ativo/VALE3 direto pelo link
-  const h = decodeURIComponent(location.hash.slice(1));
-  if (/^ativo[:/]/i.test(h)) { const tk = h.split(/[:/]/)[1].toUpperCase(); D.setParams({tk}); abrir('ativo'); }
+  // endereço inicial: #ativo/VALE3/FA, #mercado/NEWS (os nomes antigos continuam valendo)
+  irPeloLink();
+  window.addEventListener('hashchange', irPeloLink);
+
+  window.hub = {$, $$, el, css, nf, n0, n1, n2, pct, brl, big, tone, dataBR, ok, precos, atual, nomes, linhas, kv, abrir, abrirAtivo, seguidos, tickers, mesAno, pctEixo, outros, mm, subAtual, FUNCOES, px, estat, rodarComando,
+    indice: () => indice, visivel: (e) => e.offsetParent !== null};
 
   // app no celular (cache para abrir rápido e sem internet)
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

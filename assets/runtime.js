@@ -3,7 +3,12 @@
  * marcados com data-draw (dash.draw) e guarda os parâmetros no navegador.
  */
 (() => {
-  const DATA_DIR = 'data/';
+  // Máquina do tempo: com uma data escolhida, lê os dados do commit daquele dia.
+  let viagem = null;
+  try { viagem = JSON.parse(sessionStorage.getItem('hub-em') || 'null'); } catch (e) { /* sem armazenamento */ }
+  const DATA_DIR = viagem ? 'https://raw.githubusercontent.com/henrique-holtz-7/hub-investimentos/' + viagem.sha + '/data/' : 'data/';
+  const PAINEL = new URLSearchParams(location.search).has('painel'); // janela dentro de outra: não grava preferências
+  if (PAINEL) document.documentElement.classList.add('painel');
   const datasets = {};   // id -> {status, data, meta}
   const calcs = {};      // id -> {inputs, fn, title, description}
   const draws = {};      // name -> [fn]
@@ -15,7 +20,7 @@
 
   const LS_KEY = 'hub-investimentos:params';
   const readLS = () => { try { return JSON.parse(localStorage.getItem(LS_KEY) || '{}') || {}; } catch (e) { return {}; } };
-  const writeLS = (p) => { try { localStorage.setItem(LS_KEY, JSON.stringify(p)); } catch (e) { /* sem armazenamento */ } };
+  const writeLS = (p) => { if (PAINEL) return; try { localStorage.setItem(LS_KEY, JSON.stringify(p)); } catch (e) { /* sem armazenamento */ } };
   let userParams = readLS();
 
   const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
@@ -104,6 +109,7 @@
   const params = () => ({...defaults, ...userParams});
 
   window.dash = {
+    base: DATA_DIR, viagem, painel: PAINEL,
     get colors() { return palette(); },
     data,
     calc(id, spec) { calcs[id] = {inputs: spec.inputs || [], fn: spec.fn, title: spec.title, description: spec.description}; if (loaded) render(); },
