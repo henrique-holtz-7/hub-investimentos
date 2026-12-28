@@ -32,6 +32,7 @@ hoje = agora.date()
 BASE = "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC"
 SO_FATOS = "--so-fatos" in sys.argv
 log: list[str] = []
+acoes: dict[str, tuple] = {}  # CNPJ -> (data, ações em circulação; a escala varia por empresa)
 
 
 def ler(nome: str, padrao=None):
@@ -100,7 +101,8 @@ def universo() -> list[str]:
 
 def mapa_cnpj(tickers: list[str]) -> dict[str, str]:
     achados: dict[str, str] = dict(ler("balancos/_cnpj", {}) or {})
-    raiz: dict[str, str] = {}
+    # empresas cujo código de negociação não aparece no cadastro da CVM
+    raiz: dict[str, str] = {"BPAC": "30.306.294/0001-45", "MBRF": "03.853.896/0001-40", "CMIN": "08.902.291/0001-15", "CSNA": "33.042.730/0001-04"}
     for ano in (hoje.year - 1, hoje.year):
         z = zip_cvm("fca", ano)
         if not z:
@@ -140,6 +142,14 @@ def carregar(cnpjs: set[str]) -> tuple[pd.DataFrame, dict]:
                 # a primeira entrega é a que mexeu com o preço
                 if k not in recebidos or str(r.get("DT_RECEB")) < recebidos[k][0]:
                     recebidos[k] = (str(r.get("DT_RECEB")), str(r.get("LINK_DOC", "")))
+            cap = csv(z, f"{doc}_cia_aberta_composicao_capital_{ano}.csv", cnpjs)
+            for _, r in cap.iterrows():
+                try:
+                    n = float(r["QT_ACAO_TOTAL_CAP_INTEGR"]) - float(r.get("QT_ACAO_TOTAL_TESOURO") or 0)
+                except (KeyError, TypeError, ValueError):
+                    continue
+                if n > 0 and r["DT_REFER"] >= acoes.get(r["CNPJ_CIA"], ("",))[0]:
+                    acoes[r["CNPJ_CIA"]] = (r["DT_REFER"], n)
             for dem in ("DRE", "BPA", "BPP", "DFC_MI", "DFC_MD"):
                 for tipo in ("con", "ind"):
                     d = csv(z, f"{doc}_cia_aberta_{dem}_{tipo}_{ano}.csv", cnpjs)
@@ -255,8 +265,9 @@ def balancos() -> None:
                 res = {**feitos[c], "ticker": t}
             else:
                 x = d[d["CNPJ_CIA"] == c]
-                con = x[x["tipo"] == "con"]
-                x = con if len(con[con["dem"] == "DRE"]) else x[x["tipo"] == "ind"]
+                # consolidado quando existe naquela data; senão, o individual (há empresas que mudam no caminho)
+                com = set(x.loc[(x["tipo"] == "con") & (x["dem"] == "DRE"), "DT_REFER"])
+                x = x[(x["tipo"] == "con") | ~x["DT_REFER"].isin(com)]
                 if x.empty:
                     log.append(f"{t}: sem demonstrações")
                     continue
@@ -278,6 +289,8 @@ def balancos() -> None:
                 for fim in sorted(qd):
                     rec = recebidos.get((c, fim), (None, ""))
                     l = {"fim": fim, "entregue": rec[0], "link": rec[1], **qd[fim], **qf.get(fim, {}), **bal.get(fim, {})}
+                    if (l.get("da") or 0) < 0:
+                        l["da"] = None
                     l["ebitda"] = l["ebit"] + l["da"] if not fin and l.get("ebit") is not None and l.get("da") is not None else None
                     if l["receita"] is not None or l["lucro"] is not None:
                         tri.append(arred(l))
@@ -302,6 +315,7 @@ def balancos() -> None:
                             ltm[k + "_ant"] = round(sum(vs), 2) if all(v is not None for v in vs) else None
                 for k in ("ativo", "caixa", "divida", "pl"):
                     ltm[k] = tri[-1].get(k) if tri else None
+                ltm["acoes"] = acoes.get(c, (None, None))[1]
                 ltm["fim"] = tri[-1]["fim"] if tri else None
                 ltm["entregue"] = tri[-1]["entregue"] if tri else None
                 res = {"ticker": t, "cnpj": c, "tipo": "financeira" if fin else "empresa", "trimestres": tri, "anos": anos[-5:], "ltm": ltm}

@@ -158,6 +158,24 @@ RAMOS = {"Banks": "Bancos", "Steel": "Siderurgia", "Oil & Gas": "Petróleo e gá
          "Other Industrial Metals": "Mineração", "Mining": "Mineração", "Aluminum": "Mineração", "Chemicals": "Química", "Household": "Consumo", "Travel": "Turismo", "Shopping": "Imóveis"}
 
 
+RAMO_FIXO = {"ITSA": "Bancos", "BPAC": "Bancos", "WEGE": "Bens de capital", "POMO": "Bens de capital", "HAPV": "Saúde", "VBBR": "Distribuição de combustíveis", "UGPA": "Distribuição de combustíveis", "CSAN": "Distribuição de combustíveis",
+             "CURY": "Construção", "DIRR": "Construção", "TEND": "Construção", "MRVE": "Construção", "BRAP": "Mineração", "CMIN": "Mineração", "SPXI": "ETF", "IVVB": "ETF", "SMFT": "Consumo", "AZZA": "Moda", "VIVA": "Moda",
+             "LREN": "Moda", "CEAB": "Moda", "ASAI": "Supermercados", "RADL": "Farmácias e remédios"}
+# quantas ações formam uma unit
+UNIT = {"KLBN11": 5, "TAEE11": 3, "SANB11": 2, "BPAC11": 3, "ENGI11": 5, "IGTI11": 3, "ALUP11": 3, "SAPR11": 5}
+
+
+def valor_mercado(t: str, yahoo: float | None, acoes: float | None, preco: float) -> float | None:
+    """Usa o Yahoo; quando ele erra (comum em units), refaz com as ações informadas à CVM. Em R$ milhões."""
+    if not acoes:
+        return yahoo
+    unidades = [acoes * f * preco / UNIT.get(t, 1) / 1e6 for f in (1, 1000)]
+    if not yahoo:
+        return next((v for v in unidades if 1500 < v < 900_000), None)
+    cvm = min(unidades, key=lambda v: abs(math.log(v / yahoo)))
+    return yahoo if 0.7 < cvm / yahoo < 1.45 else next((v for v in unidades if 1500 < v < 900_000), yahoo)
+
+
 def cadastro() -> dict:
     cad = ler("balancos/_cadastro", {}) or {}
     for t in TODOS:
@@ -200,6 +218,7 @@ def universo() -> None:
         m, b = cad.get(t, {}), ltm.get(t, {})
         # valor de mercado acompanha o preço desde a leitura do cadastro
         mcap = m.get("mcap") * u / m["preco_ref"] if m.get("mcap") and m.get("preco_ref") else m.get("mcap")
+        mcap = valor_mercado(t, mcap, b.get("acoes"), u)
         frac = lambda a, d: num(a / d) if a is not None and d not in (None, 0) else None
         pl = frac(mcap, b.get("lucro")) if mcap and b.get("lucro") else None
         divliq = b["divida"] - (b.get("caixa") or 0) if b.get("divida") is not None else None
@@ -210,14 +229,14 @@ def universo() -> None:
         except Exception:
             dy = None
         linhas.append({
-            "ticker": t, "nome": nomes.get(t) or MAPA.get(t, {}).get("nome") or m.get("nome") or t, "setor": MAPA.get(t, {}).get("setor") or "Outros", "ramo": m.get("ramo") or MAPA.get(t, {}).get("setor") or "Outros",
+            "ticker": t, "nome": nomes.get(t) or MAPA.get(t, {}).get("nome") or m.get("nome") or t, "setor": MAPA.get(t, {}).get("setor") or "Outros", "ramo": RAMO_FIXO.get(t[:4]) or m.get("ramo") or MAPA.get(t, {}).get("setor") or "Outros",
             "peso": MAPA.get(t, {}).get("peso"), "meu": t in CARTEIRA, "data": c.index[-1].date().isoformat(), "preco": round(u, 2),
             "var": ret(1), "r5": ret(5), "r1m": ret(21), "r3m": ret(63), "r12m": ret(252), "ytd": num(u / float(ano.iloc[-1]) - 1) if len(ano) else None,
             "vol": num(float(r.std() * math.sqrt(252))), "giro": num(v21 * u / 1e6, 1), "volrel": num(float(q["Volume"].iloc[-1]) / v21, 2) if v21 else None,
             "mm200": num(u / float(c.iloc[-200:].mean()) - 1) if len(c) >= 200 else None, "topo52": num(u / float(q["High"].iloc[-252:].max()) - 1), "fundo52": num(u / float(q["Low"].iloc[-252:].min()) - 1),
             "mcap": num(mcap, 0), "pl": num(pl, 2) if pl and 0 < pl < 300 else None, "prejuizo": bool(b.get("lucro") is not None and b["lucro"] < 0),
             "pvp": num(frac(mcap, b.get("pl")), 2) if mcap and (b.get("pl") or 0) > 0 else None, "dy": dy if dy is not None and dy < 1 else None,
-            "roe": frac(b.get("lucro"), b.get("pl")) if (b.get("pl") or 0) > 0 else None, "mliq": frac(b.get("lucro"), b.get("receita")), "mebitda": frac(b.get("ebitda"), b.get("receita")),
+            "roe": frac(b.get("lucro"), b.get("pl")) if (b.get("pl") or 0) > 0 else None, "mliq": frac(b.get("lucro"), b.get("receita")), "mebitda": (lambda v: v if v is not None and v < 1 else None)(frac(b.get("ebitda"), b.get("receita"))),
             "dle": num(divliq / b["ebitda"], 2) if divliq is not None and (b.get("ebitda") or 0) > 0 else None,
             "evebitda": num((mcap + divliq) / b["ebitda"], 2) if mcap and divliq is not None and (b.get("ebitda") or 0) > 0 else None,
             "cresc": num(b["receita"] / b["receita_ant"] - 1) if b.get("receita") and (b.get("receita_ant") or 0) > 0 else None,
