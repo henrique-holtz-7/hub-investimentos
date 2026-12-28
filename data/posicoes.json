@@ -19,11 +19,11 @@
   "corretora": "XP",
   "quantidade": 1,
   "preco_medio": 56.6,
-  "preco_atual": 57.99,
+  "preco_atual": 58.09,
   "cotado_em": "2026-12-28T18:00:00-03:00",
   "data_compra": "2026-10-26",
-  "fonte_cotacao": "Fechamento de 28/12 (+1,03%), Yahoo Finance",
-  "variacao_dia": 0.0103
+  "fonte_cotacao": "Fechamento de 28/12 (+1,20%), Yahoo Finance",
+  "variacao_dia": 0.012
  },
  {
   "ativo": "ITUB4",
