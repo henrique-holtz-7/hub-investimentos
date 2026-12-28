@@ -251,6 +251,62 @@ def arred(d: dict) -> dict:
     return {k: (round(v, 2) if isinstance(v, float) else v) for k, v in d.items()}
 
 
+def montar(t: str, c: str, x: pd.DataFrame, recebidos: dict) -> dict | None:
+    """Trimestres, anos e últimos 12 meses de uma empresa, num só tipo de demonstração."""
+    if not len(x[x["dem"] == "DRE"]):
+        return None
+    r301 = x.loc[(x["dem"] == "DRE") & (x["CD_CONTA"] == "3.01"), "ds"]
+    desc = r301.iloc[-1] if len(r301) else ""
+    fin = bool(re.search("intermediacao|seguro|premio", desc))
+    dre, dfc = {}, {}
+    for (ini, fim), g in x[x["dem"] == "DRE"].sort_values("doc").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
+        dre[(ini, fim)] = ler_dre(g[g["doc"] == g["doc"].iloc[0]])
+    for (ini, fim), g in x[x["dem"] == "DFC"].sort_values("doc").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
+        dfc[(ini, fim)] = ler_dfc(g[g["doc"] == g["doc"].iloc[0]])
+    qd = trimestral(dre, ["receita", "bruto", "ebit", "lucro"])
+    qf = trimestral(dfc, ["da", "fco", "capex"])
+    bal = {}
+    for fim, g in x[x["dem"].isin(["BPA", "BPP"])].sort_values("doc").groupby("DT_FIM_EXERC"):
+        g = g[g["doc"] == g["doc"].iloc[0]]
+        bal[fim] = ler_balanco(g[g["dem"] == "BPA"], g[g["dem"] == "BPP"], fin)
+    tri = []
+    for fim in sorted(qd):
+        rec = recebidos.get((c, fim), (None, ""))
+        l = {"fim": fim, "entregue": rec[0], "link": rec[1], **qd[fim], **qf.get(fim, {}), **bal.get(fim, {})}
+        if (l.get("da") or 0) < 0:
+            l["da"] = None
+        l["ebitda"] = l["ebit"] + l["da"] if not fin and l.get("ebit") is not None and l.get("da") is not None else None
+        if l["receita"] is not None or l["lucro"] is not None:
+            tri.append(arred(l))
+    tri = tri[-20:]
+    if not tri:
+        return None
+    anos = []
+    for (ini, fim), v in sorted(dre.items(), key=lambda k: k[0][1]):
+        if (dt.date.fromisoformat(fim) - dt.date.fromisoformat(ini)).days > 350:
+            f = dfc.get((ini, fim), {})
+            l = {"fim": fim, **v, **f, **bal.get(fim, {})}
+            l["ebitda"] = l["ebit"] + l["da"] if not fin and l.get("ebit") is not None and l.get("da") is not None else None
+            anos.append(arred(l))
+    ult = tri[-4:]
+    ltm = {}
+    if len(ult) == 4 and (dt.date.fromisoformat(ult[-1]["fim"]) - dt.date.fromisoformat(ult[0]["fim"])).days < 290:
+        for k in ("receita", "bruto", "ebit", "lucro", "da", "fco", "capex", "ebitda"):
+            vs = [q.get(k) for q in ult]
+            ltm[k] = round(sum(vs), 2) if all(v is not None for v in vs) else None
+        ant = tri[-8:-4]
+        if len(ant) == 4:
+            for k in ("receita", "lucro"):
+                vs = [q.get(k) for q in ant]
+                ltm[k + "_ant"] = round(sum(vs), 2) if all(v is not None for v in vs) else None
+    for k in ("ativo", "caixa", "divida", "pl"):
+        ltm[k] = tri[-1].get(k) if tri else None
+    ltm["acoes"] = acoes.get(c, (None, None))[1]
+    ltm["fim"] = tri[-1]["fim"] if tri else None
+    ltm["entregue"] = tri[-1]["entregue"] if tri else None
+    return {"ticker": t, "cnpj": c, "tipo": "financeira" if fin else "empresa", "trimestres": tri, "anos": anos[-5:], "ltm": ltm}
+
+
 def balancos() -> None:
     ts = universo()
     cnpj = mapa_cnpj(ts)
@@ -265,60 +321,13 @@ def balancos() -> None:
                 res = {**feitos[c], "ticker": t}
             else:
                 x = d[d["CNPJ_CIA"] == c]
-                # consolidado quando existe naquela data; senão, o individual (há empresas que mudam no caminho)
-                com = set(x.loc[(x["tipo"] == "con") & (x["dem"] == "DRE"), "DT_REFER"])
-                x = x[(x["tipo"] == "con") | ~x["DT_REFER"].isin(com)]
-                if x.empty:
+                # nunca mistura consolidado com individual: escolhe o que tem os 4 últimos trimestres completos
+                opcoes = [o for o in (montar(t, c, x[x["tipo"] == k], recebidos) for k in ("con", "ind")) if o]
+                if not opcoes:
                     log.append(f"{t}: sem demonstrações")
                     continue
-                r301 = x.loc[(x["dem"] == "DRE") & (x["CD_CONTA"] == "3.01"), "ds"]
-                desc = r301.iloc[-1] if len(r301) else ""
-                fin = bool(re.search("intermediacao|seguro|premio", desc))
-                dre, dfc = {}, {}
-                for (ini, fim), g in x[x["dem"] == "DRE"].sort_values("doc").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
-                    dre[(ini, fim)] = ler_dre(g[g["doc"] == g["doc"].iloc[0]])
-                for (ini, fim), g in x[x["dem"] == "DFC"].sort_values("doc").groupby(["DT_INI_EXERC", "DT_FIM_EXERC"]):
-                    dfc[(ini, fim)] = ler_dfc(g[g["doc"] == g["doc"].iloc[0]])
-                qd = trimestral(dre, ["receita", "bruto", "ebit", "lucro"])
-                qf = trimestral(dfc, ["da", "fco", "capex"])
-                bal = {}
-                for fim, g in x[x["dem"].isin(["BPA", "BPP"])].sort_values("doc").groupby("DT_FIM_EXERC"):
-                    g = g[g["doc"] == g["doc"].iloc[0]]
-                    bal[fim] = ler_balanco(g[g["dem"] == "BPA"], g[g["dem"] == "BPP"], fin)
-                tri = []
-                for fim in sorted(qd):
-                    rec = recebidos.get((c, fim), (None, ""))
-                    l = {"fim": fim, "entregue": rec[0], "link": rec[1], **qd[fim], **qf.get(fim, {}), **bal.get(fim, {})}
-                    if (l.get("da") or 0) < 0:
-                        l["da"] = None
-                    l["ebitda"] = l["ebit"] + l["da"] if not fin and l.get("ebit") is not None and l.get("da") is not None else None
-                    if l["receita"] is not None or l["lucro"] is not None:
-                        tri.append(arred(l))
-                tri = tri[-20:]
-                anos = []
-                for (ini, fim), v in sorted(dre.items(), key=lambda k: k[0][1]):
-                    if (dt.date.fromisoformat(fim) - dt.date.fromisoformat(ini)).days > 350:
-                        f = dfc.get((ini, fim), {})
-                        l = {"fim": fim, **v, **f, **bal.get(fim, {})}
-                        l["ebitda"] = l["ebit"] + l["da"] if not fin and l.get("ebit") is not None and l.get("da") is not None else None
-                        anos.append(arred(l))
-                ult = tri[-4:]
-                ltm = {}
-                if len(ult) == 4 and (dt.date.fromisoformat(ult[-1]["fim"]) - dt.date.fromisoformat(ult[0]["fim"])).days < 290:
-                    for k in ("receita", "bruto", "ebit", "lucro", "da", "fco", "capex", "ebitda"):
-                        vs = [q.get(k) for q in ult]
-                        ltm[k] = round(sum(vs), 2) if all(v is not None for v in vs) else None
-                    ant = tri[-8:-4]
-                    if len(ant) == 4:
-                        for k in ("receita", "lucro"):
-                            vs = [q.get(k) for q in ant]
-                            ltm[k + "_ant"] = round(sum(vs), 2) if all(v is not None for v in vs) else None
-                for k in ("ativo", "caixa", "divida", "pl"):
-                    ltm[k] = tri[-1].get(k) if tri else None
-                ltm["acoes"] = acoes.get(c, (None, None))[1]
-                ltm["fim"] = tri[-1]["fim"] if tri else None
-                ltm["entregue"] = tri[-1]["entregue"] if tri else None
-                res = {"ticker": t, "cnpj": c, "tipo": "financeira" if fin else "empresa", "trimestres": tri, "anos": anos[-5:], "ltm": ltm}
+                fim = max(o["trimestres"][-1]["fim"] for o in opcoes)
+                res = next((o for o in opcoes if o["ltm"].get("lucro") is not None and o["trimestres"][-1]["fim"] == fim), opcoes[0])
                 feitos[c] = res
             gravar(f"balancos/{t}", res, compacto=True)
             ltms[t] = {**res["ltm"], "tipo": res["tipo"]}

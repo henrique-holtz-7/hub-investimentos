@@ -18,10 +18,11 @@
   const row = (...x) => { const d = el('div', 'p-linha'); d.append(...x); return d; };
   const nota = (t) => el('p', 'p-nota', t);
   const LS = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* sem armazenamento */ } return null; };
+  const ESQ = () => 'cw-left';
   // tabela simples: cols = [[título, fn(linha) -> texto|nó, classeFn]]
   function tabela(cols, rows, opt = {}) {
     const w = el('div', 'cw-table-wrap'), t = el('table', opt.cls || null), h = el('tr'), tb = el('tbody');
-    cols.forEach(([n, , c, k]) => { const th = el('th', null, opt.ordenar && k ? null : n); if (opt.ordenar && k) { const b = el('button', null, n); b.type = 'button'; b.addEventListener('click', () => opt.ordenar(k)); th.append(b); if (opt.ord && opt.ord[0] === k) th.setAttribute('aria-sort', opt.ord[1] > 0 ? 'ascending' : 'descending'); } if (c && c({}) === 'cw-left') th.className = 'cw-left'; h.append(th); });
+    cols.forEach(([n, , c, k]) => { const th = el('th', null, opt.ordenar && k ? null : n); if (opt.ordenar && k) { const b = el('button', null, n); b.type = 'button'; b.addEventListener('click', () => opt.ordenar(k)); th.append(b); if (opt.ord && opt.ord[0] === k) th.setAttribute('aria-sort', opt.ord[1] > 0 ? 'ascending' : 'descending'); } if (c === ESQ) th.className = 'cw-left'; h.append(th); });
     rows.forEach((r) => { const tr = el('tr', opt.linha ? opt.linha(r) : null); cols.forEach(([, f, c]) => { const v = f(r); const td = el('td', c ? c(r) : null); v instanceof Node ? td.append(v) : (td.textContent = v ?? '—'); tr.append(td); }); if (opt.abre && opt.abre(r)) { tr.classList.add('p-sel'); tr.addEventListener('click', () => opt.clique(r)); } tb.append(tr); });
     const th = el('thead'); th.append(h); t.append(th, tb); w.append(t); return w;
   }
@@ -212,7 +213,7 @@
     const extra = [...new Set([...F.map((f) => f[0]), 'pl', 'roe', 'dy', 'r12m'])].slice(0, 8);
     b.replaceChildren(row(...Object.entries(PRONTOS).map(([n, f]) => btn(n, () => muda(f), igual(f)))), ...linhasF, row(btn('+ Condição', () => muda([...F, ['dy', '>', 5]]))),
       el('p', 'p-frase', rows.length + ' de ' + U.filter((r) => r.tipo).length + ' empresas passam.'),
-      rows.length ? tabela([['Ativo', (r) => r.ticker, null, 'ticker'], ['Empresa', (r) => r.nome, () => 'cw-left', 'nome'], ['Ramo', (r) => r.ramo, () => 'cw-left', 'ramo'], ['Preço', (r) => n2.format(r.preco), null, 'preco'], ...extra.map((k) => [CAMPOS[k][0], (r) => CAMPOS[k][1](r[k]), (r) => (/^(var|r|ytd|cresc|mm|topo)/.test(k) && k !== 'roe' ? tone(r[k]) : ''), k])], rows, {cls: 'p-tab', linha: (r) => (r.meu ? 'p-eu' : null), ord, ordenar: (k) => D.setParams({eqs_o: [k, ord[0] === k ? -ord[1] : ['ticker', 'nome', 'ramo', 'pl', 'pvp', 'evebitda', 'dle'].includes(k) ? 1 : -1]}), abre: podeAbrir, clique: (r) => abrirAtivo(r.ticker, 'FA')}) : el('p', 't-empty', 'Nenhuma. Afrouxe uma condição.'),
+      rows.length ? tabela([['Ativo', (r) => r.ticker, null, 'ticker'], ['Empresa', (r) => r.nome, ESQ, 'nome'], ['Ramo', (r) => r.ramo, ESQ, 'ramo'], ['Preço', (r) => n2.format(r.preco), null, 'preco'], ...extra.map((k) => [CAMPOS[k][0], (r) => CAMPOS[k][1](r[k]), (r) => (/^(var|r|ytd|cresc|mm|topo)/.test(k) && k !== 'roe' ? tone(r[k]) : ''), k])], rows, {cls: 'p-tab', linha: (r) => (r.meu ? 'p-eu' : null), ord, ordenar: (k) => D.setParams({eqs_o: [k, ord[0] === k ? -ord[1] : ['ticker', 'nome', 'ramo', 'pl', 'pvp', 'evebitda', 'dle'].includes(k) ? 1 : -1]}), abre: podeAbrir, clique: (r) => abrirAtivo(r.ticker, 'FA')}) : el('p', 't-empty', 'Nenhuma. Afrouxe uma condição.'),
       nota('Passar no filtro é ponto de partida para estudar, não recomendação. Linha destacada: você já tem. Bancos não têm Ebitda nem dívida líquida, então somem quando você filtra por eles.'));
   });
 
