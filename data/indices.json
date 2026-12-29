@@ -5,10 +5,10 @@
   "inicio": "2026-10-26",
   "valor_inicio": 176608.23,
   "referencia": "2026-12-28",
-  "valor_referencia": 166996.88,
+  "valor_referencia": 166997.0,
   "taxa_anual": null,
   "dias_uteis": null,
-  "fonte": "Fechamento de 26/10/2026: 176.608,23 pts; 28/12: 166.996,88 pts (+0,01% no dia), Yahoo Finance"
+  "fonte": "Fechamento de 26/10/2026: 176.608,23 pts; 28/12: 166.997,00 pts (+0,01% no dia), Yahoo Finance"
  },
  {
   "indicador": "S&P 500 (US$)",

@@ -2,7 +2,7 @@
  {
   "grupo": "Brasil",
   "indicador": "Ibovespa",
-  "valor": 166996.88,
+  "valor": 166997.0,
   "formato": "pts",
   "variacao": 0.0001,
   "data": "2026-12-28",
@@ -13,11 +13,11 @@
  {
   "grupo": "Brasil",
   "indicador": "Dólar",
-  "valor": 5.6805,
+  "valor": 5.6798,
   "formato": "brl",
-  "variacao": 0.0063,
-  "data": "2026-12-28",
-  "nota": "Fechamento",
+  "variacao": 0.0058,
+  "data": "2026-12-29",
+  "nota": "Parcial às 08:26",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BRL%3DX"
  },
@@ -27,7 +27,7 @@
   "valor": 0.1375,
   "formato": "pct",
   "variacao": null,
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "nota": "Meta definida pelo Copom",
   "fonte": "Banco Central (SGS 432)",
   "url": "https://www.bcb.gov.br/controleinflacao/taxaselic"
@@ -57,10 +57,10 @@
  {
   "grupo": "Brasil",
   "indicador": "Tesouro IPCA+",
-  "valor": 0.0751,
+  "valor": 0.0748,
   "formato": "pct_real",
   "variacao": null,
-  "data": "2026-12-23",
+  "data": "2026-12-28",
   "nota": "IPCA+ 2032, taxa da manhã",
   "fonte": "Tesouro Transparente",
   "url": "https://www.tesourodireto.com.br/titulos/precos-e-taxas.htm"
@@ -156,10 +156,10 @@
  {
   "grupo": "Commodities",
   "indicador": "Minério de ferro",
-  "valor": 88.81,
+  "valor": 88.7,
   "formato": "usd_t",
-  "variacao": -0.0009,
-  "data": "2026-12-24",
+  "variacao": -0.0012,
+  "data": "2026-12-28",
   "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/TIO%3DF"
@@ -167,33 +167,33 @@
  {
   "grupo": "Commodities",
   "indicador": "Cobre",
-  "valor": 5.477,
+  "valor": 5.492,
   "formato": "usd_lb",
-  "variacao": 0.004,
-  "data": "2026-12-28",
-  "nota": "Fechamento",
+  "variacao": 0.018,
+  "data": "2026-12-29",
+  "nota": "Parcial às 08:26",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/HG%3DF"
  },
  {
   "grupo": "Commodities",
   "indicador": "Petróleo Brent",
-  "valor": 88.07,
+  "valor": 88.48,
   "formato": "num",
-  "variacao": -0.0301,
-  "data": "2026-12-28",
-  "nota": "Fechamento",
+  "variacao": -0.0185,
+  "data": "2026-12-29",
+  "nota": "Parcial às 08:26",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BZ%3DF"
  },
  {
   "grupo": "Commodities",
   "indicador": "Ouro",
-  "valor": 3607.0,
+  "valor": 3606.3,
   "formato": "num",
-  "variacao": -0.0109,
-  "data": "2026-12-28",
-  "nota": "Fechamento",
+  "variacao": 0.0009,
+  "data": "2026-12-29",
+  "nota": "Parcial às 08:26",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GC%3DF"
  }

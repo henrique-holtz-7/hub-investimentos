@@ -148,22 +148,22 @@
   "nome": "Dólar comercial",
   "grupo": "Mercado",
   "simbolo": "BRL=X",
-  "ultimo": "2026-12-28",
-  "n": 515
- },
- {
-  "ativo": "AXIA3",
-  "nome": "Axia Energia",
-  "grupo": "Ibovespa",
-  "simbolo": "AXIA3.SA",
-  "ultimo": "2026-12-28",
-  "n": 496
+  "ultimo": "2026-12-29",
+  "n": 516
  },
  {
   "ativo": "PETR3",
   "nome": "Petrobras",
   "grupo": "Ibovespa",
   "simbolo": "PETR3.SA",
+  "ultimo": "2026-12-28",
+  "n": 496
+ },
+ {
+  "ativo": "AXIA3",
+  "nome": "Axia Energia",
+  "grupo": "Ibovespa",
+  "simbolo": "AXIA3.SA",
   "ultimo": "2026-12-28",
   "n": 496
  },
@@ -400,18 +400,18 @@
   "n": 496
  },
  {
-  "ativo": "FLRY3",
-  "nome": "Fleury",
-  "grupo": "Ibovespa",
-  "simbolo": "FLRY3.SA",
-  "ultimo": "2026-12-28",
-  "n": 496
- },
- {
   "ativo": "SANB11",
   "nome": "Santander Br",
   "grupo": "Ibovespa",
   "simbolo": "SANB11.SA",
+  "ultimo": "2026-12-28",
+  "n": 496
+ },
+ {
+  "ativo": "FLRY3",
+  "nome": "Fleury",
+  "grupo": "Ibovespa",
+  "simbolo": "FLRY3.SA",
   "ultimo": "2026-12-28",
   "n": 496
  },
@@ -504,10 +504,10 @@
   "n": 496
  },
  {
-  "ativo": "AURE3",
-  "nome": "Auren",
+  "ativo": "MGLU3",
+  "nome": "Magaz Luiza",
   "grupo": "Ibovespa",
-  "simbolo": "AURE3.SA",
+  "simbolo": "MGLU3.SA",
   "ultimo": "2026-12-28",
   "n": 496
  },
@@ -520,10 +520,10 @@
   "n": 496
  },
  {
-  "ativo": "MGLU3",
-  "nome": "Magaz Luiza",
+  "ativo": "AURE3",
+  "nome": "Auren",
   "grupo": "Ibovespa",
-  "simbolo": "MGLU3.SA",
+  "simbolo": "AURE3.SA",
   "ultimo": "2026-12-28",
   "n": 496
  },
@@ -544,18 +544,18 @@
   "n": 496
  },
  {
-  "ativo": "DIRR3",
-  "nome": "Direcional",
-  "grupo": "Ibovespa",
-  "simbolo": "DIRR3.SA",
-  "ultimo": "2026-12-28",
-  "n": 496
- },
- {
   "ativo": "BRAV3",
   "nome": "Brava",
   "grupo": "Ibovespa",
   "simbolo": "BRAV3.SA",
+  "ultimo": "2026-12-28",
+  "n": 496
+ },
+ {
+  "ativo": "DIRR3",
+  "nome": "Direcional",
+  "grupo": "Ibovespa",
+  "simbolo": "DIRR3.SA",
   "ultimo": "2026-12-28",
   "n": 496
  },
@@ -576,18 +576,18 @@
   "n": 496
  },
  {
-  "ativo": "POMO4",
-  "nome": "Marcopolo",
-  "grupo": "Ibovespa",
-  "simbolo": "POMO4.SA",
-  "ultimo": "2026-12-28",
-  "n": 496
- },
- {
   "ativo": "CSNA3",
   "nome": "Sid Nacional",
   "grupo": "Ibovespa",
   "simbolo": "CSNA3.SA",
+  "ultimo": "2026-12-28",
+  "n": 496
+ },
+ {
+  "ativo": "POMO4",
+  "nome": "Marcopolo",
+  "grupo": "Ibovespa",
+  "simbolo": "POMO4.SA",
   "ultimo": "2026-12-28",
   "n": 496
  },
@@ -608,18 +608,18 @@
   "n": 496
  },
  {
-  "ativo": "MRVE3",
-  "nome": "Mrv",
-  "grupo": "Ibovespa",
-  "simbolo": "MRVE3.SA",
-  "ultimo": "2026-12-28",
-  "n": 496
- },
- {
   "ativo": "VIVA3",
   "nome": "Vivara S.A.",
   "grupo": "Ibovespa",
   "simbolo": "VIVA3.SA",
+  "ultimo": "2026-12-28",
+  "n": 496
+ },
+ {
+  "ativo": "MRVE3",
+  "nome": "Mrv",
+  "grupo": "Ibovespa",
+  "simbolo": "MRVE3.SA",
   "ultimo": "2026-12-28",
   "n": 496
  },

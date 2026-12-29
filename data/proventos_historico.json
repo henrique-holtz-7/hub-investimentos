@@ -126,6 +126,13 @@
   "pagamento": null
  },
  {
+  "ativo": "BBDC4",
+  "tipo": "Provento",
+  "valor_bruto_acao": 0.365954,
+  "data_com": "2026-12-28",
+  "pagamento": null
+ },
+ {
   "ativo": "EMBJ3",
   "tipo": "Provento",
   "valor_bruto_acao": 0.280965,
