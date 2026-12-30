@@ -4,144 +4,144 @@
   "nome": "Vale",
   "grupo": "Carteira",
   "simbolo": "VALE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "SPXI11",
   "nome": "It Now S&P 500",
   "grupo": "Carteira",
   "simbolo": "SPXI11.SA",
-  "ultimo": "2026-12-29",
-  "n": 496
+  "ultimo": "2026-12-30",
+  "n": 497
  },
  {
   "ativo": "ITUB4",
   "nome": "Itaú Unibanco",
   "grupo": "Carteira",
   "simbolo": "ITUB4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "BBAS3",
   "nome": "Banco do Brasil",
   "grupo": "Carteira",
   "simbolo": "BBAS3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "GGBR4",
   "nome": "Gerdau",
   "grupo": "Carteira",
   "simbolo": "GGBR4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "SUZB3",
   "nome": "Suzano",
   "grupo": "Radar",
   "simbolo": "SUZB3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "EMBJ3",
   "nome": "Embraer",
   "grupo": "Radar",
   "simbolo": "EMBJ3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "WEGE3",
   "nome": "WEG",
   "grupo": "Radar",
   "simbolo": "WEGE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "PETR4",
   "nome": "Petrobras",
   "grupo": "Radar",
   "simbolo": "PETR4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "BBDC4",
   "nome": "Bradesco",
   "grupo": "Radar",
   "simbolo": "BBDC4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "ABEV3",
   "nome": "Ambev",
   "grupo": "Acompanhando",
   "simbolo": "ABEV3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "EQTL3",
   "nome": "Equatorial",
   "grupo": "Acompanhando",
   "simbolo": "EQTL3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "ITSA4",
   "nome": "Itaúsa",
   "grupo": "Acompanhando",
   "simbolo": "ITSA4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "TAEE11",
   "nome": "Taesa",
   "grupo": "Acompanhando",
   "simbolo": "TAEE11.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "IVVB11",
   "nome": "iShares S&P 500 (IVVB11)",
   "grupo": "Acompanhando",
   "simbolo": "IVVB11.SA",
-  "ultimo": "2026-12-29",
-  "n": 495
+  "ultimo": "2026-12-30",
+  "n": 496
  },
  {
   "ativo": "IBOV",
   "nome": "Ibovespa",
   "grupo": "Mercado",
   "simbolo": "^BVSP",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "BOVA11",
   "nome": "BOVA11 (ETF do Ibovespa)",
   "grupo": "Mercado",
   "simbolo": "BOVA11.SA",
-  "ultimo": "2026-12-29",
-  "n": 496
+  "ultimo": "2026-12-30",
+  "n": 497
  },
  {
   "ativo": "SPX",
   "nome": "S&P 500",
   "grupo": "Mercado",
   "simbolo": "^GSPC",
-  "ultimo": "2026-12-29",
-  "n": 501
+  "ultimo": "2026-12-30",
+  "n": 502
  },
  {
   "ativo": "USDBRL",
@@ -156,503 +156,503 @@
   "nome": "Petrobras",
   "grupo": "Ibovespa",
   "simbolo": "PETR3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "AXIA3",
   "nome": "Axia Energia",
   "grupo": "Ibovespa",
   "simbolo": "AXIA3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "SBSP3",
   "nome": "Sabesp",
   "grupo": "Ibovespa",
   "simbolo": "SBSP3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "B3SA3",
   "nome": "B3",
   "grupo": "Ibovespa",
   "simbolo": "B3SA3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "BPAC11",
   "nome": "Btgp Banco",
   "grupo": "Ibovespa",
   "simbolo": "BPAC11.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "ENEV3",
   "nome": "Eneva",
   "grupo": "Ibovespa",
   "simbolo": "ENEV3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "PRIO3",
   "nome": "Prio",
   "grupo": "Ibovespa",
   "simbolo": "PRIO3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CPLE3",
   "nome": "Copel",
   "grupo": "Ibovespa",
   "simbolo": "CPLE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "VBBR3",
   "nome": "Vibra",
   "grupo": "Ibovespa",
   "simbolo": "VBBR3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "RDOR3",
   "nome": "Rede D Or",
   "grupo": "Ibovespa",
   "simbolo": "RDOR3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "UGPA3",
   "nome": "Ultrapar",
   "grupo": "Ibovespa",
   "simbolo": "UGPA3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "RENT3",
   "nome": "Localiza",
   "grupo": "Ibovespa",
   "simbolo": "RENT3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "VIVT3",
   "nome": "Telef Brasil",
   "grupo": "Ibovespa",
   "simbolo": "VIVT3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "BBSE3",
   "nome": "Bbseguridade",
   "grupo": "Ibovespa",
   "simbolo": "BBSE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "RAIL3",
   "nome": "Rumo S.A.",
   "grupo": "Ibovespa",
   "simbolo": "RAIL3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CSMG3",
   "nome": "Copasa",
   "grupo": "Ibovespa",
   "simbolo": "CSMG3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "RADL3",
   "nome": "Raiadrogasil",
   "grupo": "Ibovespa",
   "simbolo": "RADL3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CMIG4",
   "nome": "Cemig",
   "grupo": "Ibovespa",
   "simbolo": "CMIG4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "BBDC3",
   "nome": "Bradesco",
   "grupo": "Ibovespa",
   "simbolo": "BBDC3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "ENGI11",
   "nome": "Energisa",
   "grupo": "Ibovespa",
   "simbolo": "ENGI11.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "TIMS3",
   "nome": "Tim",
   "grupo": "Ibovespa",
   "simbolo": "TIMS3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "TOTS3",
   "nome": "Totvs",
   "grupo": "Ibovespa",
   "simbolo": "TOTS3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "MOTV3",
   "nome": "Motiva Sa",
   "grupo": "Ibovespa",
   "simbolo": "MOTV3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "ASAI3",
   "nome": "Assai",
   "grupo": "Ibovespa",
   "simbolo": "ASAI3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "MBRF3",
   "nome": "Marfrig",
   "grupo": "Ibovespa",
   "simbolo": "MBRF3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "ALOS3",
   "nome": "Allos",
   "grupo": "Ibovespa",
   "simbolo": "ALOS3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "ISAE4",
   "nome": "Isa Energia",
   "grupo": "Ibovespa",
   "simbolo": "ISAE4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "SMFT3",
   "nome": "Smart Fit",
   "grupo": "Ibovespa",
   "simbolo": "SMFT3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "EGIE3",
   "nome": "Engie Brasil",
   "grupo": "Ibovespa",
   "simbolo": "EGIE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CXSE3",
   "nome": "Caixa Seguri",
   "grupo": "Ibovespa",
   "simbolo": "CXSE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "KLBN11",
   "nome": "Klabin S/A",
   "grupo": "Ibovespa",
   "simbolo": "KLBN11.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "SANB11",
   "nome": "Santander Br",
   "grupo": "Ibovespa",
   "simbolo": "SANB11.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "FLRY3",
   "nome": "Fleury",
   "grupo": "Ibovespa",
   "simbolo": "FLRY3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "GOAU4",
   "nome": "Gerdau Met",
   "grupo": "Ibovespa",
   "simbolo": "GOAU4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "MULT3",
   "nome": "Multiplan",
   "grupo": "Ibovespa",
   "simbolo": "MULT3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "LREN3",
   "nome": "Lojas Renner",
   "grupo": "Ibovespa",
   "simbolo": "LREN3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CPFE3",
   "nome": "Cpfl Energia",
   "grupo": "Ibovespa",
   "simbolo": "CPFE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CMIN3",
   "nome": "Csnmineracao",
   "grupo": "Ibovespa",
   "simbolo": "CMIN3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CSAN3",
   "nome": "Cosan",
   "grupo": "Ibovespa",
   "simbolo": "CSAN3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "PSSA3",
   "nome": "Porto Seguro",
   "grupo": "Ibovespa",
   "simbolo": "PSSA3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "HYPE3",
   "nome": "Hypera",
   "grupo": "Ibovespa",
   "simbolo": "HYPE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CYRE3",
   "nome": "Cyrela Realt",
   "grupo": "Ibovespa",
   "simbolo": "CYRE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "IGTI11",
   "nome": "Iguatemi S.A",
   "grupo": "Ibovespa",
   "simbolo": "IGTI11.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CURY3",
   "nome": "Cury S/A",
   "grupo": "Ibovespa",
   "simbolo": "CURY3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "AURE3",
   "nome": "Auren",
   "grupo": "Ibovespa",
   "simbolo": "AURE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "BRAP4",
   "nome": "Bradespar",
   "grupo": "Ibovespa",
   "simbolo": "BRAP4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "COGN3",
   "nome": "Cogna On",
   "grupo": "Ibovespa",
   "simbolo": "COGN3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "NATU3",
   "nome": "Natura",
   "grupo": "Ibovespa",
   "simbolo": "NATU3.SA",
-  "ultimo": "2026-12-29",
-  "n": 377
+  "ultimo": "2026-12-30",
+  "n": 378
  },
  {
   "ativo": "MGLU3",
   "nome": "Magaz Luiza",
   "grupo": "Ibovespa",
   "simbolo": "MGLU3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "BRAV3",
   "nome": "Brava",
   "grupo": "Ibovespa",
   "simbolo": "BRAV3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "DIRR3",
   "nome": "Direcional",
   "grupo": "Ibovespa",
   "simbolo": "DIRR3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "YDUQ3",
   "nome": "Yduqs Part",
   "grupo": "Ibovespa",
   "simbolo": "YDUQ3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "USIM5",
   "nome": "Usiminas",
   "grupo": "Ibovespa",
   "simbolo": "USIM5.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CSNA3",
   "nome": "Sid Nacional",
   "grupo": "Ibovespa",
   "simbolo": "CSNA3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "POMO4",
   "nome": "Marcopolo",
   "grupo": "Ibovespa",
   "simbolo": "POMO4.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "TEND3",
   "nome": "Tenda",
   "grupo": "Ibovespa",
   "simbolo": "TEND3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "AZZA3",
   "nome": "Azzas 2154",
   "grupo": "Ibovespa",
   "simbolo": "AZZA3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "VIVA3",
   "nome": "Vivara S.A.",
   "grupo": "Ibovespa",
   "simbolo": "VIVA3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "MRVE3",
   "nome": "Mrv",
   "grupo": "Ibovespa",
   "simbolo": "MRVE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "BEEF3",
   "nome": "Minerva",
   "grupo": "Ibovespa",
   "simbolo": "BEEF3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "VAMO3",
   "nome": "Vamos",
   "grupo": "Ibovespa",
   "simbolo": "VAMO3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "HAPV3",
   "nome": "Hapvida",
   "grupo": "Ibovespa",
   "simbolo": "HAPV3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  },
  {
   "ativo": "CEAB3",
   "nome": "Cea Modas",
   "grupo": "Ibovespa",
   "simbolo": "CEAB3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
+  "ultimo": "2026-12-30",
+  "n": 498
  }
 ]
