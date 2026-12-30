@@ -2,10 +2,10 @@
  {
   "grupo": "Brasil",
   "indicador": "Ibovespa",
-  "valor": 168225.0,
+  "valor": 168104.05,
   "formato": "pts",
-  "variacao": 0.0074,
-  "data": "2026-12-29",
+  "variacao": -0.0007,
+  "data": "2026-12-30",
   "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/%5EBVSP"
@@ -13,11 +13,11 @@
  {
   "grupo": "Brasil",
   "indicador": "Dólar",
-  "valor": 5.6537,
+  "valor": 5.7054,
   "formato": "brl",
-  "variacao": -0.0041,
+  "variacao": 0.005,
   "data": "2026-12-30",
-  "nota": "Parcial às 08:19",
+  "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BRL%3DX"
  },
@@ -123,10 +123,10 @@
  {
   "grupo": "Global",
   "indicador": "S&P 500",
-  "valor": 7393.4,
+  "valor": 7331.44,
   "formato": "pts",
-  "variacao": -0.0034,
-  "data": "2026-12-29",
+  "variacao": -0.0084,
+  "data": "2026-12-30",
   "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/%5EGSPC"
@@ -134,10 +134,10 @@
  {
   "grupo": "Global",
   "indicador": "Treasury 10 anos",
-  "valor": 0.05064,
+  "valor": 0.05056,
   "formato": "pct",
   "variacao": null,
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/%5ETNX"
@@ -145,11 +145,11 @@
  {
   "grupo": "Global",
   "indicador": "VIX",
-  "valor": 15.71,
+  "valor": 16.82,
   "formato": "num",
-  "variacao": 0.0103,
+  "variacao": 0.0817,
   "data": "2026-12-30",
-  "nota": "Parcial às 08:19",
+  "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/%5EVIX"
  },
@@ -167,33 +167,33 @@
  {
   "grupo": "Commodities",
   "indicador": "Cobre",
-  "valor": 5.504,
+  "valor": 5.51,
   "formato": "usd_lb",
-  "variacao": 0.0234,
+  "variacao": 0.0245,
   "data": "2026-12-30",
-  "nota": "Parcial às 08:19",
+  "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/HG%3DF"
  },
  {
   "grupo": "Commodities",
   "indicador": "Petróleo Brent",
-  "valor": 85.27,
+  "valor": 85.44,
   "formato": "num",
-  "variacao": -0.0459,
+  "variacao": -0.044,
   "data": "2026-12-30",
-  "nota": "Parcial às 08:19",
+  "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/BZ%3DF"
  },
  {
   "grupo": "Commodities",
   "indicador": "Ouro",
-  "valor": 3554.6,
+  "valor": 3537.0,
   "formato": "num",
-  "variacao": -0.0027,
+  "variacao": -0.0076,
   "data": "2026-12-30",
-  "nota": "Parcial às 08:19",
+  "nota": "Fechamento",
   "fonte": "Yahoo Finance",
   "url": "https://finance.yahoo.com/quote/GC%3DF"
  }

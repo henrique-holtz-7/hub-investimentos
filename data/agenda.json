@@ -240,6 +240,13 @@
   "auto": true
  },
  {
+  "data": "2027-01-27",
+  "evento": "IPCA-15 (IBGE, 9h)",
+  "por_que": "Prévia da inflação oficial.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
   "data": "2027-01-29",
   "evento": "Desemprego (Pnad) (IBGE, 9h)",
   "por_que": "Mercado de trabalho: pressiona a inflação de serviços.",
@@ -258,6 +265,13 @@
   "evento": "Balanço de VALE3 (data estimada)",
   "por_que": "Resultado do trimestre. Data do Yahoo Finance: confira no site de RI.",
   "categoria": "Meus ativos",
+  "auto": true
+ },
+ {
+  "data": "2027-02-12",
+  "evento": "IPCA (IBGE, 9h)",
+  "por_que": "Inflação oficial: guia a Selic e corrige o Tesouro IPCA+.",
+  "categoria": "Macro Brasil",
   "auto": true
  },
  {
@@ -282,9 +296,51 @@
   "auto": true
  },
  {
+  "data": "2027-02-26",
+  "evento": "IPCA-15 (IBGE, 9h)",
+  "por_que": "Prévia da inflação oficial.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
   "data": "2027-03-02",
   "evento": "PIB (IBGE, 9h)",
   "por_que": "Ritmo da economia.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-03-05",
+  "evento": "Produção industrial (IBGE, 9h)",
+  "por_que": "Atividade da indústria.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-03-09",
+  "evento": "Desemprego (Pnad) (IBGE, 9h)",
+  "por_que": "Mercado de trabalho: pressiona a inflação de serviços.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-03-10",
+  "evento": "Volume de serviços (IBGE, 9h)",
+  "por_que": "Maior setor da economia.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-03-11",
+  "evento": "Vendas no varejo (IBGE, 9h)",
+  "por_que": "Consumo das famílias.",
+  "categoria": "Macro Brasil",
+  "auto": true
+ },
+ {
+  "data": "2027-03-12",
+  "evento": "IPCA (IBGE, 9h)",
+  "por_que": "Inflação oficial: guia a Selic e corrige o Tesouro IPCA+.",
   "categoria": "Macro Brasil",
   "auto": true
  }
