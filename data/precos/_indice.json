@@ -148,8 +148,8 @@
   "nome": "Dólar comercial",
   "grupo": "Mercado",
   "simbolo": "BRL=X",
-  "ultimo": "2026-12-29",
-  "n": 516
+  "ultimo": "2026-12-30",
+  "n": 517
  },
  {
   "ativo": "PETR3",
@@ -200,18 +200,18 @@
   "n": 497
  },
  {
-  "ativo": "CPLE3",
-  "nome": "Copel",
-  "grupo": "Ibovespa",
-  "simbolo": "CPLE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
- },
- {
   "ativo": "PRIO3",
   "nome": "Prio",
   "grupo": "Ibovespa",
   "simbolo": "PRIO3.SA",
+  "ultimo": "2026-12-29",
+  "n": 497
+ },
+ {
+  "ativo": "CPLE3",
+  "nome": "Copel",
+  "grupo": "Ibovespa",
+  "simbolo": "CPLE3.SA",
   "ultimo": "2026-12-29",
   "n": 497
  },
@@ -368,18 +368,18 @@
   "n": 497
  },
  {
-  "ativo": "EGIE3",
-  "nome": "Engie Brasil",
-  "grupo": "Ibovespa",
-  "simbolo": "EGIE3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
- },
- {
   "ativo": "SMFT3",
   "nome": "Smart Fit",
   "grupo": "Ibovespa",
   "simbolo": "SMFT3.SA",
+  "ultimo": "2026-12-29",
+  "n": 497
+ },
+ {
+  "ativo": "EGIE3",
+  "nome": "Engie Brasil",
+  "grupo": "Ibovespa",
+  "simbolo": "EGIE3.SA",
   "ultimo": "2026-12-29",
   "n": 497
  },
@@ -456,18 +456,18 @@
   "n": 497
  },
  {
-  "ativo": "PSSA3",
-  "nome": "Porto Seguro",
-  "grupo": "Ibovespa",
-  "simbolo": "PSSA3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
- },
- {
   "ativo": "CSAN3",
   "nome": "Cosan",
   "grupo": "Ibovespa",
   "simbolo": "CSAN3.SA",
+  "ultimo": "2026-12-29",
+  "n": 497
+ },
+ {
+  "ativo": "PSSA3",
+  "nome": "Porto Seguro",
+  "grupo": "Ibovespa",
+  "simbolo": "PSSA3.SA",
   "ultimo": "2026-12-29",
   "n": 497
  },
@@ -504,10 +504,10 @@
   "n": 497
  },
  {
-  "ativo": "MGLU3",
-  "nome": "Magaz Luiza",
+  "ativo": "AURE3",
+  "nome": "Auren",
   "grupo": "Ibovespa",
-  "simbolo": "MGLU3.SA",
+  "simbolo": "AURE3.SA",
   "ultimo": "2026-12-29",
   "n": 497
  },
@@ -520,10 +520,10 @@
   "n": 497
  },
  {
-  "ativo": "AURE3",
-  "nome": "Auren",
+  "ativo": "COGN3",
+  "nome": "Cogna On",
   "grupo": "Ibovespa",
-  "simbolo": "AURE3.SA",
+  "simbolo": "COGN3.SA",
   "ultimo": "2026-12-29",
   "n": 497
  },
@@ -536,10 +536,10 @@
   "n": 377
  },
  {
-  "ativo": "COGN3",
-  "nome": "Cogna On",
+  "ativo": "MGLU3",
+  "nome": "Magaz Luiza",
   "grupo": "Ibovespa",
-  "simbolo": "COGN3.SA",
+  "simbolo": "MGLU3.SA",
   "ultimo": "2026-12-29",
   "n": 497
  },
@@ -640,18 +640,18 @@
   "n": 497
  },
  {
-  "ativo": "CEAB3",
-  "nome": "Cea Modas",
-  "grupo": "Ibovespa",
-  "simbolo": "CEAB3.SA",
-  "ultimo": "2026-12-29",
-  "n": 497
- },
- {
   "ativo": "HAPV3",
   "nome": "Hapvida",
   "grupo": "Ibovespa",
   "simbolo": "HAPV3.SA",
+  "ultimo": "2026-12-29",
+  "n": 497
+ },
+ {
+  "ativo": "CEAB3",
+  "nome": "Cea Modas",
+  "grupo": "Ibovespa",
+  "simbolo": "CEAB3.SA",
   "ultimo": "2026-12-29",
   "n": 497
  }

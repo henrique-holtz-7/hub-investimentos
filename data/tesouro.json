@@ -3,316 +3,316 @@
   "tipo": "Tesouro Educa+",
   "vencimento": "2030-12-15",
   "anos": 3.96,
-  "taxa_compra": 0.0675,
-  "taxa_venda": 0.0687,
-  "pu_compra": 3385.59,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0679,
+  "taxa_venda": 0.0691,
+  "pu_compra": 3384.84,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2031-12-15",
   "anos": 4.96,
-  "taxa_compra": 0.069,
-  "taxa_venda": 0.0702,
-  "pu_compra": 4089.92,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0695,
+  "taxa_venda": 0.0707,
+  "pu_compra": 4087.47,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2032-12-15",
-  "anos": 5.97,
-  "taxa_compra": 0.0711,
-  "taxa_venda": 0.0723,
-  "pu_compra": 3802.39,
-  "data": "2026-12-28"
+  "anos": 5.96,
+  "taxa_compra": 0.0716,
+  "taxa_venda": 0.0728,
+  "pu_compra": 3798.39,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2033-12-15",
-  "anos": 6.97,
-  "taxa_compra": 0.0722,
-  "taxa_venda": 0.0734,
-  "pu_compra": 3535.69,
-  "data": "2026-12-28"
+  "anos": 6.96,
+  "taxa_compra": 0.0728,
+  "taxa_venda": 0.074,
+  "pu_compra": 3528.94,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2034-12-15",
   "anos": 7.96,
-  "taxa_compra": 0.0729,
-  "taxa_venda": 0.0741,
-  "pu_compra": 3286.96,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0735,
+  "taxa_venda": 0.0747,
+  "pu_compra": 3278.87,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2035-12-15",
   "anos": 8.96,
-  "taxa_compra": 0.0734,
-  "taxa_venda": 0.0746,
-  "pu_compra": 3055.52,
-  "data": "2026-12-28"
+  "taxa_compra": 0.074,
+  "taxa_venda": 0.0752,
+  "pu_compra": 3046.31,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2036-12-15",
-  "anos": 9.97,
-  "taxa_compra": 0.0737,
-  "taxa_venda": 0.0749,
-  "pu_compra": 2841.81,
-  "data": "2026-12-28"
+  "anos": 9.96,
+  "taxa_compra": 0.0743,
+  "taxa_venda": 0.0755,
+  "pu_compra": 2831.68,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2037-12-15",
-  "anos": 10.97,
-  "taxa_compra": 0.0738,
-  "taxa_venda": 0.075,
-  "pu_compra": 2645.86,
-  "data": "2026-12-28"
+  "anos": 10.96,
+  "taxa_compra": 0.0744,
+  "taxa_venda": 0.0756,
+  "pu_compra": 2634.97,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2038-12-15",
   "anos": 11.96,
-  "taxa_compra": 0.0737,
-  "taxa_venda": 0.0749,
-  "pu_compra": 2467.66,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0743,
+  "taxa_venda": 0.0755,
+  "pu_compra": 2456.14,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2039-12-15",
   "anos": 12.96,
-  "taxa_compra": 0.0735,
-  "taxa_venda": 0.0747,
-  "pu_compra": 2304.05,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0742,
+  "taxa_venda": 0.0754,
+  "pu_compra": 2289.83,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2040-12-15",
-  "anos": 13.97,
-  "taxa_compra": 0.0733,
-  "taxa_venda": 0.0745,
-  "pu_compra": 2151.6,
-  "data": "2026-12-28"
+  "anos": 13.96,
+  "taxa_compra": 0.0741,
+  "taxa_venda": 0.0753,
+  "pu_compra": 2134.69,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2041-12-15",
-  "anos": 14.97,
-  "taxa_compra": 0.073,
-  "taxa_venda": 0.0742,
-  "pu_compra": 2012.22,
-  "data": "2026-12-28"
+  "anos": 14.96,
+  "taxa_compra": 0.0739,
+  "taxa_venda": 0.0751,
+  "pu_compra": 1992.62,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2042-12-15",
   "anos": 15.96,
-  "taxa_compra": 0.0728,
-  "taxa_venda": 0.074,
-  "pu_compra": 1880.6,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0736,
+  "taxa_venda": 0.0748,
+  "pu_compra": 1863.03,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2043-12-15",
   "anos": 16.96,
-  "taxa_compra": 0.0725,
-  "taxa_venda": 0.0737,
-  "pu_compra": 1760.43,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0734,
+  "taxa_venda": 0.0746,
+  "pu_compra": 1740.37,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2044-12-15",
-  "anos": 17.97,
-  "taxa_compra": 0.0724,
-  "taxa_venda": 0.0736,
-  "pu_compra": 1644.3,
-  "data": "2026-12-28"
+  "anos": 17.96,
+  "taxa_compra": 0.0732,
+  "taxa_venda": 0.0744,
+  "pu_compra": 1626.51,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2045-12-15",
-  "anos": 18.97,
-  "taxa_compra": 0.0723,
-  "taxa_venda": 0.0735,
-  "pu_compra": 1536.23,
-  "data": "2026-12-28"
+  "anos": 18.96,
+  "taxa_compra": 0.073,
+  "taxa_venda": 0.0742,
+  "pu_compra": 1520.78,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2046-12-15",
   "anos": 19.96,
-  "taxa_compra": 0.0722,
-  "taxa_venda": 0.0734,
-  "pu_compra": 1435.62,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0728,
+  "taxa_venda": 0.074,
+  "pu_compra": 1422.55,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2047-12-15",
   "anos": 20.96,
-  "taxa_compra": 0.0722,
-  "taxa_venda": 0.0734,
-  "pu_compra": 1339.68,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0727,
+  "taxa_venda": 0.0739,
+  "pu_compra": 1329.01,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Educa+",
   "vencimento": "2048-12-15",
-  "anos": 21.97,
-  "taxa_compra": 0.0721,
-  "taxa_venda": 0.0733,
-  "pu_compra": 1252.4,
-  "data": "2026-12-28"
+  "anos": 21.96,
+  "taxa_compra": 0.0726,
+  "taxa_venda": 0.0738,
+  "pu_compra": 1241.84,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IGPM+ com Juros Semestrais",
   "vencimento": "2031-01-01",
   "anos": 4.01,
-  "taxa_compra": 0.0759,
-  "taxa_venda": 0.0771,
-  "pu_compra": 8272.99,
-  "data": "2026-12-28"
+  "taxa_compra": 0.076,
+  "taxa_venda": 0.0772,
+  "pu_compra": 8277.81,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+",
   "vencimento": "2029-05-15",
   "anos": 2.38,
-  "taxa_compra": 0.0689,
-  "taxa_venda": 0.0701,
-  "pu_compra": 4108.32,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0694,
+  "taxa_venda": 0.0706,
+  "pu_compra": 4105.85,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+",
   "vencimento": "2032-08-15",
   "anos": 5.63,
-  "taxa_compra": 0.0736,
-  "taxa_venda": 0.0748,
-  "pu_compra": 3228.98,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0742,
+  "taxa_venda": 0.0754,
+  "pu_compra": 3220.55,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+",
   "vencimento": "2035-05-15",
   "anos": 8.38,
-  "taxa_compra": 0.0738,
-  "taxa_venda": 0.075,
-  "pu_compra": 2657.24,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0744,
+  "taxa_venda": 0.0756,
+  "pu_compra": 2646.29,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+",
   "vencimento": "2040-08-15",
   "anos": 13.63,
-  "taxa_compra": 0.0726,
-  "taxa_venda": 0.0738,
-  "pu_compra": 1858.47,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0736,
+  "taxa_venda": 0.0748,
+  "pu_compra": 1836.09,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+",
   "vencimento": "2045-05-15",
   "anos": 18.38,
-  "taxa_compra": 0.0721,
-  "taxa_venda": 0.0733,
-  "pu_compra": 1347.36,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0727,
+  "taxa_venda": 0.0739,
+  "pu_compra": 1334.34,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+",
   "vencimento": "2050-08-15",
   "anos": 23.63,
-  "taxa_compra": 0.0721,
-  "taxa_venda": 0.0733,
-  "pu_compra": 936.93,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0725,
+  "taxa_venda": 0.0737,
+  "pu_compra": 929.23,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+ com Juros Semestrais",
   "vencimento": "2030-08-15",
   "anos": 3.63,
-  "taxa_compra": 0.0705,
-  "taxa_venda": 0.0717,
-  "pu_compra": 4764.57,
-  "data": "2026-12-28"
+  "taxa_compra": 0.071,
+  "taxa_venda": 0.0722,
+  "pu_compra": 4759.82,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+ com Juros Semestrais",
   "vencimento": "2032-08-15",
   "anos": 5.63,
-  "taxa_compra": 0.073,
-  "taxa_venda": 0.0742,
-  "pu_compra": 4642.94,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0736,
+  "taxa_venda": 0.0748,
+  "pu_compra": 4633.11,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+ com Juros Semestrais",
   "vencimento": "2035-05-15",
   "anos": 8.38,
-  "taxa_compra": 0.0733,
-  "taxa_venda": 0.0745,
-  "pu_compra": 4469.42,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0739,
+  "taxa_venda": 0.0751,
+  "pu_compra": 4455.38,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+ com Juros Semestrais",
   "vencimento": "2037-05-15",
   "anos": 10.38,
-  "taxa_compra": 0.0734,
-  "taxa_venda": 0.0746,
-  "pu_compra": 4405.32,
-  "data": "2026-12-28"
+  "taxa_compra": 0.074,
+  "taxa_venda": 0.0752,
+  "pu_compra": 4388.79,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+ com Juros Semestrais",
   "vencimento": "2040-08-15",
   "anos": 13.63,
-  "taxa_compra": 0.0726,
-  "taxa_venda": 0.0738,
-  "pu_compra": 4420.35,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0735,
+  "taxa_venda": 0.0747,
+  "pu_compra": 4389.33,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+ com Juros Semestrais",
   "vencimento": "2045-05-15",
   "anos": 18.38,
-  "taxa_compra": 0.0723,
-  "taxa_venda": 0.0735,
-  "pu_compra": 4277.13,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0729,
+  "taxa_venda": 0.0741,
+  "pu_compra": 4253.53,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+ com Juros Semestrais",
   "vencimento": "2050-08-15",
   "anos": 23.63,
-  "taxa_compra": 0.0723,
-  "taxa_venda": 0.0735,
-  "pu_compra": 4280.74,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0728,
+  "taxa_venda": 0.074,
+  "pu_compra": 4259.31,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+ com Juros Semestrais",
   "vencimento": "2055-05-15",
   "anos": 28.38,
-  "taxa_compra": 0.072,
-  "taxa_venda": 0.0732,
-  "pu_compra": 4183.1,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0724,
+  "taxa_venda": 0.0736,
+  "pu_compra": 4165.2,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro IPCA+ com Juros Semestrais",
   "vencimento": "2060-08-15",
   "anos": 33.63,
-  "taxa_compra": 0.0722,
-  "taxa_venda": 0.0734,
-  "pu_compra": 4209.83,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0726,
+  "taxa_venda": 0.0738,
+  "pu_compra": 4191.31,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado",
@@ -320,170 +320,170 @@
   "anos": 0.01,
   "taxa_compra": 0.1348,
   "taxa_venda": 0.136,
-  "pu_compra": 998.49,
-  "data": "2026-12-28"
+  "pu_compra": 998.99,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado",
   "vencimento": "2028-01-01",
   "anos": 1.01,
-  "taxa_compra": 0.1348,
-  "taxa_venda": 0.136,
-  "pu_compra": 880.32,
-  "data": "2026-12-28"
+  "taxa_compra": 0.135,
+  "taxa_venda": 0.1362,
+  "pu_compra": 880.61,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado",
   "vencimento": "2029-01-01",
   "anos": 2.01,
-  "taxa_compra": 0.1343,
-  "taxa_venda": 0.1355,
-  "pu_compra": 777.99,
-  "data": "2026-12-28"
+  "taxa_compra": 0.1349,
+  "taxa_venda": 0.1361,
+  "pu_compra": 777.56,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado",
   "vencimento": "2031-01-01",
   "anos": 4.01,
-  "taxa_compra": 0.1372,
-  "taxa_venda": 0.1384,
-  "pu_compra": 599.46,
-  "data": "2026-12-28"
+  "taxa_compra": 0.138,
+  "taxa_venda": 0.1392,
+  "pu_compra": 598.09,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado",
   "vencimento": "2032-01-01",
   "anos": 5.01,
-  "taxa_compra": 0.1385,
-  "taxa_venda": 0.1397,
-  "pu_compra": 524.14,
-  "data": "2026-12-28"
+  "taxa_compra": 0.1392,
+  "taxa_venda": 0.1404,
+  "pu_compra": 522.81,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado com Juros Semestrais",
   "vencimento": "2027-01-01",
   "anos": 0.01,
-  "taxa_compra": 0.1367,
-  "taxa_venda": 0.1379,
-  "pu_compra": 1047.21,
-  "data": "2026-12-28"
+  "taxa_compra": 0.1369,
+  "taxa_venda": 0.1381,
+  "pu_compra": 1047.74,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado com Juros Semestrais",
   "vencimento": "2029-01-01",
   "anos": 2.01,
-  "taxa_compra": 0.1332,
-  "taxa_venda": 0.1344,
-  "pu_compra": 995.62,
-  "data": "2026-12-28"
+  "taxa_compra": 0.1338,
+  "taxa_venda": 0.135,
+  "pu_compra": 995.19,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado com Juros Semestrais",
   "vencimento": "2031-01-01",
   "anos": 4.01,
-  "taxa_compra": 0.1367,
-  "taxa_venda": 0.1379,
-  "pu_compra": 945.43,
-  "data": "2026-12-28"
+  "taxa_compra": 0.1375,
+  "taxa_venda": 0.1387,
+  "pu_compra": 943.8,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado com Juros Semestrais",
   "vencimento": "2033-01-01",
   "anos": 6.01,
-  "taxa_compra": 0.1391,
-  "taxa_venda": 0.1403,
-  "pu_compra": 901.7,
-  "data": "2026-12-28"
+  "taxa_compra": 0.1398,
+  "taxa_venda": 0.141,
+  "pu_compra": 899.79,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado com Juros Semestrais",
   "vencimento": "2035-01-01",
   "anos": 8.01,
-  "taxa_compra": 0.1398,
-  "taxa_venda": 0.141,
-  "pu_compra": 871.06,
-  "data": "2026-12-28"
+  "taxa_compra": 0.1405,
+  "taxa_venda": 0.1417,
+  "pu_compra": 868.77,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Prefixado com Juros Semestrais",
   "vencimento": "2037-01-01",
   "anos": 10.01,
-  "taxa_compra": 0.1399,
-  "taxa_venda": 0.1411,
-  "pu_compra": 848.41,
-  "data": "2026-12-28"
+  "taxa_compra": 0.1404,
+  "taxa_venda": 0.1416,
+  "pu_compra": 846.7,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Renda+ Aposentadoria Extra",
   "vencimento": "2049-12-15",
-  "anos": 22.97,
-  "taxa_compra": 0.0727,
-  "taxa_venda": 0.0739,
-  "pu_compra": 2101.25,
-  "data": "2026-12-28"
+  "anos": 22.96,
+  "taxa_compra": 0.0734,
+  "taxa_venda": 0.0746,
+  "pu_compra": 2087.74,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Renda+ Aposentadoria Extra",
   "vencimento": "2054-12-15",
   "anos": 27.96,
-  "taxa_compra": 0.0725,
-  "taxa_venda": 0.0737,
-  "pu_compra": 1486.87,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0731,
+  "taxa_venda": 0.0743,
+  "pu_compra": 1474.67,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Renda+ Aposentadoria Extra",
   "vencimento": "2059-12-15",
   "anos": 32.96,
-  "taxa_compra": 0.0721,
-  "taxa_venda": 0.0733,
-  "pu_compra": 1058.1,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0725,
+  "taxa_venda": 0.0737,
+  "pu_compra": 1050.52,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Renda+ Aposentadoria Extra",
   "vencimento": "2064-12-15",
-  "anos": 37.97,
-  "taxa_compra": 0.072,
-  "taxa_venda": 0.0732,
-  "pu_compra": 750.53,
-  "data": "2026-12-28"
+  "anos": 37.96,
+  "taxa_compra": 0.0722,
+  "taxa_venda": 0.0734,
+  "pu_compra": 747.33,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Renda+ Aposentadoria Extra",
   "vencimento": "2069-12-15",
-  "anos": 42.97,
-  "taxa_compra": 0.0719,
-  "taxa_venda": 0.0731,
-  "pu_compra": 532.78,
-  "data": "2026-12-28"
+  "anos": 42.96,
+  "taxa_compra": 0.0721,
+  "taxa_venda": 0.0733,
+  "pu_compra": 530.02,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Renda+ Aposentadoria Extra",
   "vencimento": "2074-12-15",
   "anos": 47.96,
-  "taxa_compra": 0.072,
-  "taxa_venda": 0.0732,
-  "pu_compra": 376.04,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0721,
+  "taxa_venda": 0.0733,
+  "pu_compra": 374.99,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Renda+ Aposentadoria Extra",
   "vencimento": "2079-12-15",
   "anos": 52.96,
-  "taxa_compra": 0.0721,
-  "taxa_venda": 0.0733,
-  "pu_compra": 265.15,
-  "data": "2026-12-28"
+  "taxa_compra": 0.0722,
+  "taxa_venda": 0.0734,
+  "pu_compra": 264.28,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Renda+ Aposentadoria Extra",
   "vencimento": "2084-12-15",
-  "anos": 57.97,
-  "taxa_compra": 0.0721,
-  "taxa_venda": 0.0733,
-  "pu_compra": 187.6,
-  "data": "2026-12-28"
+  "anos": 57.96,
+  "taxa_compra": 0.0722,
+  "taxa_venda": 0.0734,
+  "pu_compra": 186.9,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Selic",
@@ -491,8 +491,8 @@
   "anos": 0.17,
   "taxa_compra": 0.0007,
   "taxa_venda": 0.0008,
-  "pu_compra": 20602.8,
-  "data": "2026-12-28"
+  "pu_compra": 20613.27,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Selic",
@@ -500,8 +500,8 @@
   "anos": 1.17,
   "taxa_compra": 0.0005,
   "taxa_venda": 0.0006,
-  "pu_compra": 20593.92,
-  "data": "2026-12-28"
+  "pu_compra": 20604.34,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Selic",
@@ -509,8 +509,8 @@
   "anos": 2.17,
   "taxa_compra": 0.0006,
   "taxa_venda": 0.0007,
-  "pu_compra": 20579.85,
-  "data": "2026-12-28"
+  "pu_compra": 20590.03,
+  "data": "2026-12-29"
  },
  {
   "tipo": "Tesouro Selic",
@@ -518,7 +518,7 @@
   "anos": 4.17,
   "taxa_compra": 0.0011,
   "taxa_venda": 0.0012,
-  "pu_compra": 20513.52,
-  "data": "2026-12-28"
+  "pu_compra": 20524.21,
+  "data": "2026-12-29"
  }
 ]

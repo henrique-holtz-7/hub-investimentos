@@ -3,7 +3,7 @@
   "title": "Agenda de eventos",
   "description": "Datas de balanços, Copom, Fed, dados econômicos e eventos de proventos que importam para a carteira.",
   "updated": {
-   "at": "2026-12-28T21:10:56Z",
+   "at": "2026-12-30T11:20:16Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -59,7 +59,7 @@
   "title": "Indicadores das empresas",
   "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
   "updated": {
-   "at": "2026-12-29T22:14:24Z",
+   "at": "2026-12-30T11:19:24Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "file": "fundamentos.json"
@@ -88,8 +88,8 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2026-12-29T22:14:21Z",
-   "by": "GitHub Actions (Yahoo Finance e Banco Central)"
+   "at": "2026-12-30T11:19:24Z",
+   "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
   "staleAfterHours": 72,
@@ -99,7 +99,7 @@
   "title": "Índices desde a compra",
   "description": "Ibovespa, S&P 500 e CDI no início (26/10/2026) e na cotação mais recente encontrada, buscados em notícias de mercado; a coluna fonte diz de onde veio cada número.",
   "updated": {
-   "at": "2026-12-29T22:14:21Z",
+   "at": "2026-12-30T11:19:21Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "indices.json"
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-29T22:14:24Z",
+   "at": "2026-12-30T11:19:24Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-29T22:14:24Z",
+   "at": "2026-12-30T11:19:24Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -229,7 +229,7 @@
   "title": "Taxas de renda fixa",
   "description": "Selic, CDI, Tesouro IPCA+ e Tesouro Prefixado 2029 mais recentes encontrados em notícias.",
   "updated": {
-   "at": "2026-12-29T16:26:27Z",
+   "at": "2026-12-30T11:19:24Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "file": "taxas_rf.json"
@@ -275,7 +275,7 @@
   "description": "Taxa de cada título do Tesouro Direto no último dia publicado pelo Tesouro Transparente.",
   "file": "tesouro.json",
   "updated": {
-   "at": "2026-12-29T11:26:29Z",
+   "at": "2026-12-30T11:19:24Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -284,7 +284,7 @@
   "description": "Um ano de taxas do IPCA+ e do Prefixado de referência.",
   "file": "tesouro_hist.json",
   "updated": {
-   "at": "2026-12-29T11:26:29Z",
+   "at": "2026-12-30T11:19:24Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -320,7 +320,7 @@
   "description": "Ações do Ibovespa com setor e peso da carteira teórica da B3 e a variação do dia (Yahoo Finance).",
   "file": "mapa_ibov.json",
   "updated": {
-   "at": "2026-12-29T22:14:24Z",
+   "at": "2026-12-30T11:19:24Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -358,7 +358,7 @@
   "staleAfterHours": 96,
   "file": "universo.json",
   "updated": {
-   "at": "2026-12-29T22:15:12Z",
+   "at": "2026-12-30T11:20:09Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -368,7 +368,7 @@
   "staleAfterHours": 96,
   "file": "fatores.json",
   "updated": {
-   "at": "2026-12-29T22:15:12Z",
+   "at": "2026-12-30T11:20:09Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -378,7 +378,7 @@
   "staleAfterHours": 96,
   "file": "mundo.json",
   "updated": {
-   "at": "2026-12-29T22:15:12Z",
+   "at": "2026-12-30T11:20:09Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -388,7 +388,7 @@
   "staleAfterHours": 240,
   "file": "eco.json",
   "updated": {
-   "at": "2026-12-29T22:15:19Z",
+   "at": "2026-12-30T11:20:16Z",
    "by": "GitHub Actions (coleta automática)"
   }
  }
