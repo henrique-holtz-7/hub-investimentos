@@ -16,7 +16,7 @@
   "valor_liquido_acao": 0.015,
   "data_com": "2026-12-30",
   "pagamento": "2027-02-01",
-  "situacao": "Anunciado",
+  "situacao": "Garantido",
   "fonte": "Dados de Mercado, 4/12/2026 (calendário de JCP mensal de 2027)"
  }
 ]

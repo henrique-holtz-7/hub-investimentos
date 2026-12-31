@@ -148,7 +148,7 @@
   "nome": "Dólar comercial",
   "grupo": "Mercado",
   "simbolo": "BRL=X",
-  "ultimo": "2026-12-30",
+  "ultimo": "2026-12-31",
   "n": 517
  },
  {
@@ -200,18 +200,18 @@
   "n": 498
  },
  {
-  "ativo": "PRIO3",
-  "nome": "Prio",
-  "grupo": "Ibovespa",
-  "simbolo": "PRIO3.SA",
-  "ultimo": "2026-12-30",
-  "n": 498
- },
- {
   "ativo": "CPLE3",
   "nome": "Copel",
   "grupo": "Ibovespa",
   "simbolo": "CPLE3.SA",
+  "ultimo": "2026-12-30",
+  "n": 498
+ },
+ {
+  "ativo": "PRIO3",
+  "nome": "Prio",
+  "grupo": "Ibovespa",
+  "simbolo": "PRIO3.SA",
   "ultimo": "2026-12-30",
   "n": 498
  },
@@ -336,18 +336,18 @@
   "n": 498
  },
  {
-  "ativo": "ASAI3",
-  "nome": "Assai",
-  "grupo": "Ibovespa",
-  "simbolo": "ASAI3.SA",
-  "ultimo": "2026-12-30",
-  "n": 498
- },
- {
   "ativo": "MBRF3",
   "nome": "Marfrig",
   "grupo": "Ibovespa",
   "simbolo": "MBRF3.SA",
+  "ultimo": "2026-12-30",
+  "n": 498
+ },
+ {
+  "ativo": "ASAI3",
+  "nome": "Assai",
+  "grupo": "Ibovespa",
+  "simbolo": "ASAI3.SA",
   "ultimo": "2026-12-30",
   "n": 498
  },
@@ -368,18 +368,18 @@
   "n": 498
  },
  {
-  "ativo": "SMFT3",
-  "nome": "Smart Fit",
-  "grupo": "Ibovespa",
-  "simbolo": "SMFT3.SA",
-  "ultimo": "2026-12-30",
-  "n": 498
- },
- {
   "ativo": "EGIE3",
   "nome": "Engie Brasil",
   "grupo": "Ibovespa",
   "simbolo": "EGIE3.SA",
+  "ultimo": "2026-12-30",
+  "n": 498
+ },
+ {
+  "ativo": "SMFT3",
+  "nome": "Smart Fit",
+  "grupo": "Ibovespa",
+  "simbolo": "SMFT3.SA",
   "ultimo": "2026-12-30",
   "n": 498
  },
@@ -640,18 +640,18 @@
   "n": 498
  },
  {
-  "ativo": "HAPV3",
-  "nome": "Hapvida",
-  "grupo": "Ibovespa",
-  "simbolo": "HAPV3.SA",
-  "ultimo": "2026-12-30",
-  "n": 498
- },
- {
   "ativo": "CEAB3",
   "nome": "Cea Modas",
   "grupo": "Ibovespa",
   "simbolo": "CEAB3.SA",
+  "ultimo": "2026-12-30",
+  "n": 498
+ },
+ {
+  "ativo": "HAPV3",
+  "nome": "Hapvida",
+  "grupo": "Ibovespa",
+  "simbolo": "HAPV3.SA",
   "ultimo": "2026-12-30",
   "n": 498
  }

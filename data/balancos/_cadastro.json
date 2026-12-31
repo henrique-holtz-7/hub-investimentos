@@ -1,8 +1,8 @@
 {
  "VALE3": {
-  "em": "2026-12-30",
-  "mcap": 233386.1,
-  "preco_ref": 54.84,
+  "em": "2026-12-31",
+  "mcap": 230066.6,
+  "preco_ref": 54.06,
   "ramo": "Mineração",
   "ramo_en": "Other Industrial Metals & Mining",
   "balanco": "2027-02-11",
@@ -18,27 +18,27 @@
   "nome": "IT NOW SPXI CI"
  },
  "ITUB4": {
-  "em": "2026-12-30",
-  "mcap": 433386.1,
-  "preco_ref": 39.32,
+  "em": "2026-12-31",
+  "mcap": 435039.4,
+  "preco_ref": 39.47,
   "ramo": "Bancos",
   "ramo_en": "Banks - Regional",
   "balanco": null,
   "nome": "ITAUUNIBANCOPN      N1"
  },
  "BBAS3": {
-  "em": "2026-12-30",
-  "mcap": 85177.1,
-  "preco_ref": 14.92,
+  "em": "2026-12-31",
+  "mcap": 84606.2,
+  "preco_ref": 14.82,
   "ramo": "Bancos",
   "ramo_en": "Banks - Regional",
   "balanco": "2027-02-17",
   "nome": "BRASIL      ON      NM"
  },
  "GGBR4": {
-  "em": "2026-12-30",
-  "mcap": 50094.1,
-  "preco_ref": 25.54,
+  "em": "2026-12-31",
+  "mcap": 49839.1,
+  "preco_ref": 25.41,
   "ramo": "Siderurgia",
   "ramo_en": "Steel",
   "balanco": null,
