@@ -59,7 +59,7 @@
   "title": "Indicadores das empresas",
   "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
   "updated": {
-   "at": "2026-12-31T16:25:34Z",
+   "at": "2026-12-31T22:15:27Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "file": "fundamentos.json"
@@ -88,7 +88,7 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2026-12-31T16:25:30Z",
+   "at": "2026-12-31T22:15:24Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -99,7 +99,7 @@
   "title": "Índices desde a compra",
   "description": "Ibovespa, S&P 500 e CDI no início (26/10/2026) e na cotação mais recente encontrada, buscados em notícias de mercado; a coluna fonte diz de onde veio cada número.",
   "updated": {
-   "at": "2026-12-31T16:25:30Z",
+   "at": "2026-12-31T22:15:24Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "indices.json"
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-31T16:25:34Z",
+   "at": "2026-12-31T22:15:27Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-31T16:25:34Z",
+   "at": "2026-12-31T22:15:27Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -358,7 +358,7 @@
   "staleAfterHours": 96,
   "file": "universo.json",
   "updated": {
-   "at": "2026-12-31T16:26:31Z",
+   "at": "2026-12-31T22:16:13Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -368,7 +368,7 @@
   "staleAfterHours": 96,
   "file": "fatores.json",
   "updated": {
-   "at": "2026-12-31T16:26:31Z",
+   "at": "2026-12-31T22:16:14Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -378,7 +378,7 @@
   "staleAfterHours": 96,
   "file": "mundo.json",
   "updated": {
-   "at": "2026-12-31T16:26:31Z",
+   "at": "2026-12-31T22:16:14Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -388,7 +388,7 @@
   "staleAfterHours": 240,
   "file": "eco.json",
   "updated": {
-   "at": "2026-12-31T16:26:38Z",
+   "at": "2026-12-31T22:16:20Z",
    "by": "GitHub Actions (coleta automática)"
   }
  }
