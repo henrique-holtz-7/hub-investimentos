@@ -59,7 +59,7 @@
   "title": "Indicadores das empresas",
   "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
   "updated": {
-   "at": "2027-01-01T16:25:25Z",
+   "at": "2027-01-01T22:13:51Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "file": "fundamentos.json"
@@ -88,7 +88,7 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2027-01-01T16:25:21Z",
+   "at": "2027-01-01T22:13:47Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2027-01-01T16:25:25Z",
+   "at": "2027-01-01T22:13:51Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2027-01-01T16:25:25Z",
+   "at": "2027-01-01T22:13:51Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -358,7 +358,7 @@
   "staleAfterHours": 96,
   "file": "universo.json",
   "updated": {
-   "at": "2027-01-01T16:26:16Z",
+   "at": "2027-01-01T22:14:38Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -368,7 +368,7 @@
   "staleAfterHours": 96,
   "file": "fatores.json",
   "updated": {
-   "at": "2027-01-01T16:26:17Z",
+   "at": "2027-01-01T22:14:39Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -378,7 +378,7 @@
   "staleAfterHours": 96,
   "file": "mundo.json",
   "updated": {
-   "at": "2027-01-01T16:26:17Z",
+   "at": "2027-01-01T22:14:39Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -388,7 +388,7 @@
   "staleAfterHours": 240,
   "file": "eco.json",
   "updated": {
-   "at": "2027-01-01T16:26:26Z",
+   "at": "2027-01-01T22:14:45Z",
    "by": "GitHub Actions (coleta automática)"
   }
  }
