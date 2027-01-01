@@ -59,7 +59,7 @@
   "title": "Indicadores das empresas",
   "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
   "updated": {
-   "at": "2027-01-01T11:22:17Z",
+   "at": "2027-01-01T16:25:25Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "file": "fundamentos.json"
@@ -79,7 +79,7 @@
   "title": "Ibovespa e CDI desde 2000",
   "description": "Retornos mensais do Ibovespa e do CDI de jan/2000 a out/2026, das tabelas da Mais Retorno, conferidos contra o total de cada ano.",
   "updated": {
-   "at": "2026-12-06T06:33:44Z",
+   "at": "2027-01-01T16:25:21Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "ibov_historico.json"
@@ -88,7 +88,7 @@
   "title": "Indicadores de mercado",
   "description": "Último valor encontrado de Ibovespa, dólar, Selic, risco-país, juros futuros, Focus, S&P 500, Treasuries, VIX e commodities, cada um com data e fonte.",
   "updated": {
-   "at": "2026-12-31T22:15:24Z",
+   "at": "2027-01-01T16:25:21Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2027-01-01T11:22:17Z",
+   "at": "2027-01-01T16:25:25Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -128,7 +128,7 @@
   "title": "Otimização de Markowitz",
   "description": "Fronteira eficiente e carteiras de mínima variância, máximo Sharpe (CDI como taxa livre de risco) e mais retorno com o risco de hoje, com cada ativo entre 5% e 35% (limites do projeto Carteira vs BOVA11), recalculadas em Python (scipy) sobre os retornos mensais.",
   "updated": {
-   "at": "2026-12-30T22:21:37Z",
+   "at": "2027-01-01T16:26:28Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   },
   "file": "otimizacao.json"
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2027-01-01T11:22:17Z",
+   "at": "2027-01-01T16:25:25Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -211,7 +211,7 @@
   "title": "Retornos mensais (5 anos)",
   "description": "Retorno mensal ajustado por proventos de VALE3, ITUB4, BBAS3 e GGBR4, S&P 500 Total Return em dólar, dólar, Ibovespa e CDI, de nov/2021 a out/2026, copiados das tabelas de rentabilidade da Mais Retorno e conferidos contra o total de cada ano.",
   "updated": {
-   "at": "2026-12-06T06:33:44Z",
+   "at": "2027-01-01T16:25:21Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "retornos_mensais.json"
@@ -220,7 +220,7 @@
   "title": "Retornos mensais do radar",
   "description": "Retorno mensal ajustado por proventos de SUZB3, EMBJ3, WEGE3, PETR4 e BBDC4 de nov/2021 a out/2026, das tabelas de rentabilidade da Mais Retorno, conferidos contra o total de cada ano.",
   "updated": {
-   "at": "2026-12-06T06:33:44Z",
+   "at": "2027-01-01T16:25:21Z",
    "by": "GitHub Actions (Yahoo Finance e Banco Central)"
   },
   "file": "retornos_radar.json"
@@ -229,7 +229,7 @@
   "title": "Taxas de renda fixa",
   "description": "Selic, CDI, Tesouro IPCA+ e Tesouro Prefixado 2029 mais recentes encontrados em notícias.",
   "updated": {
-   "at": "2026-12-31T16:25:34Z",
+   "at": "2027-01-01T16:25:25Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "file": "taxas_rf.json"
@@ -266,7 +266,7 @@
   "description": "Taxa do CDI de cada dia útil nos últimos dois anos (Banco Central, SGS 12).",
   "file": "cdi_diario.json",
   "updated": {
-   "at": "2026-12-31T16:25:34Z",
+   "at": "2027-01-01T16:25:25Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -358,7 +358,7 @@
   "staleAfterHours": 96,
   "file": "universo.json",
   "updated": {
-   "at": "2027-01-01T11:22:59Z",
+   "at": "2027-01-01T16:26:16Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -368,7 +368,7 @@
   "staleAfterHours": 96,
   "file": "fatores.json",
   "updated": {
-   "at": "2027-01-01T11:23:00Z",
+   "at": "2027-01-01T16:26:17Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -378,7 +378,7 @@
   "staleAfterHours": 96,
   "file": "mundo.json",
   "updated": {
-   "at": "2027-01-01T11:23:00Z",
+   "at": "2027-01-01T16:26:17Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -388,7 +388,7 @@
   "staleAfterHours": 240,
   "file": "eco.json",
   "updated": {
-   "at": "2026-12-31T22:16:20Z",
+   "at": "2027-01-01T16:26:26Z",
    "by": "GitHub Actions (coleta automática)"
   }
  }

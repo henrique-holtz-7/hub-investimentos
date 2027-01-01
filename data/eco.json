@@ -1,13 +1,6 @@
 [
  {
   "indicador": "IPCA (mês)",
-  "ref": "01/2026",
-  "previsto": 0.33,
-  "realizado": 0.33,
-  "unidade": "%"
- },
- {
-  "indicador": "IPCA (mês)",
   "ref": "02/2026",
   "previsto": 0.49,
   "realizado": 0.7,
@@ -98,10 +91,10 @@
   "unidade": "%"
  },
  {
-  "indicador": "IGP-M (mês)",
-  "ref": "01/2026",
-  "previsto": 0.33,
-  "realizado": 0.41,
+  "indicador": "IPCA (mês)",
+  "ref": "03/2027",
+  "previsto": 0.54,
+  "realizado": null,
   "unidade": "%"
  },
  {
@@ -196,10 +189,10 @@
   "unidade": "%"
  },
  {
-  "indicador": "Desemprego",
-  "ref": "01/2026",
-  "previsto": 5.4,
-  "realizado": 5.4,
+  "indicador": "IGP-M (mês)",
+  "ref": "03/2027",
+  "previsto": 0.52,
+  "realizado": null,
   "unidade": "%"
  },
  {
@@ -290,6 +283,13 @@
   "indicador": "Desemprego",
   "ref": "02/2027",
   "previsto": 5.7,
+  "realizado": null,
+  "unidade": "%"
+ },
+ {
+  "indicador": "Desemprego",
+  "ref": "03/2027",
+  "previsto": 6.0,
   "realizado": null,
   "unidade": "%"
  }

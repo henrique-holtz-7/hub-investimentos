@@ -1,5 +1,44 @@
 [
  {
+  "categoria": "Global",
+  "data": "2027-01-01",
+  "titulo": "Ibovespa sobe na contramão de Wall Street; Magalu despenca quase 20% e dólar cai a R$ 5,68",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2VUV1hxblFpSUo5T3Z5WFJ1VVJUVFk1S08wLUZZNHZIVVRTLVFlSUtNYUF4d3RnNFNxckpUY3RyRjhmbFFjR0p3aFpGb19PSGdwWW5UcC04dFBpSEtYUE4xM1pkWVAyRXlpVEZ5bC1oeE9mdE5xdDllQ3NyUk10ZjcyY3ZaV05GbkdySXBTN0JkTTRwR19ZY2xBTFhfWThqUkcwZmM5VndxcVJjSkRja3VSVjYweXAxWF9MTTVCb05BbTU4eXRvejNLQkhTUnFJamdxdzNWZWhLUkxXOGN3TlIyQUthdDkxbDNZ?oc=5",
+  "auto": true,
+  "hora": "11:48"
+ },
+ {
+  "categoria": "Global",
+  "data": "2027-01-01",
+  "titulo": "Dow Jones hoje: perspectiva de juros mais altos em 2027 pressiona Wall Street na reta final do ano",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdG51bGhYbUZ4cGd0VE10R2lWOElpV1VfZEsycHBWeHRTMDM5bmwyY1dtbTQ5NVp4cjJfVk1VdmJGeDNxY2pMeHl3UGl3cWE5TGdhdkpkaWV1RklzMmZoeWxuUzJoR0lVZU9TRjU5Qk13SjE5c0x5R0JTUjItbzJiSndSdHhzR2VpY21hUHNwSHhBRkR0dW91dXdVNHpwdUl0NVlaUnBFREc5WUZYTmt1N24weUVKQ0ZjNl9URzBvbDlSb1huVFZZTTV5bm9NRVJ2MXlGV0hhRU9EUXMtaVdCbDFhWQ?oc=5",
+  "auto": true,
+  "hora": "11:31"
+ },
+ {
+  "categoria": "Macro Brasil",
+  "data": "2027-01-01",
+  "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "Estadão",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
+  "auto": true,
+  "hora": "09:37"
+ },
+ {
   "categoria": "Meus ativos",
   "data": "2027-01-01",
   "titulo": "O que esperar das ações de Vale (VALE3) e Petrobras (PETR4) em 2027?",
@@ -37,19 +76,6 @@
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1JScjd1RlRYSEFYV0JnVEpCVTl2MWx2T3lkQjlaZWpiZTBSdGRXXzRiUy1NTW9YZ3IyM1hKWFhDRk54QktWbjhXeXNEUkFsVjJBSVQxWUQtT09Lc0xFUGFta2d5ZHZVOUhtYnVFeXZCbXYyZTc4bG81QVFZbDRYZHVsQnVjcmtSQ2tvVFBfYW9ubnVkYW1TR2RuMXVsRWVvc3ZKUlNOLTJMc3JiaENicGdkbUVsdWl1bWF0bjV6Q08?oc=5",
   "auto": true,
   "hora": "03:18"
- },
- {
-  "categoria": "Macro Brasil",
-  "data": "2027-01-01",
-  "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Estadão",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
-  "auto": true,
-  "hora": "02:58"
  },
  {
   "categoria": "Meus ativos",
@@ -310,19 +336,6 @@
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVl9GNVJIOVJPNlF4ZTdnLTh2X0dDelF3d2Fsa0Vjc0UxeWlFNGlqdHJXNFBKNHV2SzBkbFNqVjJSUHZaS01tZHNiNWF2ZnhPbDhyNmRQZm1HRU5TRDR0R0Y3UE9xZ2E1RHFDSXdzWlVfTXpZd0JzaWF1YlN5MF8zUWlnUGYzYVZCWllucDVWR3JTUHMydEV3THdaRVFkbktxT0N5TU4tVE1mcVY1ZGRuNDJrX0RBQWZERXhneGRzUkloSjRQNnh3c1hMMUVScWtKS01lRWVRanAwbFVZNGxDd1ZjaW1pVEI1dWY1NURLQdIB_gFBVV95cUxPZVpkdHZnRlV2eHVFWkpyRDdhWUoxWU84aWdFS2dhdEtVWGcwSGZJcmthS3kzaDRlVXZQbndqRzR3NE56ZzhnS2hUeWJ6WDdIdGNZdEdqSS1FX0xGbldKR2ljZUl5REFfUXlmWDc5ZVYxT0FERnFMZFJHSllXa3pMX2hOVGxSMUZQY01sR0x4NjBwRXNVXzdYRUszRTJqT1pfc1JwUm5PTTU0SWd6MXAwLXF6WEJBN0RFbXA2c0F5YUtZeUVEOTBUSWNNY050T1o4cHZtTndjOW9BajNsanRBVDlVNzlscHZhanFQMFR0cmpFRU1yTzFBV2ZZZzZNdw?oc=5",
   "auto": true,
   "hora": "09:10"
- },
- {
-  "categoria": "Global",
-  "data": "2026-12-31",
-  "titulo": "Dow Jones hoje: perspectiva de juros mais altos em 2027 pressiona Wall Street na reta final do ano",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Estadão",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdG51bGhYbUZ4cGd0VE10R2lWOElpV1VfZEsycHBWeHRTMDM5bmwyY1dtbTQ5NVp4cjJfVk1VdmJGeDNxY2pMeHl3UGl3cWE5TGdhdkpkaWV1RklzMmZoeWxuUzJoR0lVZU9TRjU5Qk13SjE5c0x5R0JTUjItbzJiSndSdHhzR2VpY21hUHNwSHhBRkR0dW91dXdVNHpwdUl0NVlaUnBFREc5WUZYTmt1N24weUVKQ0ZjNl9URzBvbDlSb1huVFZZTTV5bm9NRVJ2MXlGV0hhRU9EUXMtaVdCbDFhWQ?oc=5",
-  "auto": true,
-  "hora": "08:27"
  },
  {
   "categoria": "Macro Brasil",
@@ -611,19 +624,6 @@
   "hora": "18:25"
  },
  {
-  "categoria": "Global",
-  "data": "2026-12-30",
-  "titulo": "Ata do Fed afirma que inflação pode ‘se enraizar’ e indica novas altas do juro americano",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "VEJA",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPenRXU3RQTEY4WThzdHV2cW1GSDFZSGhmWERkaTZaaXJDV3JiZVJ3X3VGQndsSXJKZm1BdzVETThnMTVlRE9SRndScXI1ajFCRVdraXdzTHdFcklGazgxUHZpOXFDLTl2NGs0MkxKVFNTb09vdFZkUGNNeTdIM01IcHJfeWxXUjhaY21WZWtiVjVoc0FzNFU2QWJ2TFJMdjRQUVp4aFRERjJKYXBjNEwyTEgzaUkyNmNjcE1BNWxGaw?oc=5",
-  "auto": true,
-  "hora": "17:47"
- },
- {
   "categoria": "Juros, bonds e crédito",
   "data": "2026-12-30",
   "titulo": "Juros futuros recuam com Caged fraco, mas ata do Fed limita queda",
@@ -674,6 +674,19 @@
   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaW8yVDRJM1ZSNF9uWWx5dVFSZHI5VW9pX1N5cWR2XzUtYjlhTVpjWHBEbkVpQjNGay1haG1XWmI5d1U1dlp3VS1FZ0lSdHl3dU5mcFpXbVhjd05va3liOVNlSHRwYWJjQ25FSm9jN2NpeHVfdHpLcnRXWE0tVHNyWmExXzgxRlZjNUJoSDdqYlRfUGtMbmFtUFBpNHNkTDVFeElXYlVGY2sxbDVPYndLTG5ndXVidFFRQmR1V0w1X215eThodEstRnBONzNHR0VJTE00WU41UFBEbDkydUtLTlFyV0wxUQ?oc=5",
   "auto": true,
   "hora": "15:30"
+ },
+ {
+  "categoria": "Juros, bonds e crédito",
+  "data": "2026-12-30",
+  "titulo": "Taxas do Tesouro Direto aceleram queda no último pregão de 2026 após Caged negativo",
+  "resumo": "",
+  "impacto": "",
+  "ativos": "",
+  "relevancia": "media",
+  "fonte": "BPMoney",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWI4OFZ0bkNQN1hmS3NfeVM3UXVVLWxJT0ZzUE5FY3M3cjQ0a1daS0dsOERoZTdrOFZYOXVuV29hT1QwVnA3UUU2dWZXNnU4cWktUGoxVlU5NDQweGUyVnlaRTJLb0Z2UzBkejh3cE9GU3pQNGVQeXhmQnMtZ214cjNMOWNFR2k0LU9hQXNpNW9MeUhCek1TNTQtRzgxSzY5Zk1QekFB?oc=5",
+  "auto": true,
+  "hora": "14:25"
  },
  {
   "categoria": "Meus ativos",
@@ -778,19 +791,6 @@
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHd2eUwyRjdwMXp0TENfT1ZRWlN0b0pfNFQ3MXk3WHhEQTU2Q0FMZGUtYTNUbndYWFcyTEg0Wm9LMTQ0bU5CblNLQlBkcjNCY3dyZHJ5SE5TTS01SExyYzdkemx4aWJFUnZYc3hsaU9VaHE3ME9GR21VRXQwTXFvckRMaEhMTVpwZlE0bi05RC1lckRtX0FFTzdFeHJqaHItR2ZIY3lQX1JFN2NXcl9WRjJZRXV2VkVwZmN1NE5la3lFUDN0UUE?oc=5",
   "auto": true,
   "hora": "10:00"
- },
- {
-  "categoria": "Juros, bonds e crédito",
-  "data": "2026-12-30",
-  "titulo": "Juros futuros têm movimentos contidos à espera de ata do Fed e Caged",
-  "resumo": "",
-  "impacto": "",
-  "ativos": "",
-  "relevancia": "media",
-  "fonte": "Valor Econômico",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU1hubm9PQmE0MEtFNnZ0NHNNTVFEZDJ5b3gzYkNOSHZ6ZzZkbHNNWThlVU9femNMUGJUc3VGNzJuOXZlSDE1cEN0UU13Vk5fbERyai0zUVNmaVkybkxZZDZxQU1MNlVKdEljU0FIX05USzI5UmwxZHZWUHcySU9HQzBOSHNuLVh0X01pSlNfUEdtSk5aNjFSc1VqTXdjMzBpQnE2Tl9ycGlqaFNmUXoyVHRYQzZjYXhYYm5jRjRtUkltbFZN0gHTAUFVX3lxTE1jYVdoRWdCTTBKR0IzaW93c3ptWkVDTWR3cS05cThIaEJ6NGo4OHgtVVllak1KMmV4d2FTcnI1TGJrNzJKQUUxYkE4NTdjeVloTHEzTFpGSVo1ZXZaT0dqSkw3T0lFNlBoUEN1bFhpQjI5dkhrTF9icUNVTll6YWxpazZwa292eVdZbldGaTBybmxCWHU5LVBQVFl3cjJxeVJzcDl6QlJ6MUY2M0VXQkxaa2lCVXdKR0lSbDRMMFBKRDNTRWhGUEdPM3ZINHpNLXp4NkE?oc=5",
-  "auto": true,
-  "hora": "09:47"
  },
  {
   "categoria": "Meus ativos",
