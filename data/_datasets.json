@@ -3,7 +3,7 @@
   "title": "Agenda de eventos",
   "description": "Datas de balanços, Copom, Fed, dados econômicos e eventos de proventos que importam para a carteira.",
   "updated": {
-   "at": "2026-12-31T11:23:44Z",
+   "at": "2027-01-01T11:23:00Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -59,7 +59,7 @@
   "title": "Indicadores das empresas",
   "description": "Cotação, valor de mercado, P/L, P/VP, ROE, margens e dívida de cada empresa da carteira, e dados do fundo SPXI11, com data e fonte em cada linha.",
   "updated": {
-   "at": "2026-12-31T22:15:27Z",
+   "at": "2027-01-01T11:22:17Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "file": "fundamentos.json"
@@ -108,7 +108,7 @@
   "title": "Notícias do mercado",
   "description": "Notícias selecionadas por Claude (meus ativos, macro Brasil, juros e crédito, M&A, global, commodities), resumidas a partir das matérias linkadas em cada linha.",
   "updated": {
-   "at": "2026-12-31T22:15:27Z",
+   "at": "2027-01-01T11:22:17Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -200,7 +200,7 @@
   "title": "Resumo do dia",
   "description": "Um parágrafo escrito por Claude com o que mais importa no mercado no dia, a partir das notícias desta página.",
   "updated": {
-   "at": "2026-12-31T22:15:27Z",
+   "at": "2027-01-01T11:22:17Z",
    "by": "GitHub Actions (coleta automática)"
   },
   "schedule": "Dias úteis de manhã, pela tarefa agendada",
@@ -329,7 +329,7 @@
   "description": "Rentabilidade de cada mês desde a primeira compra, por cota (aportes não contam como ganho), contra CDI e Ibovespa.",
   "file": "extrato_mensal.json",
   "updated": {
-   "at": "2026-12-30T22:21:37Z",
+   "at": "2027-01-01T11:23:01Z",
    "by": "GitHub Actions (análise do projeto Carteira vs BOVA11)"
   }
  },
@@ -338,7 +338,7 @@
   "description": "PDF de cada mês fechado.",
   "file": "relatorios.json",
   "updated": {
-   "at": "2026-12-06T07:14:06Z",
+   "at": "2027-01-01T11:23:04Z",
    "by": "GitHub Actions (relatório mensal)"
   }
  },
@@ -358,7 +358,7 @@
   "staleAfterHours": 96,
   "file": "universo.json",
   "updated": {
-   "at": "2026-12-31T22:16:13Z",
+   "at": "2027-01-01T11:22:59Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -368,7 +368,7 @@
   "staleAfterHours": 96,
   "file": "fatores.json",
   "updated": {
-   "at": "2026-12-31T22:16:14Z",
+   "at": "2027-01-01T11:23:00Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },
@@ -378,7 +378,7 @@
   "staleAfterHours": 96,
   "file": "mundo.json",
   "updated": {
-   "at": "2026-12-31T22:16:14Z",
+   "at": "2027-01-01T11:23:00Z",
    "by": "GitHub Actions (coleta automática)"
   }
  },

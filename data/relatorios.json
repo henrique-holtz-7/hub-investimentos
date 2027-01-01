@@ -1,5 +1,13 @@
 [
  {
+  "mes": "2026-12",
+  "titulo": "Relatório de dezembro de 2026",
+  "arquivo": "relatorios/2026-12.pdf",
+  "carteira": -0.050329,
+  "cdi": 0.010207,
+  "ibov": -0.057438
+ },
+ {
   "mes": "2026-11",
   "titulo": "Relatório de novembro de 2026",
   "arquivo": "relatorios/2026-11.pdf",
